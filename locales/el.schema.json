@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Διάταξη",
+      "settings": {
+        "enable_rtl": {
+          "label": "Ενεργοποίηση RTL",
+          "info": "Αλλάξτε την κατεύθυνση της διάταξης από δεξιά προς τα αριστερά για γλώσσες όπως τα Αραβικά ή τα Εβραϊκά."
+        },
+        "rtl_languages": {
+          "label": "Γλώσσες που υποστηρίζουν RTL",
+          "info": "Εισαγάγετε [κωδικούς γλώσσας ISO](https://www.loc.gov/standards/iso639-2/php/code_list.php), χωρισμένους με κόμματα. Αφήστε το κενό για να εφαρμοστεί σε όλες τις γλώσσες."
+        },
+        "page_width": {
+          "label": "Πλάτος σελίδας"
+        },
+        "enable_page_full_width": {
+          "label": "Ενεργοποίηση πλήρους πλάτους σελίδας",
+          "info": "Όταν είναι ενεργοποιημένο το πλήρες πλάτος, οι ρυθμίσεις πλάτους σελίδας δεν θα ισχύουν πλέον"
+        },
+        "header_style": {
+          "content": "Στυλ"
+        },
+        "small_corner_radius": {
+          "label": "Μικρή ακτίνα γωνίας",
+          "info": "Προσαρμόζει την ακτίνα γωνίας για στοιχεία με μικρές στρογγυλεμένες γωνίες, χωρίς να επηρεάζονται τα πλήρως κυκλικά στοιχεία.",
+          "options__1": {
+            "label": "Μικρή"
+          },
+          "options__2": {
+            "label": "Μεσαία"
+          },
+          "options__3": {
+            "label": "Μεγάλη"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Χρώματα",
+      "settings": {
+        "header_background": {
+          "content": "Φόντο"
+        },
+        "background": {
+          "label": "Χρώμα φόντου"
+        },
+        "background_gradient": {
+          "label": "Χρώμα φόντου διαβάθμισης",
+          "info": "Ορίστε ένα χρώμα φόντου διαβάθμισης για πιο δυναμικά γραφικά."
+        },
+        "header_text": {
+          "content": "Κείμενο"
+        },
+        "text": {
+          "label": "Χρώμα κειμένου"
+        },
+        "sale_price": {
+          "label": "Χρώμα τιμής προσφοράς"
+        },
+        "header_button": {
+          "content": "Κουμπί"
+        },
+        "button": {
+          "label": "Κύριο χρώμα φόντου κουμπιού"
+        },
+        "button_label": {
+          "label": "Κύριο χρώμα ετικέτας κουμπιού"
+        },
+        "secondary_button_label": {
+          "label": "Δευτερεύον χρώμα περιγράμματος και κειμένου κουμπιού"
+        },
+        "header_page_scheme": {
+          "content": "Συνδυασμός χρωμάτων σελίδας"
+        },
+        "paragraph_page_scheme": {
+          "content": "Διαμορφώστε τον καθολικό συνδυασμό χρωμάτων των σελίδων του ιστότοπου"
+        },
+        "header_other_colors": {
+          "content": "Άλλοι ορισμοί χρωμάτων"
+        },
+        "color_success": {
+          "label": "Χρώμα επιτυχίας",
+          "info": "Υποδεικνύει επιτυχή λειτουργία ή κανονική κατάσταση"
+        },
+        "color_error": {
+          "label": "Χρώμα σφάλματος",
+          "info": "Υποδεικνύει μια αποτυχημένη λειτουργία ή μήνυμα σφάλματος"
+        },
+        "color_warning": {
+          "label": "Χρώμα προειδοποίησης",
+          "info": "Ειδοποιεί τον χρήστη για κάτι που χρειάζεται προσοχή ή ενέργεια"
+        }
+      }
+    },
+    "typography": {
+      "name": "Τυπογραφία",
+      "settings": {
+        "font_spacing": {
+          "label": "Διάστιχο γραμματοσειράς",
+          "options__1": {
+            "label": "Στενό"
+          },
+          "options__2": {
+            "label": "Τυπικό"
+          },
+          "options__3": {
+            "label": "Χαλαρό"
+          },
+          "options__4": {
+            "label": "Ευρύ"
+          }
+        },
+        "header_heading": {
+          "content": "Γραμματοσειρά επικεφαλίδας"
+        },
+        "type_header_font": {
+          "label": "Γραμματοσειρά",
+          "info": "Η επιλογή μιας διαφορετικής γραμματοσειράς μπορεί να επηρεάσει την ταχύτητα του καταστήματός σας. [Μάθετε περισσότερα για τις γραμματοσειρές συστήματος.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Γραμματοσειρά σώματος"
+        },
+        "type_body_font": {
+          "label": "Γραμματοσειρά",
+          "info": "Η επιλογή μιας διαφορετικής γραμματοσειράς μπορεί να επηρεάσει την ταχύτητα του καταστήματός σας. [Μάθετε περισσότερα για τις γραμματοσειρές συστήματος.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Διακοσμητική γραμματοσειρά"
+        },
+        "type_decorative_font": {
+          "label": "Γραμματοσειρά",
+          "info": "Οι καλλιτεχνικές γραμματοσειρές επιλέγονται καλύτερα σε στυλ γραφής ή μη παραδοσιακά για να ενισχύσουν τη δημιουργικότητα και τη μοναδικότητα στο σχεδιασμό."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Διαδρομή",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Ενεργοποίηση διαδρομής"
+        }
+      }
+    },
+    "animations": {
+      "name": "Κινούμενα σχέδια",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Αποκάλυψη ενοτήτων κατά την κύλιση"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Ενεργοποίηση σταδιακής φόρτωσης εικόνων"
+        },
+        "lazy_loading_animation": {
+          "label": "Κινούμενο σχέδιο σταδιακής φόρτωσης",
+          "options__1": {
+            "label": "Pixel"
+          },
+          "options__2": {
+            "label": "Αναπνοή"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Επικεφαλίδα ενότητας",
+      "settings": {
+        "section_alignment": {
+          "label": "Στοίχιση περιεχομένου"
+        },
+        "section_title_size": {
+          "label": "Μέγεθος τίτλου",
+          "options__1": {
+            "label": "Μικρό"
+          },
+          "options__2": {
+            "label": "Μεσαίο"
+          },
+          "options__3": {
+            "label": "Μεγάλο"
+          },
+          "options__4": {
+            "label": "Πολύ μεγάλο"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Τίτλος με κεφαλαία"
+        },
+        "section_title_decorative": {
+          "label": "Διακοσμητικός τίτλος"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Εμφάνιση κάτω γραμμής"
+        },
+        "section_button_arrow": {
+          "label": "Το κουμπί εμφανίζει βέλος"
+        }
+      }
+    },
+    "cards": {
+      "name": "Κάρτες προϊόντων",
+      "settings": {
+        "header_media": {
+          "content": "Ρυθμίσεις εικόνας προϊόντος"
+        },
+        "card_media_padding": {
+          "label": "Περιθώριο εικόνας",
+          "info": "Κατάλληλο για κάρτες προϊόντων που εμφανίζουν περιεχόμενο με αναδίπλωση"
+        },
+        "card_media_background_alpha": {
+          "label": "Αδιαφάνεια φόντου",
+          "info": "Ορίστε το επίπεδο αδιαφάνειας για το φόντο των διαφανών εικόνων"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Αιώρηση για εμφάνιση δεύτερης εικόνας"
+        },
+        "card_hover_effect": {
+          "label": "Κινούμενο σχέδιο μετάβασης εικόνας",
+          "options__1": {
+            "label": "Ξεθώριασμα"
+          },
+          "options__2": {
+            "label": "Ώθηση"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Εμφάνιση προμηθευτή"
+        },
+        "card_truncate_title": {
+          "label": "Περιορισμός μήκους τίτλου"
+        },
+        "card_enable_quick_add": {
+          "label": "Ενεργοποίηση κουμπιού γρήγορης προσθήκης"
+        },
+        "card_quick_add_icon": {
+          "label": "Εικονίδιο γρήγορης προσθήκης",
+          "options__1": {
+            "label": "Μάτι"
+          },
+          "options__2": {
+            "label": "Τσάντα"
+          },
+          "options__3": {
+            "label": "Καλάθι"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Ρυθμίσεις δειγμάτων χρώματος/εικόνας"
+        },
+        "card_enable_color_swatch": {
+          "label": "Ενεργοποίηση δείγματος χρώματος/εικόνας"
+        },
+        "card_color_swatch_type": {
+          "label": "Τύπος προεπισκόπησης δείγματος",
+          "options__1": {
+            "label": "Εικόνα παραλλαγής"
+          },
+          "options__2": {
+            "label": "Χρώμα"
+          }
+        },
+        "header_card_rating": {
+          "content": "Ρυθμίσεις αξιολόγησης προϊόντος"
+        },
+        "card_show_rating": {
+          "label": "Εμφάνιση αξιολόγησης προϊόντος"
+        },
+        "card_star_size": {
+          "label": "Μέγεθος αστεριού",
+          "options": {
+            "small": "Μικρό",
+            "medium": "Μεσαίο",
+            "large": "Μεγάλο"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Εμφάνιση βαθμολογίας"
+        },
+        "enable_rating_preview": {
+          "label": "Ενεργοποίηση λειτουργίας προεπισκόπησης",
+          "info": "Εμφάνιση προσομοιωμένων δεδομένων αξιολόγησης"
+        }
+      }
+    },
+    "badge": {
+      "name": "Σήματα",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Ρυθμίσεις σήματος έκπτωσης"
+        },
+        "enable_sale_badge": {
+          "label": "Ενεργοποίηση σήματος έκπτωσης"
+        },
+        "sale_badge_type": {
+          "label": "Τύπος σήματος έκπτωσης",
+          "options__1": {
+            "label": "Κείμενο"
+          },
+          "options__2": {
+            "label": "Ποσό"
+          },
+          "options__3": {
+            "label": "Ποσοστό"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Ρυθμίσεις σήματος δώρου"
+        },
+        "enable_gift_badge": {
+          "label": "Ενεργοποίηση σήματος δώρου"
+        },
+        "header_new_badge": {
+          "content": "Ρυθμίσεις νέου σήματος"
+        },
+        "enable_new_badge": {
+          "label": "Ενεργοποίηση νέου σήματος"
+        },
+        "new_label_basis": {
+          "label": "Βάση νέας ετικέτας",
+          "options__1": {
+            "label": "Ημέρες δημοσίευσης"
+          },
+          "options__2": {
+            "label": "Ετικέτα"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Ετικέτα νέου σήματος",
+          "info": "Ισχύει όταν η βάση νέας ετικέτας έχει οριστεί σε 'Ετικέτα'"
+        },
+        "new_product_days": {
+          "label": "Ημέρες νέου προϊόντος",
+          "info": "Ορίστε τον αριθμό των ημερών μετά τις οποίες ένα προϊόν θεωρείται νέο. Ισχύει όταν η βάση νέας ετικέτας έχει οριστεί σε 'Ημέρες δημοσίευσης'. Τα προϊόντα που δημοσιεύονται εντός αυτού του χρονικού πλαισίου θα επισημαίνονται ως 'Νέα'",
+          "options__1": {
+            "label": "7 ημέρες"
+          },
+          "options__2": {
+            "label": "14 ημέρες"
+          },
+          "options__3": {
+            "label": "30 ημέρες"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Ρυθμίσεις σήματος προπαραγγελίας"
+        },
+        "enable_preorder_badge": {
+          "label": "Ενεργοποίηση σήματος προπαραγγελίας",
+          "info": "Όταν είναι ενεργοποιημένο το σήμα προπαραγγελίας, η σελίδα του προϊόντος θα εμφανίζει επίσης το κουμπί προπαραγγελίας (εάν το προϊόν πληροί τις προϋποθέσεις προπαραγγελίας)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Ρυθμίσεις σήματος περιορισμένης έκδοσης"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Ενεργοποίηση σήματος περιορισμένης έκδοσης"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Ετικέτα προϊόντος περιορισμένης έκδοσης",
+          "info": "Καθορίστε την ετικέτα προϊόντος για να εμφανίσετε το σήμα περιορισμένης έκδοσης"
+        },
+        "header_custom_badge": {
+          "content": "Ρυθμίσεις προσαρμοσμένου σήματος"
+        },
+        "paragraph_custom_badge": {
+          "content": "Προσθέστε ετικέτες στα προϊόντα με τη μορφή _badge_name"
+        },
+        "enable_custom_badge": {
+          "label": "Ενεργοποίηση προσαρμοσμένου σήματος"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Μέσα κοινωνικής δικτύωσης",
+      "settings": {
+        "header_share": {
+          "content": "Ρυθμίσεις κοινοποίησης στα κοινωνικά δίκτυα"
+        },
+        "enable_share_facebook": {
+          "label": "Ενεργοποίηση κοινοποίησης στο Facebook"
+        },
+        "enable_share_twitter": {
+          "label": "Ενεργοποίηση κοινοποίησης στο Twitter"
+        },
+        "enable_share_pinterest": {
+          "label": "Ενεργοποίηση κοινοποίησης στο Pinterest"
+        },
+        "enable_share_linkedin": {
+          "label": "Ενεργοποίηση κοινοποίησης στο Linkedin"
+        },
+        "header_socials": {
+          "content": "Οι λογαριασμοί μου στα κοινωνικά δίκτυα"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Συμπεριφορά αναζήτησης",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Ενεργοποίηση προτάσεων αναζήτησης"
+        },
+        "search_popular_keywords": {
+          "label": "Δημοφιλείς λέξεις-κλειδιά αναζήτησης",
+          "info": "Διαχωρίστε πολλές λέξεις-κλειδιά με κόμμα"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Μορφή νομίσματος",
+      "settings": {
+        "content": "Κωδικοί νομισμάτων",
+        "paragraph": "Οι τιμές καλαθιού και ολοκλήρωσης αγοράς εμφανίζουν πάντα κωδικούς νομισμάτων. Παράδειγμα: $1.00 USD.",
+        "currency_code_enabled": {
+          "label": "Εμφάνιση κωδικών νομισμάτων"
+        }
+      }
+    },
+    "cart": {
+      "name": "Ρυθμίσεις καλαθιού",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Στυλ φυσαλίδας",
+          "options__1": {
+            "label": "Καλάθι"
+          },
+          "options__2": {
+            "label": "Πλαίσιο"
+          },
+          "options__3": {
+            "label": "Κείμενο"
+          },
+          "options__4": {
+            "label": "Τσάντα"
+          }
+        },
+        "cart_type": {
+          "label": "Τύπος καλαθιού",
+          "drawer": {
+            "label": "Συρτάρι"
+          },
+          "page": {
+            "label": "Σελίδα"
+          }
+        },
+        "show_vendor": {
+          "label": "Εμφάνιση προμηθευτή"
+        },
+        "show_cart_note": {
+          "label": "Ενεργοποίηση σημείωσης καλαθιού"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Προϊόν περιτύλιξης δώρου",
+          "info": "Προσθέστε ένα προϊόν για να παρέχετε μια επιλογή περιτύλιξης δώρου στη σελίδα του καλαθιού"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Εμφάνιση εκτίμησης αποστολής"
+        },
+        "enable_cart_apply_code": {
+          "label": "Ενεργοποίηση εφαρμογής κωδικού έκπτωσης"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Γραμμή προόδου δωρεάν αποστολής"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Ενεργοποίηση γραμμής προόδου δωρεάν αποστολής"
+        },
+        "paragraph_no_free": {
+          "content": "+ Δεν πληρούνται οι προϋποθέσεις για δωρεάν αποστολή"
+        },
+        "paragraph_free": {
+          "content": "+ Πληρούνται οι προϋποθέσεις για δωρεάν αποστολή"
+        },
+        "shipping_text_color": {
+          "label": "Χρώμα κειμένου γραμμής"
+        },
+        "shipping_bar_color": {
+          "label": "Χρώμα φόντου γραμμής"
+        },
+        "free_shipping_threshold": {
+          "label": "Όριο δωρεάν αποστολής",
+          "info": "Εισαγάγετε ένα ακέραιο ποσό στο προεπιλεγμένο νόμισμα του καταστήματος. Μετατρέπεται αυτόματα για άλλα νομίσματα."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Ενεργοποίηση εφέ εορτασμού με κομφετί",
+          "info": "Το εφέ εορτασμού με κομφετί θα ενεργοποιηθεί όταν το καλάθι φτάσει στο ποσό της δωρεάν αποστολής"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Εικόνα Favicon",
+          "info": "Θα μειωθεί σε 32 x 32px"
+        }
+      }
+    },
+    "others": {
+      "name": "Άλλα",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Ενεργοποίηση εφέ αναβοσβήματος τίτλου",
+          "info": "Αλλάξτε τον τίτλο της καρτέλας του προγράμματος περιήγησης όταν η σελίδα είναι ανενεργή για να προσελκύσετε την προσοχή"
+        },
+        "enable_festival_effect": {
+          "label": "Ενεργοποίηση εφέ φεστιβάλ"
+        },
+        "festival": {
+          "label": "Φεστιβάλ",
+          "options__1": {
+            "label": "Χριστούγεννα"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Ενεργοποίηση επικάλυψης κεφαλίδας"
+        },
+        "header_overlay_position": {
+          "label": "Θέση επικάλυψης κεφαλίδας",
+          "options__1": {
+            "label": "Επάνω"
+          },
+          "options__2": {
+            "label": "Κάτω"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Ενεργοποίηση επικάλυψης λογότυπου"
+        },
+        "enable_christmas_snow": {
+          "label": "Ενεργοποίηση χριστουγεννιάτικου χιονιού"
+        },
+        "christmas_snow_duration": {
+          "label": "Διάρκεια χιονιού"
+        },
+        "enable_footer_overlay": {
+          "label": "Ενεργοποίηση επικάλυψης υποσέλιδου"
+        },
+        "cursor_style": {
+          "label": "Στυλ δρομέα",
+          "options__1": {
+            "label": "Προεπιλογή"
+          },
+          "options__2": {
+            "label": "Χριστουγεννιάτικη κάλτσα"
+          },
+          "options__3": {
+            "label": "Σκούφος του Άγιου Βασίλη"
+          },
+          "options__4": {
+            "label": "Χιονονιφάδα"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Εμφάνιση προϊόντος",
+        "media-layout": "Μέσα & διάταξη",
+        "content-info": "Περιεχόμενο & πληροφορίες",
+        "forms-interaction": "Φόρμες & αλληλεπίδραση",
+        "navigation-search": "Πλοήγηση & αναζήτηση",
+        "functional-widgets": "Λειτουργικά widget",
+        "team-social-proof": "Ομάδα & κοινωνική απόδειξη",
+        "custom-advanced": "Προσαρμογή & προχωρημένα"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Ενεργοποίηση πλήρους πλάτους"
+        },
+        "grid": {
+          "header_content": "Ρυθμίσεις πλέγματος",
+          "paragraph_content": "+ Ρυθμίσεις πλέγματος",
+          "label": "Πλέγμα"
+        },
+        "list": {
+          "header_content": "Ρυθμίσεις λίστας",
+          "paragraph_content": "+ Ρυθμίσεις λίστας",
+          "label": "Λίστα"
+        },
+        "slider": {
+          "header_content": "Ρυθμίσεις ρυθμιστή",
+          "paragraph_content": "+ Ρυθμίσεις ρυθμιστή",
+          "label": "Ρυθμιστής"
+        },
+        "scroll": {
+          "header_content": "Ρυθμίσεις κύλισης",
+          "paragraph_content": "+ Ρυθμίσεις κύλισης",
+          "label": "Κύλιση"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Ισχύει στην επιφάνεια εργασίας"
+        },
+        "show": {
+          "label": "Εμφάνιση στην επιφάνεια εργασίας"
+        }
+      },
+      "mobile": {
+        "header_content": "Ρυθμίσεις για κινητά",
+        "hide": {
+          "label": "Απόκρυψη σε κινητά"
+        },
+        "show": {
+          "label": "Εμφάνιση σε κινητά"
+        },
+        "effect": {
+          "info": "Ισχύει σε κινητά"
+        },
+        "disable_animation_effect": {
+          "label": "Απενεργοποίηση εφέ κίνησης σε κινητά"
+        }
+      },
+      "animation": {
+        "content": "Κινήσεις",
+        "image_behavior": {
+          "label": "Συμπεριφορά εικόνας",
+          "options__1": {
+            "label": "Καμία"
+          },
+          "options__2": {
+            "label": "Κίνηση περιβάλλοντος"
+          },
+          "options__3": {
+            "label": "Σταθερή θέση φόντου"
+          },
+          "options__4": {
+            "label": "Μεγέθυνση κατά την κύλιση"
+          },
+          "options__5": {
+            "label": "Κύλιση παράλλαξης"
+          },
+          "info": "Τα εφέ μεγέθυνσης και παράλλαξης είναι απενεργοποιημένα σε κινητά για βελτίωση της απόδοσης."
+        }
+      },
+      "padding": {
+        "header_content": "Εσωτερική απόσταση ενότητας",
+        "padding_top": {
+          "label": "Εσωτερική απόσταση επάνω"
+        },
+        "padding_bottom": {
+          "label": "Εσωτερική απόσταση κάτω"
+        }
+      },
+      "margin": {
+        "header_content": "Περιθώριο ενότητας",
+        "margin_top": {
+          "label": "Περιθώριο επάνω"
+        },
+        "margin_bottom": {
+          "label": "Περιθώριο κάτω"
+        }
+      },
+      "spacing": "Διάστημα",
+      "colors": {
+        "header_content": "Ρυθμίσεις χρωμάτων",
+        "scheme": {
+          "label": "Συνδυασμός χρωμάτων"
+        },
+        "foreground": {
+          "label": "Χρώμα προσκηνίου"
+        },
+        "background": {
+          "label": "Χρώμα φόντου"
+        },
+        "enable_custom_color": {
+          "label": "Ενεργοποίηση προσαρμοσμένου χρώματος"
+        },
+        "custom_color": {
+          "label": "Προσαρμοσμένο χρώμα"
+        }
+      },
+      "position": {
+        "label": "Θέση",
+        "options__1": {
+          "label": "Επάνω αριστερά"
+        },
+        "options__2": {
+          "label": "Επάνω κέντρο"
+        },
+        "options__3": {
+          "label": "Επάνω δεξιά"
+        },
+        "options__4": {
+          "label": "Μεσαία αριστερά"
+        },
+        "options__5": {
+          "label": "Μεσαία κέντρο"
+        },
+        "options__6": {
+          "label": "Μεσαία δεξιά"
+        },
+        "options__7": {
+          "label": "Κάτω αριστερά"
+        },
+        "options__8": {
+          "label": "Κάτω κέντρο"
+        },
+        "options__9": {
+          "label": "Κάτω δεξιά"
+        }
+      },
+      "text-alignment": {
+        "label": "Ευθυγράμμιση περιεχομένου"
+      },
+      "text-content": {
+        "header_content": "Επικεφαλίδα και περιγραφή",
+        "caption": {
+          "label": "Λεζάντα"
+        },
+        "heading": {
+          "label": "Επικεφαλίδα",
+          "decorative": {
+            "label": "Διακοσμητική επικεφαλίδα"
+          },
+          "hollow": {
+            "label": "Κούφια γραμματοσειρά"
+          },
+          "size": {
+            "label": "Μέγεθος επικεφαλίδας",
+            "options__1": {
+              "label": "Μικρό"
+            },
+            "options__2": {
+              "label": "Μεσαίο"
+            },
+            "options__3": {
+              "label": "Μεγάλο"
+            },
+            "options__4": {
+              "label": "Πολύ μεγάλο"
+            }
+          },
+          "uppercase": {
+            "label": "Επικεφαλίδα με κεφαλαία"
+          },
+          "color": {
+            "label": "Χρώμα επικεφαλίδας"
+          }
+        },
+        "description": {
+          "label": "Περιγραφή"
+        },
+        "effect": {
+          "label": "Εφέ κειμένου",
+          "options__1": {
+            "label": "Κανένα"
+          },
+          "options__2": {
+            "label": "Σκιά"
+          },
+          "options__3": {
+            "label": "Φόντο"
+          }
+        },
+        "limit_description_height": {
+          "label": "Περιορισμός ύψους περιγραφής"
+        }
+      },
+      "content": {
+        "header_content": "Ρυθμίσεις περιεχομένου",
+        "content_width": {
+          "label": "Πλάτος περιεχομένου",
+          "options__1": {
+            "label": "Στενό"
+          },
+          "options__2": {
+            "label": "Κανονικό"
+          },
+          "options__3": {
+            "label": "Ευρύ"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Ρυθμίσεις κάρτας",
+        "card_size": {
+          "label": "Μέγεθος κάρτας",
+          "options_1": {
+            "label": "Μικρό"
+          },
+          "options_2": {
+            "label": "Μεσαίο"
+          },
+          "options_3": {
+            "label": "Μεγάλο"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Εμφάνιση περιβλήματος κάρτας"
+        },
+        "card_wrapper_scheme": {
+          "label": "Χρωματικό σχέδιο περιβλήματος"
+        }
+      },
+      "columns": {
+        "label": "Αριθμός στηλών",
+        "options__1": {
+          "label": "1 στήλη"
+        },
+        "options__2": {
+          "label": "2 στήλες"
+        },
+        "options__3": {
+          "label": "3 στήλες"
+        },
+        "options__4": {
+          "label": "4 στήλες"
+        }
+      },
+      "banner": {
+        "header_content": "Ρυθμίσεις banner",
+        "top_content": "Ρυθμίσεις επάνω banner",
+        "height": {
+          "label": "Ύψος banner",
+          "options__1": {
+            "label": "Μικρό",
+            "info": "Συνιστάται .jpg 1800 x 600px"
+          },
+          "options__2": {
+            "label": "Μεσαίο",
+            "info": "Συνιστάται .jpg 1800 x 800px"
+          },
+          "options__3": {
+            "label": "Μεγάλο",
+            "info": "Συνιστάται .jpg 1800 x 1000px"
+          },
+          "options__4": {
+            "label": "Προσαρμογή"
+          },
+          "options__5": {
+            "label": "Στενό",
+            "info": "Συνιστάται .jpg 1800 x 300px"
+          }
+        },
+        "height_mobile": {
+          "info": "Συνιστάται .jpg 640 x 960px"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Εμφάνιση διαδρομής"
+        }
+      },
+      "icon": {
+        "label": "Εικονίδιο",
+        "groups": {
+          "shop": "Κατάστημα",
+          "shipping": "Αποστολή",
+          "order": "Παραγγελία",
+          "communication": "Επικοινωνία",
+          "tech": "Τεχνολογία",
+          "food_drink": "Φαγητό και ποτό",
+          "clothing": "Ρουχισμός",
+          "sports": "Αθλήματα",
+          "others": "Άλλα"
+        },
+        "options__1": {
+          "label": "Κανένα"
+        },
+        "options__2": {
+          "label": "Καλάθι"
+        },
+        "options__3": {
+          "label": "Επιθυμία"
+        },
+        "options__4": {
+          "label": "Έκπτωση"
+        },
+        "options__5": {
+          "label": "Νέο"
+        },
+        "options__6": {
+          "label": "Δημοφιλές"
+        },
+        "options__7": {
+          "label": "Δώρο"
+        },
+        "options__8": {
+          "label": "Φορτηγό"
+        },
+        "options__9": {
+          "label": "Αεροπλάνο"
+        },
+        "options__10": {
+          "label": "Ατμόπλοιο"
+        },
+        "options__11": {
+          "label": "Παρακολούθηση"
+        },
+        "options__12": {
+          "label": "Επιστροφή"
+        },
+        "options__13": {
+          "label": "Επιστροφή χρημάτων"
+        },
+        "options__14": {
+          "label": "Ασφάλεια"
+        },
+        "options__15": {
+          "label": "Κάρτα"
+        },
+        "options__16": {
+          "label": "Χρήματα"
+        },
+        "options__17": {
+          "label": "Τηλέφωνο"
+        },
+        "options__18": {
+          "label": "Email"
+        },
+        "options__19": {
+          "label": "Συνομιλία"
+        },
+        "options__20": {
+          "label": "24H"
+        },
+        "options__21": {
+          "label": "Υπηρεσία"
+        },
+        "options__22": {
+          "label": "Ερώτηση"
+        },
+        "options__23": {
+          "label": "Αποστολή"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Κάμερα"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Εκτύπωση"
+        },
+        "options__30": {
+          "label": "Σάρωση"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Apple"
+        },
+        "options__33": {
+          "label": "Καρότο"
+        },
+        "options__34": {
+          "label": "Λεμόνι"
+        },
+        "options__35": {
+          "label": "Μπέργκερ"
+        },
+        "options__36": {
+          "label": "Τούρτα"
+        },
+        "options__37": {
+          "label": "Καφές"
+        },
+        "options__38": {
+          "label": "Γάλα"
+        },
+        "options__39": {
+          "label": "Μπύρα"
+        },
+        "options__40": {
+          "label": "Παγωτό"
+        },
+        "options__41": {
+          "label": "Πιρούνι και κουτάλι"
+        },
+        "options__42": {
+          "label": "Διαμάντι"
+        },
+        "options__43": {
+          "label": "Ρολόι"
+        },
+        "options__44": {
+          "label": "Χάρακας"
+        },
+        "options__45": {
+          "label": "Μάτι"
+        },
+        "options__46": {
+          "label": "Κουδούνι"
+        },
+        "options__47": {
+          "label": "Φως"
+        },
+        "options__48": {
+          "label": "Μπαταρία"
+        },
+        "options__49": {
+          "label": "Αστέρι"
+        },
+        "options__50": {
+          "label": "Βιβλίο"
+        },
+        "options__51": {
+          "label": "Φόρεμα"
+        },
+        "options__52": {
+          "label": "Παντελόνι"
+        },
+        "options__53": {
+          "label": "Παπούτσι"
+        },
+        "options__54": {
+          "label": "Καπέλο"
+        },
+        "options__55": {
+          "label": "Φούστα"
+        },
+        "options__56": {
+          "label": "Μπλούζες"
+        },
+        "options__57": {
+          "label": "Σορτς"
+        },
+        "options__58": {
+          "label": "Κάλτσες"
+        },
+        "options__59": {
+          "label": "Τσάντα"
+        },
+        "options__60": {
+          "label": "Τρέξιμο"
+        },
+        "options__61": {
+          "label": "Άρση βαρών"
+        },
+        "options__62": {
+          "label": "Κολύμβηση"
+        },
+        "options__63": {
+          "label": "Ποδηλασία"
+        },
+        "options__64": {
+          "label": "Γιόγκα"
+        },
+        "options__65": {
+          "label": "Σκι"
+        },
+        "options__66": {
+          "label": "Ημερολόγιο"
+        }
+      },
+      "media": {
+        "header_content": "Ρυθμίσεις πολυμέσων",
+        "media_fit": {
+          "label": "Προσαρμογή πολυμέσων",
+          "options__1": {
+            "label": "Κάλυψη"
+          },
+          "options__2": {
+            "label": "Περιέχει"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Ρυθμίσεις εικόνας",
+        "image_picker": {
+          "label": "Επιλογή εικόνας"
+        },
+        "show_image": {
+          "label": "Εμφάνιση εικόνας"
+        },
+        "show_background_image": {
+          "label": "Εμφάνιση εικόνας φόντου"
+        },
+        "background_image_picker": {
+          "label": "Εικόνα φόντου"
+        },
+        "image_fixed": {
+          "label": "Σταθερή θέση εικόνας"
+        },
+        "image_opacity": {
+          "label": "Αδιαφάνεια εικόνας"
+        },
+        "image_blur": {
+          "label": "Θόλωση εικόνας"
+        },
+        "image_overlay_opacity": {
+          "label": "Αδιαφάνεια επικάλυψης εικόνας"
+        },
+        "image_width": {
+          "label": "Πλάτος εικόνας",
+          "options__1": {
+            "label": "Μικρό"
+          },
+          "options__2": {
+            "label": "Μεσαίο"
+          },
+          "options__3": {
+            "label": "Μεγάλο"
+          }
+        },
+        "image_height": {
+          "label": "Ύψος εικόνας",
+          "options__1": {
+            "label": "Μικρό"
+          },
+          "options__2": {
+            "label": "Μεσαίο"
+          },
+          "options__3": {
+            "label": "Μεγάλο"
+          },
+          "options__4": {
+            "label": "Προσαρμογή"
+          }
+        },
+        "image_ratio": {
+          "label": "Αναλογία εικόνας",
+          "options__1": {
+            "label": "Τετράγωνο(1:1)"
+          },
+          "options__2": {
+            "label": "Κατακόρυφο(4:5)"
+          },
+          "options__3": {
+            "label": "Οριζόντιο(8:5)"
+          },
+          "options__4": {
+            "label": "Πανοραμικό(16:9)"
+          },
+          "options__5": {
+            "label": "Στενό(20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Ρυθμίσεις βίντεο",
+        "video": {
+          "label": "Βίντεο",
+          "info": "Συνιστάται η μεταφόρτωση σύντομων βίντεο 10-15 δευτερολέπτων για βελτιστοποίηση της ταχύτητας φόρτωσης και της εμπειρίας."
+        },
+        "video_url": {
+          "label": "Ενσωμάτωση URL βίντεο",
+          "info": "Χρησιμοποιήστε ένα URL YouTube ή Vimeo"
+        },
+        "enable_controls": {
+          "label": "Ενεργοποίηση στοιχείων ελέγχου βίντεο"
+        },
+        "enable_autoload": {
+          "label": "Ενεργοποίηση αυτόματης φόρτωσης βίντεο",
+          "info": "Σκεφτείτε να το απενεργοποιήσετε για να βελτιώσετε το SEO όταν το βίντεο βρίσκεται στην κύρια περιοχή της πρώτης οθόνης."
+        },
+        "enable_looping": {
+          "label": "Ενεργοποίηση επανάληψης βίντεο"
+        },
+        "cover_image": {
+          "label": "Εικόνα εξωφύλλου"
+        },
+        "video_overlay_opacity": {
+          "label": "Αδιαφάνεια επικάλυψης βίντεο"
+        },
+        "video_width": {
+          "label": "Πλάτος βίντεο"
+        },
+        "video_height": {
+          "label": "Ύψος βίντεο"
+        }
+      },
+      "seo": {
+        "header_content": "Βελτιστοποίηση SEO",
+        "seo_title": {
+          "label": "Τίτλος ενότητας",
+          "info": "Βοηθά τις συσκευές να περιγράψουν αυτήν την ενότητα, βελτιώνοντας τις βαθμολογίες SEO"
+        },
+        "if_as_main_area": {
+          "label": "Ως κύρια περιοχή στην πρώτη οθόνη",
+          "info": "Εάν οριστεί ως η κύρια περιοχή πάνω από την αναδίπλωση, θα βελτιστοποιηθεί για να βελτιώσει τη βαθμολογία SEO. Μάθετε περισσότερα για το [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Επιλογή συλλογής προϊόντων"
+      },
+      "url": {
+        "label": "Επιλογή συνδέσμου"
+      },
+      "link-list": {
+        "label": "Μενού"
+      },
+      "social-list": {
+        "header_content": "Ρυθμίσεις κοινωνικών μέσων",
+        "show_social": {
+          "label": "Εμφάνιση κοινωνικών μέσων"
+        },
+        "social_style": {
+          "label": "Στυλ κοινωνικών μέσων",
+          "options__1": {
+            "label": "Εικονίδιο"
+          },
+          "options__2": {
+            "label": "Περίγραμμα"
+          },
+          "options__3": {
+            "label": "Περίβλημα"
+          }
+        },
+        "social_type": {
+          "label": "Τύπος κοινωνικού μέσου"
+        }
+      },
+      "product-list": {
+        "label": "Επιλογή λίστας προϊόντων"
+      },
+      "product": {
+        "label": "Επιλογή προϊόντος"
+      },
+      "article": {
+        "label": "Επιλογή άρθρου"
+      },
+      "blog": {
+        "label": "Επιλογή ιστολογίου"
+      },
+      "slider": {
+        "header_content": "Ρυθμίσεις ρυθμιστή",
+        "paragraph_content": "+ Ρυθμίσεις ρυθμιστή",
+        "enable_desktop_slider": {
+          "label": "Ενεργοποίηση ρυθμιστή στην επιφάνεια εργασίας"
+        },
+        "enable_mobile_slider": {
+          "label": "Ενεργοποίηση ρυθμιστή στο κινητό"
+        },
+        "enable_slider_overlay": {
+          "label": "Ενεργοποίηση επικάλυψης ρυθμιστή"
+        },
+        "auto_rotate": {
+          "label": "Ενεργοποίηση αυτόματης αναπαραγωγής"
+        },
+        "change_slides_speed": {
+          "label": "Διάστημα αυτόματης αναπαραγωγής"
+        },
+        "show_nav_buttons": {
+          "label": "Εμφάνιση κουμπιών πλοήγησης"
+        },
+        "nav_button_style": {
+          "label": "Στυλ κουμπιών πλοήγησης",
+          "options__1": {
+            "label": "Απλό"
+          },
+          "options__2": {
+            "label": "Περίγραμμα"
+          },
+          "options__3": {
+            "label": "Συμπαγές"
+          },
+          "options__4": {
+            "label": "Κυμαινόμενο"
+          }
+        },
+        "show_page_dots": {
+          "label": "Εμφάνιση κουκκίδων σελιδοποίησης"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Στυλ σελιδοποίησης",
+          "options__1": {
+            "label": "Σελιδοποιητής"
+          },
+          "options__2": {
+            "label": "Φόρτωση περισσότερων"
+          },
+          "options__3": {
+            "label": "Άπειρη φόρτωση"
+          }
+        },
+        "items_per_page": {
+          "label": "Αντικείμενα ανά σελίδα"
+        }
+      },
+      "button": {
+        "header_content": "Ρυθμίσεις κουμπιού",
+        "header_primary_content": "Κύριο κουμπί",
+        "header_secondary_content": "Δευτερεύον κουμπί",
+        "show_button": {
+          "label": "Εμφάνιση κουμπιού"
+        },
+        "button_label": {
+          "label": "Ετικέτα κουμπιού",
+          "info": "Αφήστε το κενό για να αποκρύψετε το κουμπί"
+        },
+        "button_link": {
+          "label": "Σύνδεσμος κουμπιού"
+        },
+        "button_style": {
+          "label": "Στυλ κουμπιού",
+          "options__1": {
+            "label": "Κύριο"
+          },
+          "options__2": {
+            "label": "Δευτερεύον"
+          }
+        },
+        "button_arrow": {
+          "label": "Το κουμπί εμφανίζει βέλος"
+        }
+      },
+      "newsletter": {
+        "header_content": "Ενημερωτικό δελτίο",
+        "show_newsletter": {
+          "label": "Εμφάνιση ενημερωτικού δελτίου",
+          "info": "Κάθε εγγραφή θα δημιουργήσει έναν πελάτη στο κατάστημά σας."
+        },
+        "input_style": {
+          "label": "Στυλ εισαγωγής",
+          "options__1": {
+            "label": "Κανονικό"
+          },
+          "options__2": {
+            "label": "Γραμμή"
+          },
+          "options__3": {
+            "label": "Ξεχωριστό"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Συγγραφέας",
+        "name": {
+          "label": "Όνομα συγγραφέα"
+        },
+        "avatar": {
+          "label": "Avatar συγγραφέα"
+        },
+        "show_verified": {
+          "label": "Εμφάνιση επαληθευμένου"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Κωδικός έκπτωσης"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Προεπιλεγμένη ανάπτυξη"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Εμφάνιση προτεινόμενων προϊόντων"
+        },
+        "type": {
+          "label": "Μέθοδος προτάσεων",
+          "info": "Οι έξυπνες προτάσεις θα προτείνουν αυτόματα σχετικά προϊόντα με βάση το πρόσφατο ιστορικό περιήγησης",
+          "options__1": {
+            "label": "Έξυπνες"
+          },
+          "options__2": {
+            "label": "Μη αυτόματες"
+          }
+        },
+        "header_auto": {
+          "content": "Ρυθμίσεις έξυπνων προτάσεων"
+        },
+        "paragraph_auto": {
+          "content": "+ Ρυθμίσεις έξυπνων προτάσεων"
+        },
+        "auto_limit": {
+          "label": "Μέγιστος αριθμός προϊόντων για εμφάνιση"
+        },
+        "header_manual": {
+          "content": "Ρυθμίσεις μη αυτόματων προτάσεων"
+        },
+        "paragraph_manual": {
+          "content": "+ Ρυθμίσεις μη αυτόματων προτάσεων"
+        }
+      }
+    },
+    "apps": {
+      "name": "Εφαρμογές",
+      "settings": {
+        "include_margins": {
+          "label": "Οι αποστάσεις ενότητας να είναι ίδιες με το θέμα"
+        }
+      },
+      "presets": {
+        "name": "Εφαρμογές"
+      }
+    },
+    "breadcrumb": {
+      "name": "Breadcrumb"
+    },
+    "announcement-bar": {
+      "name": "Μπάρα ανακοινώσεων",
+      "settings": {
+        "social_media": {
+          "content": "Social media"
+        },
+        "show_social": {
+          "label": "Εμφάνιση social media"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Ανακοίνωση",
+          "settings": {
+            "content": {
+              "label": "Ανακοίνωση"
+            },
+            "link": {
+              "label": "Σύνδεσμος"
+            }
+          }
+        },
+        "link": {
+          "name": "Γρήγορος σύνδεσμος",
+          "settings": {
+            "text": {
+              "label": "Κείμενο"
+            },
+            "link": {
+              "label": "Σύνδεσμος"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Μπάρα ανακοινώσεων"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Απρόσκοπτη κύλιση",
+      "settings": {
+        "direction": {
+          "label": "Κατεύθυνση κύλισης",
+          "options__1": {
+            "label": "Προς τα αριστερά"
+          },
+          "options__2": {
+            "label": "Προς τα δεξιά"
+          }
+        },
+        "gap": {
+          "label": "Απόσταση κελιών"
+        },
+        "speed": {
+          "label": "Ταχύτητα",
+          "info": "Η απόσταση που μετακινείται ανά δευτερόλεπτο, σε px"
+        },
+        "display_border_blur": {
+          "label": "Εμφάνιση θολώματος περιγράμματος"
+        },
+        "enable_scroll_synergy": {
+          "label": "Ενεργοποίηση συνέργειας κύλισης"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Κείμενο",
+          "settings": {
+            "content": {
+              "label": "Περιεχόμενο"
+            },
+            "font_size": {
+              "label": "Μέγεθος γραμματοσειράς"
+            },
+            "font_weight": {
+              "label": "Πάχος γραμματοσειράς",
+              "options__1": {
+                "label": "Λεπτό"
+              },
+              "options__2": {
+                "label": "Ελαφρύ"
+              },
+              "options__3": {
+                "label": "Κανονικό"
+              },
+              "options__4": {
+                "label": "Έντονο"
+              },
+              "options__5": {
+                "label": "Μαύρο"
+              },
+              "info": "Οι επιλογές πάχους γραμματοσειράς εξαρτώνται από την επιλεγμένη οικογένεια γραμματοσειρών. Ορισμένες υποστηρίζουν λιγότερα πάχη"
+            },
+            "header_custom_color": {
+              "content": "Ρυθμίσεις προσαρμοσμένου χρώματος"
+            }
+          }
+        },
+        "icon": {
+          "name": "Εικονίδιο",
+          "settings": {
+            "icon_size": {
+              "label": "Μέγεθος εικονιδίου"
+            },
+            "header_custom_color": {
+              "content": "Ρυθμίσεις προσαρμοσμένου χρώματος"
+            }
+          }
+        },
+        "image": {
+          "name": "Εικόνα",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 100 x 100px .jpg"
+            },
+            "image_size": {
+              "label": "Μέγεθος εικόνας"
+            },
+            "image_rotate": {
+              "label": "Γωνία περιστροφής εικόνας"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Διαχωριστικό",
+          "settings": {
+            "width": {
+              "label": "Πλάτος διαχωριστικού"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Απρόσκοπτη κύλιση"
+      }
+    },
+    "countdown": {
+      "name": "Αντίστροφη μέτρηση",
+      "settings": {
+        "show": {
+          "label": "Εμφάνιση αντίστροφης μέτρησης"
+        },
+        "simple_style": {
+          "label": "Ενεργοποίηση απλού στυλ"
+        },
+        "countdown_header": {
+          "content": "Ρυθμίσεις αντίστροφης μέτρησης"
+        },
+        "end_time": {
+          "label": "Ώρα λήξης",
+          "info": "Μορφή ώρας λήξης: yyyy-mm-dd hh:mm, π.χ., 2024-05-01 12:25, χρησιμοποιεί τις ρυθμίσεις ζώνης ώρας του καταστήματος, [Τροποποίηση ζώνης ώρας καταστήματος](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Μήνυμα μετά τη λήξη"
+        },
+        "hide_when_end": {
+          "label": "Απόκρυψη αντίστροφης μέτρησης μετά τη λήξη"
+        },
+        "timer_background_color": {
+          "label": "Χρώμα φόντου χρονομέτρου"
+        },
+        "timer_foreground_color": {
+          "label": "Χρώμα κειμένου χρονομέτρου"
+        }
+      },
+      "presets": {
+        "name": "Αντίστροφη μέτρηση"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Μικρογραφίες συλλογής",
+      "settings": {
+        "style": {
+          "label": "Στυλ διάταξης",
+          "options__1": {
+            "label": "Οριζόντια"
+          },
+          "options__2": {
+            "label": "Κάθετη"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Προσαρμογή για διαφανή εικόνα",
+          "info": "Εάν η εικόνα της συλλογής έχει διαφανές φόντο, συνιστάται να ενεργοποιήσετε αυτήν την επιλογή για βέλτιστη εμφάνιση."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Συλλογή",
+          "settings": {
+            "heading": {
+              "info": "Αφήστε το κενό για να χρησιμοποιήσετε τον τίτλο της επιλεγμένης συλλογής"
+            },
+            "image": {
+              "info": "Συνιστάται 200 x 200px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Μικρογραφίες συλλογής"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Στενή εικόνα banner",
+      "settings": {
+        "image_mobile": {
+          "info": "Συνιστάται 640 x 150px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Στενή εικόνα banner"
+      }
+    },
+    "drawer": {
+      "name": "Πλαϊνό συρτάρι"
+    },
+    "cart-drawer": {
+      "name": "Συρτάρι καλαθιού",
+      "settings": {
+        "paragraph": {
+          "content": "Για να εμφανίσετε το συρτάρι καλαθιού, μεταβείτε στις [Ρυθμίσεις προτύπου](/editor?context=theme&category=cart) και επιλέξτε \"Συρτάρι\" ως τύπο καλαθιού στις ρυθμίσεις καλαθιού."
+        },
+        "header_empty": {
+          "content": "Ρυθμίσεις άδειου καλαθιού"
+        },
+        "header_not_empty": {
+          "content": "Ρυθμίσεις μη άδειου καλαθιού"
+        },
+        "show_complementary_products": {
+          "label": "Εμφάνιση συμπληρωματικών προϊόντων",
+          "info": "Εμφάνιση προϊόντων που σχετίζονται με το πιο πρόσφατα προστιθέμενο στοιχείο καλαθιού. Προσθέστε πρώτα συμπληρωματικά προϊόντα στα στοιχεία"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Περιοχή και γλώσσα",
+      "settings": {
+        "show_filter": {
+          "label": "Εμφάνιση αναζήτησης"
+        },
+        "show_regions": {
+          "label": "Εμφάνιση περιοχών"
+        },
+        "show_languages": {
+          "label": "Εμφάνιση γλωσσών"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Συρτάρι αναζήτησης"
+    },
+    "quick-add-drawer": {
+      "name": "Συρτάρι γρήγορης αγοράς",
+      "settings": {
+        "product": {
+          "label": "Προεπισκόπηση προϊόντος",
+          "info": "Λάβετε υπόψη ότι το προϊόν προεπισκόπησης προορίζεται μόνο για δοκιμή διάταξης και στυλ"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Πίνακας σύγκρισης προϊόντων",
+      "settings": {
+        "header_content": {
+          "content": "Ρυθμίσεις πίνακα"
+        },
+        "show_variant_options": {
+          "label": "Εμφάνιση επιλογών παραλλαγής",
+          "info": "Ελέγχει εάν θα εμφανίζονται τα χαρακτηριστικά παραλλαγής προϊόντος (όπως χρώμα, μέγεθος κ.λπ.) στον πίνακα σύγκρισης"
+        },
+        "show_weight": {
+          "label": "Εμφάνιση βάρους προϊόντος"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Metafield κατηγορίας",
+          "settings": {
+            "key": {
+              "label": "Κλειδί χαρακτηριστικού"
+            },
+            "label": {
+              "label": "Ετικέτα χαρακτηριστικού",
+              "info": "Προσαρμόσιμη τιμή ετικέτας"
+            },
+            "paragraph__1": {
+              "content": "Η τιμή κλειδιού των metafields μπορεί να οριστεί και να προβληθεί μέσω της περιοχής 'Ρυθμίσεις' > 'Metafields' στην διαχείριση του Shopify. Για περισσότερες λεπτομέρειες, ανατρέξτε στα [Προσαρμοσμένα Metafields](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Τα metafields κατηγορίας είναι ενσωματωμένα metafields του Shopify με το namespace 'shopify'. Για περισσότερες λεπτομέρειες, ανατρέξτε στα [Metafields κατηγορίας](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Προσαρμοσμένο metafield",
+          "settings": {
+            "key": {
+              "label": "Κλειδί χαρακτηριστικού"
+            },
+            "label": {
+              "label": "Ετικέτα χαρακτηριστικού"
+            },
+            "paragraph": {
+              "content": "Η τιμή-κλειδί των μεταπεδίων μπορεί να οριστεί και να προβληθεί μέσω της περιοχής «Ρυθμίσεις» > «Μεταπεδία» στην διαχείριση του Shopify. Για περισσότερες λεπτομέρειες, ανατρέξτε στα [Προσαρμοσμένα μεταπεδία](https://help.shopify.com/en/manual/custom-data/metafields). Οι υποστηριζόμενοι τύποι τιμών περιλαμβάνουν Ημερομηνία, Χρήματα, Βάρος, Ημερομηνία και ώρα, Αξιολόγηση, Χρώμα, Κείμενο μίας γραμμής, Ακέραιος αριθμός, Δεκαδικός αριθμός, Διάσταση και Όγκος. Δεν υποστηρίζεται η λίστα τιμών."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Πίνακας σύγκρισης προϊόντων"
+      }
+    },
+    "testimonial": {
+      "name": "Μαρτυρίες",
+      "settings": {
+        "paragraph": {
+          "content": "Προσθέστε αρκετά μπλοκ για να ενεργοποιήσετε την κύλιση"
+        },
+        "direction": {
+          "label": "Κατεύθυνση κύλισης",
+          "options__1": {
+            "label": "Ίδια"
+          },
+          "options__2": {
+            "label": "Αντίθετη"
+          }
+        },
+        "speed": {
+          "label": "Ταχύτητα",
+          "info": "Η απόσταση που διανύεται ανά δευτερόλεπτο, σε px"
+        },
+        "star_color": {
+          "label": "Χρώμα αστεριού"
+        },
+        "enlarge_first_letter": {
+          "label": "Μεγέθυνση του πρώτου γράμματος"
+        },
+        "image": {
+          "info": "Συνιστάται .jpg 800 x 600px"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Κριτική πελάτη",
+          "settings": {
+            "rating": {
+              "label": "Αξιολόγηση"
+            },
+            "content": {
+              "label": "Περιεχόμενο κριτικής"
+            },
+            "author_avatar": {
+              "info": "Συνιστάται .jpg 50 x 50px"
+            }
+          }
+        },
+        "image": {
+          "name": "Εικόνα",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται .jpg 400 x 300px"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Μαρτυρίες"
+      }
+    },
+    "custom-section-header": {
+      "name": "Προσαρμοσμένη κεφαλίδα ενότητας",
+      "settings": {
+        "header_header": {
+          "content": "Ρυθμίσεις κεφαλίδας ενότητας"
+        },
+        "show_section_header": {
+          "label": "Εμφάνιση κεφαλίδας ενότητας"
+        },
+        "water_text": {
+          "label": "Υδατογράφημα κειμένου φόντου"
+        },
+        "show_title_bottom_line": {
+          "label": "Εμφάνιση κάτω γραμμής"
+        }
+      },
+      "presets": {
+        "name": "Προσαρμοσμένη κεφαλίδα ενότητας"
+      }
+    },
+    "custom-liquid": {
+      "name": "Προσαρμοσμένο liquid",
+      "settings": {
+        "custom_liquid": {
+          "label": "Κώδικας Liquid",
+          "info": "Προσθέστε αποσπάσματα εφαρμογών ή άλλο κώδικα για να δημιουργήσετε προηγμένες προσαρμογές. [Μάθετε περισσότερα](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Προσαρμοσμένο liquid"
+      }
+    },
+    "contact-form": {
+      "name": "Φόρμα επικοινωνίας",
+      "settings": {
+        "heading": {
+          "label": "Επικεφαλίδα φόρμας"
+        },
+        "description": {
+          "label": "Περιγραφή φόρμας"
+        },
+        "show_form_phone": {
+          "label": "Εμφάνιση πεδίου αριθμού τηλεφώνου"
+        },
+        "form_first": {
+          "label": "Η φόρμα εμφανίζεται πρώτη"
+        },
+        "header_more": {
+          "content": "Περισσότερες πληροφορίες επικοινωνίας"
+        },
+        "show_more_contact": {
+          "label": "Εμφάνιση περισσότερων πληροφοριών επικοινωνίας"
+        },
+        "more_address": {
+          "label": "Διεύθυνση επικοινωνίας"
+        },
+        "more_phone": {
+          "label": "Τηλέφωνο επικοινωνίας"
+        },
+        "more_email": {
+          "label": "Email επικοινωνίας"
+        },
+        "more_business_hours": {
+          "label": "Ώρες λειτουργίας"
+        }
+      },
+      "presets": {
+        "name": "Φόρμα επικοινωνίας"
+      }
+    },
+    "popup": {
+      "name": "Αναδυόμενη ειδοποίηση"
+    },
+    "popup-newsletter": {
+      "name": "Αναδυόμενο παράθυρο εκδηλώσεων",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Απενεργοποίηση για συνδεδεμένους χρήστες",
+          "info": "Δεν ισχύει όταν το θέμα βρίσκεται σε λειτουργία επεξεργασίας."
+        },
+        "delay": {
+          "label": "Χρόνος καθυστέρησης",
+          "info": "Η καθυστέρηση δεν ισχύει όταν το θέμα βρίσκεται σε λειτουργία επεξεργασίας."
+        },
+        "frequency": {
+          "label": "Συχνότητα εμφάνισης"
+        },
+        "image": {
+          "info": "Συνιστάται .jpg 360 x 480px. Δεν εμφανίζεται σε κινητά για να πληροί τις οδηγίες παρεμβολής της Google για βελτιωμένο SEO"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Επικεφαλίδα"
+        },
+        "text": {
+          "name": "Κείμενο"
+        },
+        "newsletter": {
+          "name": "Φόρμα εγγραφής"
+        },
+        "buttons": {
+          "name": "Κουμπιά"
+        },
+        "social_list": {
+          "name": "Λίστα κοινωνικών μέσων"
+        },
+        "discount": {
+          "name": "Έκπτωση"
+        },
+        "countdown": {
+          "name": "Αντίστροφη μέτρηση"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Αναδυόμενο παράθυρο επαλήθευσης ηλικίας",
+      "settings": {
+        "debug_mode": {
+          "label": "Ενεργοποίηση λειτουργίας εντοπισμού σφαλμάτων",
+          "info": "Επιβάλλετε την εμφάνιση του αναδυόμενου παραθύρου επαλήθευσης ηλικίας σε κάθε ανανέωση μόνο για σκοπούς επεξεργασίας. Βεβαιωθείτε ότι έχετε απενεργοποιήσει τη [λειτουργία εντοπισμού σφαλμάτων] κατά την εκκίνηση του καταστήματός σας."
+        },
+        "header_background": {
+          "content": "Ρυθμίσεις φόντου"
+        },
+        "paragraph_message": {
+          "content": "+ Μήνυμα για ανηλίκους"
+        },
+        "declined_heading": {
+          "label": "Επικεφαλίδα απόρριψης"
+        },
+        "declined_description": {
+          "label": "Περιγραφή απόρριψης"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Γραμμή εργαλείων",
+      "settings": {
+        "position": {
+          "label": "Θέση εμφάνισης",
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Δεξιά"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Αναζήτηση"
+        },
+        "global": {
+          "name": "Γλώσσα και περιοχή"
+        },
+        "phone": {
+          "name": "Τηλέφωνο",
+          "settings": {
+            "phone": {
+              "label": "Τηλέφωνο"
+            }
+          }
+        },
+        "email": {
+          "name": "Email",
+          "settings": {
+            "email": {
+              "label": "Email"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Αναδυόμενο παράθυρο εκδηλώσεων",
+          "settings": {
+            "icon": {
+              "label": "Εικονίδιο",
+              "options__1": {
+                "label": "Email"
+              },
+              "options__2": {
+                "label": "Δώρο"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Λίστα λογοτύπων",
+      "settings": {
+        "enable_gray": {
+          "label": "Ενεργοποίηση κλίμακας του γκρι"
+        },
+        "enable_chaser_light": {
+          "label": "Ενεργοποίηση εφέ φωτός κυνηγού",
+          "info": "Το εφέ φωτός κυνηγού είναι διαθέσιμο μόνο όταν είναι ενεργοποιημένη η κλίμακα του γκρι"
+        },
+        "interval": {
+          "label": "Διάστημα φωτισμού"
+        },
+        "new_tab_open": {
+          "label": "Άνοιγμα σε νέα καρτέλα",
+          "info": "Άνοιγμα του συνδέσμου σε νέα καρτέλα, εφαρμόσιμο για εξωτερικούς συνδέσμους"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Λογότυπο",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 300 x 300px .png"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Λίστα λογοτύπων"
+      }
+    },
+    "text-with-icons": {
+      "name": "Κείμενο με εικονίδια",
+      "settings": {
+        "icon_size": {
+          "label": "Μέγεθος εικονιδίου",
+          "options__1": {
+            "label": "Μικρό"
+          },
+          "options__2": {
+            "label": "Μεσαίο"
+          },
+          "options__3": {
+            "label": "Μεγάλο"
+          }
+        },
+        "hide_description": {
+          "label": "Απόκρυψη περιγραφής σε κινητά",
+          "info": "Για να γίνει η διάταξη για κινητά πιο συμπαγής, μπορείτε να επιλέξετε να αποκρύψετε την περιγραφή"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Κείμενο εικονιδίου",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 100 x 100px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Κείμενο με εικονίδια"
+      }
+    },
+    "video-banner": {
+      "name": "Μπάνερ βίντεο",
+      "settings": {
+        "video_height": {
+          "label": "Ύψος βίντεο",
+          "options__1": {
+            "label": "Προσαρμογή"
+          },
+          "options__2": {
+            "label": "Μικρό"
+          },
+          "options__3": {
+            "label": "Μεσαίο"
+          },
+          "options__4": {
+            "label": "Μεγάλο"
+          }
+        }
+      },
+      "presets": {
+        "name": "Μπάνερ βίντεο"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Μπάνερ σύγκρισης εικόνων",
+      "settings": {
+        "comparison_direction": {
+          "label": "Κατεύθυνση σύγκρισης",
+          "options__1": {
+            "label": "Οριζόντια σύγκριση"
+          },
+          "options__2": {
+            "label": "Κάθετη σύγκριση"
+          }
+        },
+        "header_before": {
+          "content": "Ρυθμίσεις πριν"
+        },
+        "before_image": {
+          "label": "Εικόνα πριν"
+        },
+        "before_heading": {
+          "label": "Επικεφαλίδα πριν"
+        },
+        "before_heading_color": {
+          "label": "Χρώμα επικεφαλίδας πριν"
+        },
+        "header_after": {
+          "content": "Ρυθμίσεις μετά"
+        },
+        "after_image": {
+          "label": "Εικόνα μετά"
+        },
+        "after_heading": {
+          "label": "Επικεφαλίδα μετά"
+        },
+        "after_heading_color": {
+          "label": "Χρώμα επικεφαλίδας μετά"
+        }
+      },
+      "presets": {
+        "name": "Μπάνερ σύγκρισης εικόνων"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Μπάνερ σημείων πρόσβασης εικόνας",
+      "settings": {
+        "enable_open_first": {
+          "label": "Άνοιγμα πρώτου σημείου πρόσβασης από προεπιλογή"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Σημείο πρόσβασης",
+          "settings": {
+            "vertical_position": {
+              "label": "Κάθετη θέση"
+            },
+            "horizontal_position": {
+              "label": "Οριζόντια θέση"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Μπάνερ σημείων πρόσβασης εικόνας"
+      }
+    },
+    "image-text-list": {
+      "name": "Λίστα εικόνας-κειμένου",
+      "blocks": {
+        "image_text": {
+          "name": "Εικόνα-κείμενο",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Λίστα εικόνας-κειμένου"
+      }
+    },
+    "map-banner": {
+      "name": "Χάρτης",
+      "settings": {
+        "map_image": {
+          "label": "Εικόνα χάρτη",
+          "info": "Εάν δεν προστεθεί κώδικας χάρτη, θα εμφανιστεί αυτή η εικόνα. Συνιστάται 1800 x 800px .jpg"
+        },
+        "map_iframe": {
+          "label": "Κώδικας ενσωμάτωσης Google Maps",
+          "info": "Χρησιμοποιήστε τη μορφή <iframe></iframe>. Για λεπτομερείς οδηγίες, ανατρέξτε στο [Πώς να λάβετε κώδικα ενσωμάτωσης χάρτη](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Χάρτης"
+      }
+    },
+    "image-gallery": {
+      "name": "Συλλογή εικόνων",
+      "blocks": {
+        "image": {
+          "name": "Εικόνα",
+          "settings": {
+            "columns": {
+              "label": "Πλάτος"
+            },
+            "rows": {
+              "label": "Ύψος"
+            },
+            "header_title": {
+              "content": "Ρυθμίσεις επικεφαλίδας"
+            },
+            "mobile_columns": {
+              "label": "Πλάτος"
+            },
+            "mobile_rows": {
+              "label": "Ύψος"
+            },
+            "image": {
+              "info": "Το ελάχιστο συνιστώμενο μέγεθος μονάδας είναι 400 x 300px .jpg, [δείτε λεπτομέρειες](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Το ελάχιστο συνιστώμενο μέγεθος μονάδας είναι 320 x 240px .jpg, [δείτε λεπτομέρειες](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Θέση επικεφαλίδας"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Συλλογή εικόνων"
+      }
+    },
+    "composite-display": {
+      "name": "Σύνθετη οθόνη",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Πλάτος στήλης",
+            "options__1": {
+              "label": "Μικρό"
+            },
+            "options__2": {
+              "label": "Μεσαίο"
+            },
+            "options__3": {
+              "label": "Μεγάλο"
+            }
+          }
+        },
+        "image": {
+          "name": "Εικόνα",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 640 x 480px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Βίντεο"
+        },
+        "content": {
+          "name": "Περιεχόμενο"
+        },
+        "product": {
+          "name": "Προϊόν"
+        }
+      },
+      "presets": {
+        "name": "Σύνθετη οθόνη"
+      }
+    },
+    "search-banner": {
+      "name": "Μπάνερ αναζήτησης",
+      "presets": {
+        "name": "Μπάνερ αναζήτησης"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Κολλώδεις κάρτες εικόνας",
+      "blocks": {
+        "image_card": {
+          "name": "Κάρτα εικόνας",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Κολλώδεις κάρτες εικόνας"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Μεγέθυνση φακού κειμένου",
+      "settings": {
+        "paragraph": {
+          "content": "Για βελτίωση της ομαλότητας σε κινητά, το εφέ ζουμ κειμένου δεν είναι διαθέσιμο σε κινητά"
+        },
+        "heading": {
+          "info": "Δεν συνιστάται μεγάλο περιεχόμενο"
+        }
+      },
+      "presets": {
+        "name": "Μεγέθυνση φακού κειμένου"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Ανάπτυξη εικόνας κύλισης",
+      "settings": {
+        "image_original_size": {
+          "label": "Αρχικό μέγεθος εικόνας",
+          "options__1": {
+            "label": "Μικρό"
+          },
+          "options__2": {
+            "label": "Μεσαίο"
+          },
+          "options__3": {
+            "label": "Μεγάλο"
+          }
+        },
+        "heading": {
+          "label": "Επικεφαλίδα"
+        },
+        "description": {
+          "label": "Περιγραφή"
+        }
+      },
+      "presets": {
+        "name": "Ανάπτυξη εικόνας κύλισης"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Ενεργοποίηση κομφετί",
+      "settings": {
+        "trigger_position": {
+          "label": "Θέση ενεργοποίησης",
+          "info": "Επιλέξτε πού στη σελίδα θα πρέπει να ενεργοποιηθεί το εφέ κομφετί.",
+          "options__1": {
+            "label": "Στην κορυφή της σελίδας"
+          },
+          "options__2": {
+            "label": "Στο κέντρο της σελίδας"
+          },
+          "options__3": {
+            "label": "Στο κάτω μέρος της σελίδας"
+          }
+        },
+        "effect": {
+          "label": "Εφέ",
+          "options__1": {
+            "label": "Κανόνι"
+          },
+          "options__2": {
+            "label": "Πυροτέχνημα"
+          },
+          "options__3": {
+            "label": "Εορτασμός πανεπιστημιούπολης"
+          },
+          "options__4": {
+            "label": "Κορδέλες που πέφτουν"
+          }
+        },
+        "trigger_once": {
+          "label": "Ενεργοποίηση μόνο μία φορά"
+        }
+      },
+      "presets": {
+        "name": "Ενεργοποίηση κομφετί"
+      }
+    },
+    "multicolumn": {
+      "name": "Πολλαπλές στήλες",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Διατήρηση της στοίχισης του κουμπιού",
+          "info": "Αυτό θα επηρεάσει την αναλογία διαστάσεων της εικόνας"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Στήλη",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται .jpg 500 x 500px"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Πολλαπλές στήλες"
+      }
+    },
+    "collection-list": {
+      "name": "Λίστα συλλογών",
+      "settings": {
+        "background_alpha": {
+          "label": "Αδιαφάνεια φόντου",
+          "info": "Δεν έχει αποτέλεσμα εάν το φόντο είναι διαβάθμιση"
+        },
+        "enable_background_blur": {
+          "label": "Ενεργοποίηση θαμπώματος φόντου"
+        },
+        "show_count": {
+          "label": "Εμφάνιση αριθμού προϊόντων"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Συλλογή",
+          "settings": {
+            "heading": {
+              "info": "Αφήστε κενό για να χρησιμοποιήσετε τον τίτλο της επιλεγμένης συλλογής"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Λίστα συλλογών"
+      }
+    },
+    "featured-collection": {
+      "name": "Προτεινόμενη συλλογή",
+      "settings": {
+        "header_collection_image": {
+          "content": "Ρυθμίσεις εικόνας συλλογής"
+        },
+        "show_collection_image": {
+          "label": "Εμφάνιση εικόνας συλλογής"
+        },
+        "collection_image_position": {
+          "label": "Θέση εικόνας",
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Δεξιά"
+          }
+        },
+        "feature_image": {
+          "info": "Προεπιλογή στην εικόνα συλλογής, συνιστάται .jpg 600 x 800px"
+        },
+        "feature_image_mobile": {
+          "info": "Συνιστάται .jpg 640 x 640px"
+        },
+        "collection_title": {
+          "info": "Προεπιλογή στον τίτλο της συλλογής"
+        },
+        "products_to_show": {
+          "label": "Αριθμός προϊόντων για εμφάνιση"
+        }
+      },
+      "presets": {
+        "name": "Προτεινόμενη συλλογή"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Καρτέλες προτεινόμενης συλλογής",
+      "settings": {
+        "tab_style": {
+          "label": "Στυλ καρτέλας",
+          "options__1": {
+            "label": "Χάπι"
+          },
+          "options__2": {
+            "label": "Υπογράμμιση"
+          },
+          "options__3": {
+            "label": "Εξασθένιση"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Συλλογή",
+          "settings": {
+            "header_tab": {
+              "content": "Ρυθμίσεις καρτέλας"
+            },
+            "heading": {
+              "info": "Αφήστε κενό για να χρησιμοποιήσετε τον τίτλο της επιλεγμένης συλλογής"
+            },
+            "header_collection": {
+              "content": "Ρυθμίσεις συλλογής"
+            },
+            "products_to_show": {
+              "label": "Προϊόντα για εμφάνιση"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Καρτέλες προτεινόμενης συλλογής"
+      }
+    },
+    "featured-product": {
+      "name": "Προτεινόμενο προϊόν",
+      "presets": {
+        "name": "Προτεινόμενο προϊόν"
+      }
+    },
+    "featured-blog": {
+      "name": "Προτεινόμενο ιστολόγιο",
+      "settings": {
+        "blog": {
+          "label": "Επιλογή ιστολογίου"
+        },
+        "articles_to_show": {
+          "label": "Αριθμός άρθρων για εμφάνιση"
+        },
+        "show_tags": {
+          "label": "Εμφάνιση ετικετών"
+        },
+        "show_date": {
+          "label": "Εμφάνιση ημερομηνίας"
+        },
+        "show_author": {
+          "label": "Εμφάνιση συγγραφέα"
+        },
+        "show_excerpt": {
+          "label": "Εμφάνιση αποσπάσματος"
+        }
+      },
+      "presets": {
+        "name": "Προτεινόμενο ιστολόγιο"
+      }
+    },
+    "rich-text": {
+      "name": "Εμπλουτισμένο κείμενο",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Κέντρο"
+          },
+          "options__3": {
+            "label": "Δεξιά"
+          },
+          "label": "Θέση περιεχομένου επιφάνειας εργασίας",
+          "info": "Η θέση βελτιστοποιείται αυτόματα για κινητά."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Κέντρο"
+          },
+          "options__3": {
+            "label": "Δεξιά"
+          },
+          "label": "Στοίχιση περιεχομένου"
+        },
+        "full_width": {
+          "label": "Πλήρες πλάτος ενότητας"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Λεζάντα"
+        },
+        "heading": {
+          "name": "Επικεφαλίδα"
+        },
+        "text": {
+          "name": "Περιεχόμενο κειμένου"
+        },
+        "buttons": {
+          "name": "Κουμπιά"
+        },
+        "highlight_stats": {
+          "name": "Επισήμανση στατιστικών",
+          "settings": {
+            "header_stats_1": {
+              "content": "Στατιστικό 1"
+            },
+            "stats": {
+              "label": "Τιμή στατιστικού",
+              "info": "Αφήστε κενό για απόκρυψη"
+            },
+            "description": {
+              "label": "Περιγραφή στατιστικού"
+            },
+            "header_stats_2": {
+              "content": "Στατιστικό 2"
+            },
+            "header_stats_3": {
+              "content": "Στατιστικό 3"
+            },
+            "header_stats_4": {
+              "content": "Στατιστικό 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Εμπλουτισμένο κείμενο"
+      }
+    },
+    "slideshow": {
+      "name": "Προβολή διαφανειών",
+      "settings": {
+        "slide_height": {
+          "label": "Ύψος διαφάνειας",
+          "options__1": {
+            "label": "Προσαρμογή"
+          },
+          "options__2": {
+            "label": "Μικρό"
+          },
+          "options__3": {
+            "label": "Μεσαίο"
+          },
+          "options__4": {
+            "label": "Μεγάλο"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Προσαρμογή σε διαφανή κεφαλίδα",
+          "info": "Εάν είναι ενεργοποιημένη η διαφανής κεφαλίδα, η προσαρμογή σε αυτήν μπορεί να προσθέσει επάνω περιθώριο για να αποτρέψει την επικάλυψη περιεχομένου."
+        },
+        "controller_color": {
+          "label": "Χρώμα ελεγκτή",
+          "info": "Χρώμα για βέλη πλοήγησης και κουκκίδες σελιδοποίησης"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Διαφάνεια εικόνας"
+        },
+        "video_slide": {
+          "name": "Διαφάνεια βίντεο"
+        }
+      },
+      "presets": {
+        "name": "Προβολή διαφανειών"
+      }
+    },
+    "faq": {
+      "name": "Συχνές ερωτήσεις",
+      "settings": {
+        "image": {
+          "info": "Συνιστάται .jpg 640 x 480px"
+        },
+        "open_first": {
+          "label": "Άνοιγμα πρώτου στοιχείου συχνών ερωτήσεων"
+        },
+        "show_order_number": {
+          "label": "Εμφάνιση αύξοντος αριθμού"
+        },
+        "enable_structured_data": {
+          "label": "Ενεργοποίηση δομημένων δεδομένων",
+          "info": "Μόνο ένα μπορεί να ενεργοποιηθεί στην ίδια σελίδα"
+        },
+        "button_link": {
+          "info": "Χρησιμοποιήστε tel:(000)1244567 για συνδέσμους τηλεφώνου και mailto:support@example.com για συνδέσμους email."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Τίτλος κατηγορίας"
+        },
+        "faq_item": {
+          "name": "Στοιχείο συχνών ερωτήσεων",
+          "settings": {
+            "question": {
+              "label": "Ερώτηση"
+            },
+            "answer": {
+              "label": "Απάντηση"
+            },
+            "page": {
+              "label": "Περιεχόμενο σελίδας",
+              "info": "Το εμφανιζόμενο περιεχόμενο θα έχει προτεραιότητα"
+            },
+            "image": {
+              "info": "Συνιστάται .jpg 800 x 600px"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Συχνές ερωτήσεις"
+      }
+    },
+    "footer": {
+      "name": "Υποσέλιδο",
+      "settings": {
+        "show_border_top": {
+          "label": "Εμφάνιση επάνω περιγράμματος"
+        },
+        "heading_uppercase": {
+          "label": "Κεφαλαία επικεφαλίδα"
+        },
+        "header_background": {
+          "content": "Ρυθμίσεις φόντου"
+        },
+        "background_image": {
+          "label": "Εικόνα φόντου"
+        },
+        "background_alpha": {
+          "label": "Αδιαφάνεια εικόνας φόντου"
+        },
+        "enable_background_fixed": {
+          "label": "Σταθεροποίηση εικόνας φόντου"
+        },
+        "header_follow_on_shop": {
+          "content": "Ακολούθηση στο Shop",
+          "info": "Για να επιτρέψετε στους πελάτες να ακολουθήσουν το κατάστημά σας στην εφαρμογή Shop από το ηλεκτρονικό σας κατάστημα, το Shop Pay πρέπει να είναι ενεργοποιημένο. [Μάθετε περισσότερα](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Εμφάνιση ακολούθησης στο Shop"
+        },
+        "header_trust_badge": {
+          "content": "Σήμα αξιοπιστίας Shopify"
+        },
+        "show_trust_badge": {
+          "label": "Εμφάνιση σήματος αξιοπιστίας"
+        },
+        "header_localization": {
+          "content": "Επιλογή γλώσσας και χώρας",
+          "info": "Για να προσθέσετε μια γλώσσα, μεταβείτε στις [ρυθμίσεις γλώσσας](/admin/settings/languages)."
+        },
+        "enable_localization_selector": {
+          "label": "Εμφάνιση επιλογέα γλώσσας και χώρας"
+        },
+        "header_payment": {
+          "content": "Μέθοδοι πληρωμής"
+        },
+        "payment_enable": {
+          "label": "Εμφάνιση εικονιδίων πληρωμής"
+        },
+        "header_policy": {
+          "content": "Σύνδεσμοι πολιτικής",
+          "info": "Για να προσθέσετε πολιτικές καταστήματος, μεταβείτε στις [ρυθμίσεις πολιτικής](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Εμφάνιση συνδέσμων πολιτικής"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Μενού",
+          "settings": {
+            "menu": {
+              "label": "Μενού",
+              "info": "Εμφανίζει μόνο στοιχεία μενού ανώτατου επιπέδου."
+            },
+            "padding_left": {
+              "label": "Εσωτερικό διάστημα αριστερά"
+            }
+          }
+        },
+        "social": {
+          "name": "Μέσα κοινωνικής δικτύωσης",
+          "settings": {
+            "paragraph": {
+              "content": "Για να εμφανίσετε τους λογαριασμούς σας στα μέσα κοινωνικής δικτύωσης, προσθέστε τους συνδέσμους τους στις [Ρυθμίσεις θέματος](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Πληροφορίες επωνυμίας",
+          "settings": {
+            "email": {
+              "label": "Email"
+            },
+            "phone": {
+              "label": "Τηλέφωνο"
+            },
+            "introduction": {
+              "label": "Εισαγωγή επωνυμίας"
+            },
+            "apple_download_link": {
+              "label": "Σύνδεσμος λήψης εφαρμογής Apple"
+            },
+            "android_download_link": {
+              "label": "Σύνδεσμος λήψης εφαρμογής Android"
+            }
+          }
+        },
+        "text": {
+          "name": "Κείμενο"
+        },
+        "image": {
+          "name": "Εικόνα",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 300 x 300px .jpg"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Ενημερωτικό δελτίο"
+        },
+        "rating": {
+          "name": "Αξιολόγηση καταστήματος",
+          "settings": {
+            "rating": {
+              "label": "Αξιολόγηση",
+              "info": "Αξιολόγηση από 5"
+            },
+            "total": {
+              "label": "Σύνολο κριτικών"
+            },
+            "link": {
+              "label": "Σύνδεσμος σελίδας κριτικών"
+            },
+            "star_color": {
+              "label": "Χρώμα αστεριού"
+            },
+            "bar_color": {
+              "label": "Χρώμα μπάρας αστεριού"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Κεφαλίδα",
+      "settings": {
+        "header_logo": {
+          "content": "Ρυθμίσεις λογότυπου"
+        },
+        "logo": {
+          "label": "Λογότυπο"
+        },
+        "logo_width": {
+          "label": "Πλάτος λογότυπου"
+        },
+        "logo_position": {
+          "label": "Θέση λογότυπου",
+          "info": "Επιλέξτε πού θα τοποθετηθεί το λογότυπο σε σχέση με το μενού",
+          "options__1": {
+            "label": "Λογότυπο αριστερά, μενού αριστερά"
+          },
+          "options__2": {
+            "label": "Λογότυπο αριστερά, μενού στο κέντρο"
+          },
+          "options__3": {
+            "label": "Λογότυπο αριστερά, μενού στο κάτω μέρος"
+          },
+          "options__4": {
+            "label": "Λογότυπο στο κέντρο, μενού αριστερά"
+          },
+          "options__5": {
+            "label": "Λογότυπο στο κέντρο, μενού στο κάτω μέρος"
+          }
+        },
+        "header_menu": {
+          "content": "Ρυθμίσεις μενού"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Μενού πρώτου επιπέδου με κεφαλαία"
+        },
+        "menu_type_desktop": {
+          "label": "Τύπος μενού",
+          "info": "Επιλέξτε τον τρόπο εμφάνισης του μενού στην επιφάνεια εργασίας",
+          "options__1": {
+            "label": "Αναπτυσσόμενο"
+          },
+          "options__2": {
+            "label": "Συρτάρι"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Να επιτρέπεται το άνοιγμα του μενού με το δείκτη του ποντικιού"
+        },
+        "sticky_header_type": {
+          "label": "Τύπος σταθερής κεφαλίδας",
+          "options__1": {
+            "label": "Κανένας"
+          },
+          "options__2": {
+            "label": "Κατά την κύλιση προς τα πάνω"
+          },
+          "options__3": {
+            "label": "Πάντα"
+          },
+          "options__4": {
+            "label": "Μείωση μεγέθους λογότυπου"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Ρυθμίσεις διαφανούς κεφαλίδας"
+        },
+        "paragraph_transparent_header": {
+          "content": "Η διαφανής κεφαλίδα είναι αποτελεσματική μόνο στην αρχική σελίδα"
+        },
+        "enable_transparent_header": {
+          "label": "Ενεργοποίηση διαφανούς κεφαλίδας"
+        },
+        "transparent_foreground_color": {
+          "label": "Χρώμα κειμένου"
+        },
+        "hide_transparent_border": {
+          "label": "Απόκρυψη κάτω γραμμής"
+        },
+        "header_phone": {
+          "content": "Ρυθμίσεις τηλεφώνου επικοινωνίας"
+        },
+        "show_phone_on_desktop": {
+          "label": "Αποτελεσματικό όταν το μενού βρίσκεται στο κάτω μέρος"
+        },
+        "header_account": {
+          "content": "Ρυθμίσεις λογαριασμού"
+        },
+        "login_method": {
+          "label": "Μέθοδος σύνδεσης",
+          "info": "Η λειτουργία αναδυόμενου παραθύρου χρησιμοποιεί το στοιχείο λογαριασμού Shopify και υποστηρίζει σύνδεση χωρίς κωδικό πρόσβασης.",
+          "options": {
+            "page": "Σύνδεσμος προς τη σελίδα λογαριασμού",
+            "popup": "Αναδυόμενο παράθυρο (λογαριασμός Shopify)"
+          }
+        },
+        "account_menu": {
+          "label": "Μενού λογαριασμού",
+          "info": "Εμφανίζεται στο αναδυόμενο παράθυρο λογαριασμού. Η προεπιλογή είναι το κύριο μενού λογαριασμού πελάτη."
+        },
+        "header_others": {
+          "content": "Άλλες ρυθμίσεις"
+        },
+        "enable_localization_selector": {
+          "label": "Εμφάνιση επιλογέα τοπικών ρυθμίσεων και γλώσσας"
+        },
+        "show_localization_flag": {
+          "label": "Εμφάνιση σημαίας τρέχουσας περιοχής"
+        },
+        "logo_width_mobile": {
+          "label": "πλάτος λογότυπου"
+        },
+        "logo_position_mobile": {
+          "label": "Θέση λογότυπου",
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Κέντρο"
+          },
+          "options__3": {
+            "label": "Δεξιά"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Ενεργοποίηση αιωρούμενης γραμμής αναζήτησης",
+          "info": "Ισχύει μόνο στην αρχική σελίδα"
+        },
+        "phone": {
+          "label": "Αριθμός τηλεφώνου"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Σύνδεση με το κύριο μενού",
+            "info": "Χρησιμοποιήστε αυτήν τη ρύθμιση για να καθορίσετε σε ποια θέση στο κύριο μενού θα εμφανίζεται το Mega Menu. Η αρίθμηση ξεκινά από το 1, που αντιπροσωπεύει τη σειρά από αριστερά προς τα δεξιά."
+          },
+          "heading": {
+            "label": "Επικεφαλίδα"
+          },
+          "column": {
+            "label": "Πλάτος",
+            "options__1": {
+              "label": "1/5 στήλη"
+            },
+            "options__2": {
+              "label": "2/5 στήλη"
+            },
+            "options__3": {
+              "label": "3/5 στήλη"
+            },
+            "options__4": {
+              "label": "4/5 στήλη"
+            },
+            "options__5": {
+              "label": "5/5 στήλη"
+            }
+          },
+          "paragraph_mega": {
+            "content": "Το Mega Menu θα εμφανίζεται μόνο στην έκδοση για υπολογιστές, ενώ τα μενού για κινητά και συρτάρια θα προσαρμόζονται και θα βελτιστοποιούνται αυτόματα."
+          }
+        },
+        "mega_image": {
+          "name": "Mega Menu - προβεβλημένη εικόνα",
+          "settings": {
+            "header_image_title": {
+              "content": "Τίτλος εικόνας"
+            },
+            "title": {
+              "label": "Κείμενο τίτλου"
+            },
+            "title_size": {
+              "label": "Μέγεθος τίτλου",
+              "options__1": {
+                "label": "Μικρό"
+              },
+              "options__2": {
+                "label": "Μεσαίο"
+              },
+              "options__3": {
+                "label": "Μεγάλο"
+              }
+            },
+            "title_position": {
+              "label": "Θέση τίτλου"
+            },
+            "image": {
+              "info": "Συνιστάται 600 x 600px .jpg"
+            },
+            "image_mobile": {
+              "info": "Συνιστάται 460 x 320px .jpg"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Mega Menu - προβεβλημένη εικόνα (κείμενο κάτω)"
+        },
+        "mega_links": {
+          "name": "Mega Menu - προσαρμοσμένο μενού",
+          "settings": {
+            "heading": {
+              "info": "Αφήστε το κενό για να χρησιμοποιήσετε τον τίτλο του επιλεγμένου μενού"
+            },
+            "image": {
+              "info": "Συνιστάται 320 x 200px .jpg"
+            },
+            "image_mobile": {
+              "info": "Συνιστάται 50 x 50px .jpg"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Mega Menu - λίστα προϊόντων",
+          "settings": {
+            "show_number": {
+              "label": "Εμφάνιση αριθμού προϊόντων"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Mega Menu - λίστα άρθρων",
+          "settings": {
+            "show_number": {
+              "label": "Εμφάνιση αριθμού άρθρων"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Μπαλόνι",
+          "settings": {
+            "text": {
+              "label": "Κείμενο μπαλονιού"
+            },
+            "icon": {
+              "label": "Εικονίδιο μπαλονιού"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Μπάνερ εικόνας",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Προσαρμογή σε διαφανή κεφαλίδα",
+          "info": "Ενεργοποιήστε αυτήν την επιλογή για να προσθέσετε επάνω περιθώριο για διαφανείς κεφαλίδες."
+        },
+        "show_text_box": {
+          "label": "Εμφάνιση πλαισίου περιεχομένου"
+        },
+        "text_box_opacity": {
+          "label": "Αδιαφάνεια πλαισίου περιεχομένου"
+        },
+        "enabled_blur_effect": {
+          "label": "Ενεργοποίηση εφέ θαμπώματος φόντου",
+          "info": "Ισχύει μόνο όταν είναι ενεργοποιημένη η εμφάνιση πλαισίου περιεχομένου"
+        },
+        "header_animation": {
+          "content": "Ρυθμίσεις animation"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Λεζάντα"
+        },
+        "heading": {
+          "name": "Επικεφαλίδα"
+        },
+        "description": {
+          "name": "Περιγραφή"
+        },
+        "button": {
+          "name": "Κουμπί"
+        }
+      },
+      "presets": {
+        "name": "Μπάνερ εικόνας"
+      }
+    },
+    "image-with-text": {
+      "name": "Εικόνα με κείμενο",
+      "settings": {
+        "paragraph_image": {
+          "content": "Συνιστάται: Χρησιμοποιήστε είτε μία εικόνα 800 × 600px .jpg είτε δύο εικόνες 400 × 600px .jpg"
+        },
+        "image": {
+          "label": "Πρώτη εικόνα"
+        },
+        "image_secondary": {
+          "label": "Δευτερεύουσα εικόνα"
+        },
+        "image_first": {
+          "label": "Εικόνα που εμφανίζεται στα αριστερά"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Επικεφαλίδα"
+        },
+        "caption": {
+          "name": "Λεζάντα"
+        },
+        "text": {
+          "name": "Κείμενο"
+        },
+        "button": {
+          "name": "Κουμπιά"
+        },
+        "social_list": {
+          "name": "Λίστα κοινωνικών μέσων"
+        }
+      },
+      "presets": {
+        "name": "Εικόνα με κείμενο"
+      }
+    },
+    "video-with-text": {
+      "name": "Βίντεο με κείμενο",
+      "settings": {
+        "video_first": {
+          "label": "Εμφάνιση βίντεο στα αριστερά"
+        }
+      },
+      "presets": {
+        "name": "Βίντεο με κείμενο"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Καρτέλες εικόνας-κειμένου",
+      "settings": {
+        "switch_type": {
+          "label": "Τύπος εναλλαγής",
+          "options__1": {
+            "label": "Αιώρηση"
+          },
+          "options__2": {
+            "label": "Κλικ"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Εικόνα-κείμενο",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται 900 x 600px .jpg"
+            },
+            "header_products": {
+              "content": "Σχετικά προϊόντα"
+            },
+            "product_list": {
+              "info": "Μπορείτε να προσθέσετε έως και 5 προϊόντα."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Καρτέλες εικόνας-κειμένου"
+      }
+    },
+    "collage-with-text": {
+      "name": "Κολάζ με κείμενο",
+      "setting": {
+        "angle_style": {
+          "label": "Στυλ γωνίας",
+          "options_1": {
+            "label": "Καθαρό"
+          },
+          "options_2": {
+            "label": "Διασκορπισμένο"
+          },
+          "options_3": {
+            "label": "Κλίση αριστερά"
+          },
+          "options_4": {
+            "label": "Κλίση δεξιά"
+          }
+        },
+        "show_image_frame": {
+          "label": "Εμφάνιση πλαισίου εικόνας"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Εικόνα"
+        }
+      },
+      "presets": {
+        "name": "Κολάζ με κείμενο"
+      }
+    },
+    "newsletter": {
+      "name": "Ενημερωτικό δελτίο",
+      "blocks": {
+        "email_form": {
+          "name": "Φόρμα email"
+        },
+        "social_list": {
+          "name": "Λίστα κοινωνικών μέσων"
+        }
+      },
+      "presets": {
+        "name": "Ενημερωτικό δελτίο"
+      }
+    },
+    "related-products": {
+      "name": "Σχετικά προϊόντα",
+      "settings": {
+        "products_to_show": {
+          "label": "Μέγιστος αριθμός προϊόντων για εμφάνιση"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Προϊόντα που είδατε πρόσφατα",
+      "presets": {
+        "name": "Προϊόντα που είδατε πρόσφατα"
+      }
+    },
+    "quote": {
+      "name": "Απόσπασμα",
+      "settings": {
+        "icon_color": {
+          "label": "Χρώμα εικονιδίου"
+        },
+        "content": {
+          "label": "Περιεχόμενο αποσπάσματος"
+        },
+        "author_name": {
+          "label": "Όνομα συγγραφέα"
+        },
+        "author_role": {
+          "label": "Ρόλος συγγραφέα"
+        },
+        "author_image": {
+          "label": "Εικόνα συγγραφέα",
+          "info": "Συνιστάται 50 x 50px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Απόσπασμα"
+      }
+    },
+    "team": {
+      "name": "Ομάδα",
+      "blocks": {
+        "member": {
+          "name": "Μέλος",
+          "settings": {
+            "member_image": {
+              "label": "Εικόνα μέλους",
+              "info": "Συνιστάται 200 x 200px .jpg"
+            },
+            "member_name": {
+              "label": "Όνομα μέλους"
+            },
+            "member_role": {
+              "label": "Ρόλος μέλους"
+            },
+            "header_social": {
+              "content": "Κοινωνικά προφίλ"
+            },
+            "member_facebook": {
+              "label": "Διεύθυνση URL προφίλ Facebook"
+            },
+            "member_instagram": {
+              "label": "Διεύθυνση URL προφίλ Instagram"
+            },
+            "member_linkedin": {
+              "label": "Διεύθυνση URL προφίλ LinkedIn"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Ομάδα"
+      }
+    },
+    "milestones": {
+      "name": "Ορόσημα",
+      "settings": {
+        "spot_color": {
+          "label": "Χρώμα σημείου"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Βήμα",
+          "settings": {
+            "year": {
+              "label": "Έτος"
+            },
+            "content": {
+              "label": "Περιγραφή"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Ορόσημα"
+      }
+    },
+    "highlight-features": {
+      "name": "Επισήμανση χαρακτηριστικών",
+      "settings": {
+        "image": {
+          "info": "Συνιστάται .jpg 600 x 600px"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Επισήμανση",
+          "settings": {
+            "vertical_position": {
+              "label": "Κάθετη θέση"
+            },
+            "horizontal_position": {
+              "label": "Οριζόντια θέση"
+            },
+            "position": {
+              "label": "Θέση",
+              "options__1": {
+                "label": "Αριστερά"
+              },
+              "options__2": {
+                "label": "Δεξιά"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Επισήμανση χαρακτηριστικών"
+      }
+    },
+    "steps": {
+      "name": "Βήματα",
+      "blocks": {
+        "step": {
+          "name": "Βήμα",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται .jpg 200 x 200px"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Βήματα"
+      }
+    },
+    "media-wall": {
+      "name": "Τοίχος πολυμέσων",
+      "blocks": {
+        "image": {
+          "name": "Εικόνα",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται .jpg 480 x 640px"
+            }
+          }
+        },
+        "video": {
+          "name": "Βίντεο"
+        }
+      },
+      "presets": {
+        "name": "Τοίχος πολυμέσων"
+      }
+    },
+    "download-list": {
+      "name": "Λίστα λήψεων",
+      "blocks": {
+        "file": {
+          "name": "Αρχείο",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται .jpg 100 x 100px"
+            },
+            "name": {
+              "label": "Όνομα αρχείου"
+            },
+            "link": {
+              "info": "Εισαγάγετε τη διεύθυνση συνδέσμου αρχείου"
+            },
+            "size": {
+              "label": "Μέγεθος αρχείου",
+              "info": "Μονάδα: MB"
+            },
+            "update": {
+              "label": "Ημερομηνία ενημέρωσης",
+              "info": "Για παράδειγμα, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Λίστα λήψεων"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Ενσωματωμένη επικεφαλίδα εικόνας",
+      "presets": {
+        "name": "Ενσωματωμένη επικεφαλίδα εικόνας"
+      }
+    },
+    "flexible-images": {
+      "name": "Ευέλικτες εικόνες",
+      "blocks": {
+        "image": {
+          "name": "Εικόνα"
+        }
+      },
+      "presets": {
+        "name": "Ευέλικτες εικόνες"
+      }
+    },
+    "reading-text": {
+      "name": "Ανάγνωση κειμένου",
+      "settings": {
+        "heading": {
+          "info": "Αυτό το περιεχόμενο θα χρησιμοποιηθεί για κινούμενα σχέδια"
+        },
+        "header_animation": {
+          "content": "Ρυθμίσεις εφέ κίνησης"
+        },
+        "animation": {
+          "label": "Εφέ κίνησης",
+          "options__1": {
+            "label": "Εμφάνιση"
+          },
+          "options__2": {
+            "label": "Εμβάθυνση"
+          },
+          "options__3": {
+            "label": "Αλλαγή χρώματος"
+          },
+          "options__4": {
+            "label": "Αποκοπή"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Ρυθμίσεις εφέ αλλαγής χρώματος"
+        },
+        "color_before": {
+          "label": "Αρχικό χρώμα"
+        },
+        "color_after": {
+          "label": "Χρώμα εφέ"
+        }
+      },
+      "presets": {
+        "name": "Ανάγνωση κειμένου"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Αγοράστε τη ροή",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Ενεργοποίηση αιωρούμενου παραθύρου"
+        },
+        "floating_window_position": {
+          "label": "Θέση αιωρούμενου παραθύρου",
+          "options__1": {
+            "label": "Κάτω αριστερά"
+          },
+          "options__2": {
+            "label": "Κάτω δεξιά"
+          }
+        },
+        "header_social_info": {
+          "content": "Κοινωνικές πληροφορίες"
+        },
+        "show_social_info": {
+          "label": "Εμφάνιση κοινωνικών πληροφοριών"
+        },
+        "social_avatar": {
+          "label": "Avatar κοινωνικού δικτύου"
+        },
+        "social_nickname": {
+          "label": "Ψευδώνυμο"
+        },
+        "social_username": {
+          "label": "Όνομα χρήστη"
+        },
+        "header_follow_button": {
+          "content": "Ρυθμίσεις κουμπιού παρακολούθησης"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Ροή",
+          "settings": {
+            "product": {
+              "info": "Αποτελεσματικό όταν είναι ενεργοποιημένο το αιωρούμενο παράθυρο"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Αγοράστε τη ροή"
+      }
+    },
+    "main-product": {
+      "name": "Πληροφορίες προϊόντος",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Διαθεσιμότητα παραλαβής"
+        },
+        "gift": {
+          "name": "Δώρο",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Πώς να προσθέσετε ένα δώρο"
+            },
+            "paragraph_how_to_add": {
+              "content": "Μπορείτε να προσθέσετε δώρα σε προϊόντα ή παραλλαγές προϊόντων. Μπορούν να προστεθούν έως και 6 δώρα σε κάθε προϊόν ή παραλλαγή. Τα δώρα πρέπει να προστεθούν μέσω μεταπεδίων. Για περισσότερες λεπτομέρειες, ανατρέξτε στην [τεκμηρίωση](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Επάνω διαχωριστική γραμμή"
+            },
+            "show_separator_line": {
+              "label": "Εμφάνιση επάνω διαχωριστικής γραμμής"
+            },
+            "header_title_settings": {
+              "content": "Ρυθμίσεις τίτλου"
+            },
+            "block_heading": {
+              "label": "Επικεφαλίδα"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Αντίστροφη μέτρηση"
+        },
+        "payment-security": {
+          "name": "Πληρωμή και ασφάλεια",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Εμφάνιση σήματος αξιοπιστίας Shopify"
+            },
+            "show_payment_icons": {
+              "label": "Εμφάνιση εικονιδίων πληρωμής"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Σχετικές κατηγορίες",
+          "settings": {
+            "paragraph": {
+              "content": "Εμφάνιση όλων των κατηγοριών που σχετίζονται με αυτό το προϊόν"
+            },
+            "max_to_show": {
+              "label": "Μέγιστος αριθμός εμφάνισης"
+            }
+          }
+        },
+        "image": {
+          "name": "Εικόνα",
+          "settings": {
+            "paragraph": {
+              "content": "Οι έμποροι μπορούν να εμφανίζουν κοινά σήματα αξιοπιστίας ή διαφημιστικές εικόνες για να ενισχύσουν την εμπιστοσύνη των πελατών και να επισημάνουν ειδικές προσφορές"
+            },
+            "image": {
+              "info": "Συνιστάται .jpg 600 x 300px"
+            }
+          }
+        },
+        "separator": {
+          "name": "Διαχωριστικό",
+          "settings": {
+            "margin_top": {
+              "label": "Άνω περιθώριο"
+            },
+            "margin_bottom": {
+              "label": "Κάτω περιθώριο"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Προσαρμοσμένη καρτέλα",
+          "settings": {
+            "tab_title": {
+              "label": "Τίτλος καρτέλας"
+            },
+            "content": {
+              "label": "Προσαρμοσμένο περιεχόμενο"
+            },
+            "page": {
+              "label": "Σελίδα",
+              "info": "Έχει προτεραιότητα έναντι της περιγραφής του προϊόντος"
+            },
+            "html": {
+              "label": "Σενάριο HTML",
+              "info": "Έχει την υψηλότερη προτεραιότητα"
+            }
+          }
+        },
+        "text": {
+          "name": "Κείμενο",
+          "settings": {
+            "text": {
+              "label": "Περιγραφή κειμένου"
+            }
+          }
+        },
+        "title": {
+          "name": "Τίτλος",
+          "settings": {
+            "size": {
+              "label": "Μέγεθος γραμματοσειράς",
+              "options__1": {
+                "label": "Μικρό"
+              },
+              "options__2": {
+                "label": "Μεσαίο"
+              },
+              "options__3": {
+                "label": "Μεγάλο"
+              }
+            },
+            "header_rating": {
+              "content": "Αξιολόγηση προϊόντος"
+            },
+            "show_rating": {
+              "label": "Εμφάνιση αξιολόγησης προϊόντος"
+            },
+            "star_size": {
+              "label": "Μέγεθος αστεριού",
+              "options__1": {
+                "label": "Μικρό"
+              },
+              "options__2": {
+                "label": "Μεσαίο"
+              },
+              "options__3": {
+                "label": "Μεγάλο"
+              }
+            },
+            "star_color": {
+              "label": "Χρώμα αστεριού"
+            },
+            "enable_rating_preview": {
+              "label": "Ενεργοποίηση λειτουργίας προεπισκόπησης",
+              "info": "Εμφάνιση προσομοιωμένων δεδομένων αξιολόγησης"
+            },
+            "show_total_count": {
+              "label": "Εμφάνιση συνολικού αριθμού κριτικών"
+            },
+            "rating_target": {
+              "label": "Αναγνωριστικό άγκυρας προορισμού",
+              "info": "Εισαγάγετε το αναγνωριστικό άγκυρας προορισμού, π.χ., #review-details"
+            },
+            "header_vendor": {
+              "content": "Προμηθευτής προϊόντος"
+            },
+            "show_vendor": {
+              "label": "Εμφάνιση προμηθευτή"
+            }
+          }
+        },
+        "price": {
+          "name": "Τιμή",
+          "settings": {
+            "show_tax": {
+              "label": "Εμφάνιση ειδοποίησης φόρου και αποστολής"
+            },
+            "show_sale_badge": {
+              "label": "Εμφάνιση σήματος έκπτωσης/εξαντλημένου αποθέματος"
+            },
+            "sale_badge_type": {
+              "label": "Τύπος σήματος έκπτωσης",
+              "info": "Παρακάμπτει την καθολική ρύθμιση τύπου σήματος έκπτωσης",
+              "options__1": {
+                "label": "Ποσό"
+              },
+              "options__2": {
+                "label": "Ποσοστό"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "Κωδικός SKU"
+        },
+        "inventory": {
+          "name": "Ειδοποίηση αποθέματος",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Όριο αποθέματος",
+              "info": "Ορίστε το όριο για να ενεργοποιήσετε την ειδοποίηση χαμηλού αποθέματος"
+            },
+            "low_stock_alert": {
+              "label": "Ειδοποίηση χαμηλού αποθέματος",
+              "info": "Χρησιμοποιήστε το [stock] για να εμφανίσετε την τρέχουσα ποσότητα αποθέματος"
+            },
+            "full_stock_alert": {
+              "label": "Ειδοποίηση πλήρους αποθέματος",
+              "info": "Χρησιμοποιήστε το [stock] για να εμφανίσετε την τρέχουσα ποσότητα αποθέματος"
+            },
+            "show_percentage_bar": {
+              "label": "Εμφάνιση γραμμής ποσοστού"
+            },
+            "low_stock_bar_color": {
+              "label": "Χρώμα γραμμής χαμηλού αποθέματος"
+            },
+            "full_stock_bar_color": {
+              "label": "Χρώμα γραμμής πλήρους αποθέματος"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Επιλογή παραλλαγής",
+          "settings": {
+            "header_default_picker": {
+              "content": "Βασική επιλογή"
+            },
+            "picker_type": {
+              "label": "Τύπος επιλογής",
+              "options__1": {
+                "label": "Αναπτυσσόμενη λίστα"
+              },
+              "options__2": {
+                "label": "Κουμπί"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Απόκρυψη μη διαθέσιμων παραλλαγών"
+            },
+            "auto_dropdown": {
+              "label": "Αυτόματη αλλαγή στυλ",
+              "info": "Αλλάζει αυτόματα σε μια αναπτυσσόμενη επιλογή όταν ο αριθμός των επιλογών υπερβαίνει το παρακάτω όριο, διατηρώντας τη σελίδα πιο καθαρή"
+            },
+            "dropdown_threshold": {
+              "label": "Όριο αναπτυσσόμενης λίστας"
+            },
+            "header_swatch_picker": {
+              "content": "Επιλογή δειγμάτων"
+            },
+            "enable_first_swatch_image": {
+              "label": "Εμφάνιση εικόνας παραλλαγής",
+              "info": "Εμφάνιση εικόνας παραλλαγής για την πρώτη επιλογή δείγματος"
+            },
+            "swatch_size": {
+              "label": "Μέγεθος επιλογής",
+              "options__1": {
+                "label": "Μικρό"
+              },
+              "options__2": {
+                "label": "Μεσαίο"
+              },
+              "options__3": {
+                "label": "Μεγάλο"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Κουμπιά αγοράς",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Εμφάνιση επιλογέα ποσότητας"
+            },
+            "is_selector_standalone": {
+              "label": "Εμφάνιση του επιλογέα ποσότητας σε δική του γραμμή",
+              "info": "Θα αναδιπλωθεί αυτόματα εάν η οθόνη είναι στενή"
+            },
+            "show_dynamic_checkout": {
+              "label": "Εμφάνιση κουμπιού δυναμικής ολοκλήρωσης αγοράς",
+              "info": "Εμφανίζει το κουμπί ολοκλήρωσης αγοράς δίπλα στο κουμπί προσθήκης στο καλάθι"
+            },
+            "show_notify_form": {
+              "label": "Εμφάνιση ειδοποίησης επαναφοράς αποθέματος",
+              "info": "Εμφανίζεται όταν το προϊόν είναι εξαντλημένο και δεν είναι διαθέσιμο για προ-παραγγελία"
+            },
+            "show_mini_checkout": {
+              "label": "Εμφάνιση μίνι ολοκλήρωσης αγοράς"
+            },
+            "mini_checkout_position": {
+              "label": "Θέση μίνι ολοκλήρωσης αγοράς",
+              "options__1": {
+                "label": "Επάνω"
+              },
+              "options__2": {
+                "label": "Κάτω"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Εμφάνιση πεδίου παραλήπτη δωροκάρτας",
+              "info": "Επιτρέπει στον αγοραστή να στείλει την δωροκάρτα απευθείας σε έναν παραλήπτη"
+            }
+          }
+        },
+        "description": {
+          "name": "Περιγραφή προϊόντος",
+          "settings": {
+            "enable_brief": {
+              "label": "Εμφάνιση σύντομης περιγραφής"
+            },
+            "limit": {
+              "label": "Όριο χαρακτήρων για τη σύντομη περιγραφή"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Αναδιπλούμενη καρτέλα",
+          "settings": {
+            "heading": {
+              "label": "Επικεφαλίδα",
+              "info": "Τίτλος της αναδιπλούμενης γραμμής."
+            },
+            "show_product_description": {
+              "label": "Εμφάνιση περιγραφής προϊόντος"
+            },
+            "show_in_box_products": {
+              "label": "Εμφάνιση προϊόντων στο κουτί",
+              "info": "Προσθέστε πρώτα τα προϊόντα στο κουτί. Για λεπτομέρειες, δείτε [Τι υπάρχει στο κουτί](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Περιεχόμενο"
+            },
+            "page": {
+              "label": "Σελίδα"
+            }
+          }
+        },
+        "popup": {
+          "name": "Αναδυόμενο παράθυρο",
+          "settings": {
+            "link_label": {
+              "label": "Ετικέτα συνδέσμου αναδυόμενου παραθύρου"
+            },
+            "content": {
+              "label": "Περιεχόμενο"
+            },
+            "page": {
+              "label": "Σελίδα"
+            },
+            "image": {
+              "info": "Συνιστάται 600 x 600px .jpg"
+            },
+            "bind_size_picker": {
+              "label": "Σύνδεση επιλογέα μεγέθους"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Λίστα εικονιδίων",
+          "settings": {
+            "header_icon_1": {
+              "content": "Εικονίδιο 1"
+            },
+            "header_icon_2": {
+              "content": "Εικονίδιο 2"
+            },
+            "header_icon_3": {
+              "content": "Εικονίδιο 3"
+            },
+            "header_icon_4": {
+              "content": "Εικονίδιο 4"
+            },
+            "header_icon_5": {
+              "content": "Εικονίδιο 5"
+            },
+            "image": {
+              "info": "Συνιστάται 50 x 50px .jpg"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Εικονίδιο με κείμενο"
+        },
+        "custom_attribute": {
+          "name": "Προσαρμοσμένο χαρακτηριστικό",
+          "settings": {
+            "title": {
+              "label": "Όνομα χαρακτηριστικού"
+            },
+            "value": {
+              "label": "Τιμή χαρακτηριστικού"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Προϊόν στο κουτί",
+          "settings": {
+            "paragraph": {
+              "content": "Αυτό πρέπει να τοποθετηθεί σε μια αναδιπλούμενη καρτέλα για εμφάνιση. Για λεπτομερή βοήθεια σχετικά με τη χρήση, δείτε [Προϊόν στο κουτί](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Τίτλος προϊόντος"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Γραμμή ένδειξης απόδοσης",
+          "settings": {
+            "value": {
+              "label": "Τιμή ένδειξης"
+            },
+            "header_levels": {
+              "label": "Ρύθμιση επιπέδων"
+            },
+            "label_low": {
+              "label": "Χαμηλή ετικέτα"
+            },
+            "color_low": {
+              "label": "Χαμηλό χρώμα"
+            },
+            "label_medium": {
+              "label": "Μεσαία ετικέτα"
+            },
+            "color_medium": {
+              "label": "Μεσαίο χρώμα"
+            },
+            "label_high": {
+              "label": "Υψηλή ετικέτα"
+            },
+            "color_high": {
+              "label": "Υψηλό χρώμα"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "Εκτιμώμενος χρόνος παράδοσης",
+          "settings": {
+            "processing_time": {
+              "label": "Χρόνος επεξεργασίας"
+            },
+            "time_variance": {
+              "label": "Χρονική διακύμανση"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Παρεμφερές προϊόν",
+          "settings": {
+            "paragraph": {
+              "content": "Τα παρεμφερή προϊόντα από την ίδια σειρά μπορούν να συνδεθούν μεταξύ τους για εμφάνιση. Για λεπτομερείς οδηγίες, δείτε [Πώς να δημιουργήσετε παρεμφερή προϊόντα](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Όνομα επιλογής",
+              "info": "Όπως Κόκκινο, XXL"
+            },
+            "image": {
+              "info": "Προεπιλογή στην επιλεγμένη εικόνα προϊόντος, συνιστάται .jpg 300 x 300px"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Συμπληρωματικά προϊόντα",
+          "settings": {
+            "paragraph": {
+              "content": "Εμφάνιση προϊόντων που συνδυάζονται καλά με το τρέχον προϊόν."
+            },
+            "top_separator": {
+              "content": "Άνω γραμμή διαχωρισμού"
+            },
+            "show_separator_line": {
+              "label": "Εμφάνιση άνω γραμμής διαχωρισμού"
+            },
+            "header_title": {
+              "content": "Ρυθμίσεις τίτλου"
+            },
+            "heading": {
+              "label": "Επικεφαλίδα"
+            },
+            "display_settings": {
+              "content": "Ρυθμίσεις εμφάνισης"
+            },
+            "product_list_limit": {
+              "label": "Όριο λίστας προϊόντων"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Ρυθμίσεις πολυμέσων",
+          "info": "Διαμορφώστε τη διάταξη και την εμφάνιση των πολυμέσων."
+        },
+        "enable_sticky_media": {
+          "label": "Ενεργοποίηση σταθερών πολυμέσων στην επιφάνεια εργασίας"
+        },
+        "media_layout": {
+          "label": "Διάταξη πολυμέσων",
+          "options__1": {
+            "label": "Στοίβα"
+          },
+          "options__2": {
+            "label": "Carousel με μικρογραφίες παρακάτω"
+          },
+          "options__3": {
+            "label": "Carousel με μικρογραφίες στα αριστερά"
+          },
+          "options__4": {
+            "label": "Carousel με μικρογραφίες στα δεξιά"
+          }
+        },
+        "media_size": {
+          "label": "Μέγεθος πολυμέσων",
+          "options__1": {
+            "label": "Μικρό"
+          },
+          "options__2": {
+            "label": "Μεσαίο"
+          },
+          "options__3": {
+            "label": "Μεγάλο"
+          }
+        },
+        "media_position": {
+          "label": "Θέση πολυμέσων",
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Δεξιά"
+          }
+        },
+        "hide_variants": {
+          "label": "Απόκρυψη άλλων εικόνων παραλλαγής",
+          "info": "Χρησιμοποιήστε το χαρακτηριστικό alt για να ομαδοποιήσετε εικόνες ανά παραλλαγή, επιτρέποντάς σας να εμφανίσετε σχετικές εικόνες για την επιλεγμένη παραλλαγή και να αποκρύψετε άλλες. Για περισσότερες λεπτομέρειες, ανατρέξτε στην [Σελίδα προϊόντος](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Ενεργοποίηση αυτόματης αναπαραγωγής βίντεο"
+        },
+        "enable_video_looping": {
+          "label": "Ενεργοποίηση επανάληψης βίντεο"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Απόκρυψη μικρογραφιών σε κινητά",
+          "info": "Αποτελεσματικό όταν η διάταξη πολυμέσων έχει οριστεί σε carousel."
+        },
+        "header_tabs": {
+          "content": "Ρυθμίσεις καρτελών"
+        },
+        "show_description_tab": {
+          "label": "Εμφάνιση καρτέλας περιγραφής προϊόντος"
+        },
+        "show_description_icon": {
+          "label": "Εμφάνιση εικονιδίου περιγραφής"
+        },
+        "header_others": {
+          "content": "Άλλες ρυθμίσεις"
+        },
+        "enable_share": {
+          "label": "Ενεργοποίηση κοινοποίησης"
+        },
+        "show_category_metafields": {
+          "label": "Εμφάνιση πίνακα μεταπεδίων κατηγορίας",
+          "info": "Μπορείτε να ανατρέξετε στα [Μεταπεδία κατηγορίας προϊόντων](https://help.shopify.com/manual/custom-data/metafields/category-metafields) για οδηγίες σχετικά με τον τρόπο προσθήκης μεταπεδίων κατηγορίας σε ένα προϊόν"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Δημοσίευση ιστολογίου",
+      "settings": {
+        "comments_per_page": {
+          "label": "Σχόλια ανά σελίδα",
+          "info": "Αποτελεσματικό μόνο όταν είναι ενεργοποιημένα τα σχόλια"
+        },
+        "aside_position": {
+          "label": "Θέση σχετικού περιεχομένου",
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Δεξιά"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Σχετικά προϊόντα",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Ενεργοποίηση αυτόματης πρότασης",
+              "info": "Αυτόματη πρόταση σχετικών προϊόντων βάσει ετικετών άρθρου"
+            },
+            "products": {
+              "info": "Ρυθμίσεις προϊόντος χειροκίνητης πρότασης"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Σχετικά άρθρα",
+          "settings": {
+            "paragraph_content": {
+              "content": "Τα σχετικά άρθρα θα εμφανίζουν άλλα άρθρα με τις ίδιες ετικέτες"
+            },
+            "limit": {
+              "label": "Αριθμός άρθρων που εμφανίζονται"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Διαφήμιση",
+          "settings": {
+            "image": {
+              "info": "Συνιστάται .jpg 480 x 300px"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Δημοσιεύσεις ιστολογίου",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Εμφάνιση φίλτρου ετικετών"
+        },
+        "show_tag_count": {
+          "label": "Εμφάνιση αριθμού άρθρων ετικετών",
+          "info": "Περιλαμβάνει μη δημοσιευμένα άρθρα"
+        },
+        "header_featured": {
+          "content": "Ρυθμίσεις επιλεγμένου άρθρου"
+        },
+        "badge_background_color": {
+          "label": "Χρώμα φόντου κονκάρδας επιλεγμένου"
+        },
+        "badge_foreground_color": {
+          "label": "Χρώμα προσκηνίου κονκάρδας επιλεγμένου"
+        },
+        "featured_image_right": {
+          "label": "Επιλεγμένη εικόνα στα δεξιά"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Επιλεγμένο άρθρο"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Κύριο καλάθι"
+    },
+    "main-search": {
+      "name": "Αποτελέσματα αναζήτησης",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Ρυθμίσεις κάρτας προϊόντος"
+        },
+        "paragraph_card_article": {
+          "content": "+ Ρυθμίσεις κάρτας άρθρου"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Συλλογή",
+      "settings": {
+        "show_collection_description": {
+          "label": "Εμφάνιση περιγραφής συλλογής"
+        },
+        "background_image": {
+          "label": "Προσαρμοσμένη εικόνα φόντου"
+        },
+        "header_filter": {
+          "content": "Φιλτράρισμα και ταξινόμηση"
+        },
+        "enable_sorting": {
+          "label": "Ενεργοποίηση ταξινόμησης"
+        },
+        "enable_filtering": {
+          "label": "Ενεργοποίηση φιλτραρίσματος",
+          "info": "Προσαρμόστε τα φίλτρα με την εφαρμογή Αναζήτησης και Εύρεσης. [Μάθετε περισσότερα](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Τύπος φίλτρου",
+          "options__1": {
+            "label": "Οριζόντιο"
+          },
+          "options__2": {
+            "label": "Κάθετο"
+          },
+          "options__3": {
+            "label": "Συρτάρι"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Ρυθμίσεις κάθετης διάταξης"
+        },
+        "enable_sticky_filter": {
+          "label": "Ενεργοποίηση σταθερού φίλτρου"
+        },
+        "vertical_side": {
+          "label": "Θέση φίλτρου",
+          "options__1": {
+            "label": "Αριστερά"
+          },
+          "options__2": {
+            "label": "Δεξιά"
+          },
+          "info": "Ισχύει όταν ο τύπος φίλτρου έχει οριστεί σε Κάθετο."
+        },
+        "default_expand_facets": {
+          "label": "Προεπιλεγμένη επέκταση επιλογών φίλτρου",
+          "info": "Ισχύει για κάθετη διάταξη φίλτρου",
+          "options__1": {
+            "label": "Κανένα"
+          },
+          "options__2": {
+            "label": "Επέκταση του πρώτου"
+          },
+          "options__3": {
+            "label": "Επέκταση όλων"
+          }
+        },
+        "header_side_menu": {
+          "content": "Πλευρικό μενού"
+        },
+        "paragraph_side_menu": {
+          "content": "Ισχύει σε υπολογιστή και εμφανίζεται πάντα στο πλάι"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Διαφήμιση",
+          "settings": {
+            "paragraph": {
+              "content": "Η διαφήμιση θα εμφανιστεί στο τέλος του πλέγματος προϊόντων, περιορισμένη σε μία ανά σελίδα, που θα εμφανίζεται με τη σειρά προσθήκης"
+            },
+            "image": {
+              "info": "Συνιστάται 300 x 400px .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Υποκατηγορία",
+          "settings": {
+            "heading": {
+              "info": "Αφήστε το κενό για να χρησιμοποιήσετε τον τίτλο της επιλεγμένης συλλογής"
+            },
+            "image": {
+              "info": "Συνιστάται 100 x 100px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Σελίδα λίστας συλλογών",
+      "settings": {
+        "sort": {
+          "label": "Ταξινόμηση συλλογών κατά:",
+          "options__1": {
+            "label": "Αλφαβητικά, Α-Ω"
+          },
+          "options__2": {
+            "label": "Αλφαβητικά, Ω-Α"
+          },
+          "options__3": {
+            "label": "Ημερομηνία, από το νεότερο στο παλαιότερο"
+          },
+          "options__4": {
+            "label": "Ημερομηνία, από το παλαιότερο στο νεότερο"
+          },
+          "options__5": {
+            "label": "Αριθμός προϊόντων, από το υψηλότερο στο χαμηλότερο"
+          },
+          "options__6": {
+            "label": "Αριθμός προϊόντων, από το χαμηλότερο στο υψηλότερο"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Επιλεγμένη συλλογή",
+          "settings": {
+            "paragraph": "Οι επιλεγμένες κατηγορίες δεν μπορούν να σελιδοποιηθούν"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Σελίδα"
+    },
+    "main-password": {
+      "name": "Κύριος κωδικός πρόσβασης"
+    },
+    "main-login": {
+      "name": "Σύνδεση",
+      "settings": {
+        "shop_login_button": {
+          "label": "Ενεργοποίηση σύνδεσης με το Shop"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Παραγγελία"
+    },
+    "main-account": {
+      "name": "Λογαριασμός"
+    },
+    "main-activate-account": {
+      "name": "Ενεργοποίηση λογαριασμού"
+    },
+    "main-addresses": {
+      "name": "Διευθύνσεις"
+    },
+    "main-register": {
+      "name": "Εγγραφή"
+    },
+    "main-reset-password": {
+      "name": "Επαναφορά κωδικού πρόσβασης"
+    }
+  }
+}

@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Postavitev",
+      "settings": {
+        "enable_rtl": {
+          "label": "Omogoči RTL",
+          "info": "Preklopi smer postavitve od desne proti levi za jezike, kot sta arabščina ali hebrejščina."
+        },
+        "rtl_languages": {
+          "label": "Jeziki, ki podpirajo RTL",
+          "info": "Vnesite [ISO jezikovne kode](https://www.loc.gov/standards/iso639-2/php/code_list.php), ločene z vejicami. Pustite prazno, da se uporabi za vse jezike."
+        },
+        "page_width": {
+          "label": "Širina strani"
+        },
+        "enable_page_full_width": {
+          "label": "Omogoči polno širino strani",
+          "info": "Ko je omogočena polna širina, nastavitve širine strani ne bodo več veljale"
+        },
+        "header_style": {
+          "content": "Oblikovanje"
+        },
+        "small_corner_radius": {
+          "label": "Majhen polmer zaobljenosti vogalov",
+          "info": "Prilagodi polmer zaobljenosti vogalov za elemente z majhnimi zaobljenimi vogali, ne da bi vplival na popolnoma krožne elemente.",
+          "options__1": {
+            "label": "Majhen"
+          },
+          "options__2": {
+            "label": "Srednji"
+          },
+          "options__3": {
+            "label": "Velik"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Barve",
+      "settings": {
+        "header_background": {
+          "content": "Ozadje"
+        },
+        "background": {
+          "label": "Barva ozadja"
+        },
+        "background_gradient": {
+          "label": "Barva gradientnega ozadja",
+          "info": "Nastavite barvo gradientnega ozadja za bolj dinamične vizualne elemente."
+        },
+        "header_text": {
+          "content": "Besedilo"
+        },
+        "text": {
+          "label": "Barva besedila"
+        },
+        "sale_price": {
+          "label": "Barva akcijske cene"
+        },
+        "header_button": {
+          "content": "Gumb"
+        },
+        "button": {
+          "label": "Barva ozadja primarnega gumba"
+        },
+        "button_label": {
+          "label": "Barva napisa primarnega gumba"
+        },
+        "secondary_button_label": {
+          "label": "Barva obrobe in besedila sekundarnega gumba"
+        },
+        "header_page_scheme": {
+          "content": "Barvna shema strani"
+        },
+        "paragraph_page_scheme": {
+          "content": "Konfigurirajte globalno barvno shemo spletnih strani"
+        },
+        "header_other_colors": {
+          "content": "Druge definicije barv"
+        },
+        "color_success": {
+          "label": "Barva uspeha",
+          "info": "Označuje uspešno operacijo ali normalno stanje"
+        },
+        "color_error": {
+          "label": "Barva napake",
+          "info": "Označuje neuspešno operacijo ali sporočilo o napaki"
+        },
+        "color_warning": {
+          "label": "Barva opozorila",
+          "info": "Opozarja uporabnika na nekaj, kar zahteva pozornost ali ukrepanje"
+        }
+      }
+    },
+    "typography": {
+      "name": "Tipografija",
+      "settings": {
+        "font_spacing": {
+          "label": "Razmik med črkami pisave",
+          "options__1": {
+            "label": "Tesno"
+          },
+          "options__2": {
+            "label": "Standardno"
+          },
+          "options__3": {
+            "label": "Ohlapno"
+          },
+          "options__4": {
+            "label": "Široko"
+          }
+        },
+        "header_heading": {
+          "content": "Pisava naslova"
+        },
+        "type_header_font": {
+          "label": "Pisava",
+          "info": "Izbira druge pisave lahko vpliva na hitrost vaše trgovine. [Preberite več o sistemskih pisavah.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Pisava telesa"
+        },
+        "type_body_font": {
+          "label": "Pisava",
+          "info": "Izbira druge pisave lahko vpliva na hitrost vaše trgovine. [Preberite več o sistemskih pisavah.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Okrasna pisava"
+        },
+        "type_decorative_font": {
+          "label": "Pisava",
+          "info": "Umetniške pisave je najbolje izbrati v rokopisnih ali netradicionalnih slogih, da se poveča ustvarjalnost in edinstvenost v oblikovanju."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Drobtinice",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Omogoči drobtinice"
+        }
+      }
+    },
+    "animations": {
+      "name": "Animacije",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Razkrij razdelke ob drsenju"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Omogoči počasno nalaganje slik"
+        },
+        "lazy_loading_animation": {
+          "label": "Animacija počasnega nalaganja",
+          "options__1": {
+            "label": "Piksel"
+          },
+          "options__2": {
+            "label": "Dihanje"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Glava razdelka",
+      "settings": {
+        "section_alignment": {
+          "label": "Poravnava vsebine"
+        },
+        "section_title_size": {
+          "label": "Velikost naslova",
+          "options__1": {
+            "label": "Majhna"
+          },
+          "options__2": {
+            "label": "Srednja"
+          },
+          "options__3": {
+            "label": "Velika"
+          },
+          "options__4": {
+            "label": "Izjemno velika"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Naslov z velikimi tiskanimi črkami"
+        },
+        "section_title_decorative": {
+          "label": "Okrasni naslov"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Pokaži spodnjo črto"
+        },
+        "section_button_arrow": {
+          "label": "Gumb prikazuje puščico"
+        }
+      }
+    },
+    "cards": {
+      "name": "Kartice izdelkov",
+      "settings": {
+        "header_media": {
+          "content": "Nastavitve slike izdelka"
+        },
+        "card_media_padding": {
+          "label": "Obrezovanje slik",
+          "info": "Primerno za kartice izdelkov, ki prikazujejo zavijanje vsebine"
+        },
+        "card_media_background_alpha": {
+          "label": "Prosojnost ozadja",
+          "info": "Nastavite raven prosojnosti za ozadje prosojnih slik"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Premaknite miškin kazalec za prikaz druge slike"
+        },
+        "card_hover_effect": {
+          "label": "Animacija prehoda slike",
+          "options__1": {
+            "label": "Zbledi"
+          },
+          "options__2": {
+            "label": "Potisni"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Pokaži prodajalca"
+        },
+        "card_truncate_title": {
+          "label": "Omejite dolžino naslova"
+        },
+        "card_enable_quick_add": {
+          "label": "Omogoči gumb za hitro dodajanje"
+        },
+        "card_quick_add_icon": {
+          "label": "Ikona za hitro dodajanje",
+          "options__1": {
+            "label": "Oko"
+          },
+          "options__2": {
+            "label": "Torba"
+          },
+          "options__3": {
+            "label": "Voziček"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Nastavitve barvne/slikovne palete"
+        },
+        "card_enable_color_swatch": {
+          "label": "Omogoči barvno/slikovno paleto"
+        },
+        "card_color_swatch_type": {
+          "label": "Vrsta predogleda palete",
+          "options__1": {
+            "label": "Različna slika"
+          },
+          "options__2": {
+            "label": "Barva"
+          }
+        },
+        "header_card_rating": {
+          "content": "Nastavitve ocenjevanja izdelka"
+        },
+        "card_show_rating": {
+          "label": "Pokaži oceno izdelka"
+        },
+        "card_star_size": {
+          "label": "Velikost zvezde",
+          "options": {
+            "small": "Majhna",
+            "medium": "Srednja",
+            "large": "Velika"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Pokaži rezultat"
+        },
+        "enable_rating_preview": {
+          "label": "Omogoči predogledni način",
+          "info": "Prikaži simulirane podatke o ocenah"
+        }
+      }
+    },
+    "badge": {
+      "name": "Značke",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Nastavitve značke za prodajo"
+        },
+        "enable_sale_badge": {
+          "label": "Omogoči značko za prodajo"
+        },
+        "sale_badge_type": {
+          "label": "Vrsta značke za prodajo",
+          "options__1": {
+            "label": "Besedilo"
+          },
+          "options__2": {
+            "label": "Znesek"
+          },
+          "options__3": {
+            "label": "Odstotek"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Nastavitve značke za darilo"
+        },
+        "enable_gift_badge": {
+          "label": "Omogoči značko za darilo"
+        },
+        "header_new_badge": {
+          "content": "Nastavitve nove značke"
+        },
+        "enable_new_badge": {
+          "label": "Omogoči novo značko"
+        },
+        "new_label_basis": {
+          "label": "Osnova nove oznake",
+          "options__1": {
+            "label": "Dnevi objave"
+          },
+          "options__2": {
+            "label": "Oznaka"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Nova oznaka značke",
+          "info": "Učinkovito, ko je osnova nove oznake nastavljena na 'Oznaka'"
+        },
+        "new_product_days": {
+          "label": "Dnevi novega izdelka",
+          "info": "Nastavite število dni, po katerih se izdelek šteje za novega. Učinkovito, ko je osnova nove oznake nastavljena na 'Dnevi objave'. Izdelki, objavljeni v tem časovnem okviru, bodo označeni kot 'Novi'",
+          "options__1": {
+            "label": "7 dni"
+          },
+          "options__2": {
+            "label": "14 dni"
+          },
+          "options__3": {
+            "label": "30 dni"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Nastavitve značke za prednaročilo"
+        },
+        "enable_preorder_badge": {
+          "label": "Omogoči značko za prednaročilo",
+          "info": "Ko je omogočena značka za prednaročilo, bo na strani izdelka prikazan tudi gumb za prednaročilo (če izdelek izpolnjuje pogoje za prednaročilo)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Nastavitve značke za omejeno izdajo"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Omogoči značko za omejeno izdajo"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Oznaka izdelka za omejeno izdajo",
+          "info": "Določite oznako izdelka za prikaz značke za omejeno izdajo"
+        },
+        "header_custom_badge": {
+          "content": "Nastavitve značke po meri"
+        },
+        "paragraph_custom_badge": {
+          "content": "Dodajte oznake izdelkom v obliki zapisa _badge_ime"
+        },
+        "enable_custom_badge": {
+          "label": "Omogoči značko po meri"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Družbeni mediji",
+      "settings": {
+        "header_share": {
+          "content": "Nastavitve za deljenje na družbenih omrežjih"
+        },
+        "enable_share_facebook": {
+          "label": "Omogoči deljenje na Facebooku"
+        },
+        "enable_share_twitter": {
+          "label": "Omogoči deljenje na Twitterju"
+        },
+        "enable_share_pinterest": {
+          "label": "Omogoči deljenje na Pinterestu"
+        },
+        "enable_share_linkedin": {
+          "label": "Omogoči deljenje na Linkedinu"
+        },
+        "header_socials": {
+          "content": "Moji družbeni računi"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Iskalno vedenje",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Omogoči predloge za iskanje"
+        },
+        "search_popular_keywords": {
+          "label": "Priljubljene ključne besede za iskanje",
+          "info": "Ločite več ključnih besed z vejico"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Oblika valute",
+      "settings": {
+        "content": "Kode valut",
+        "paragraph": "Cene v košarici in na blagajni vedno prikazujejo kode valut. Primer: 1,00 $ USD.",
+        "currency_code_enabled": {
+          "label": "Pokaži kode valut"
+        }
+      }
+    },
+    "cart": {
+      "name": "Nastavitve košarice",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Slog mehurčka",
+          "options__1": {
+            "label": "Košarica"
+          },
+          "options__2": {
+            "label": "Okvir"
+          },
+          "options__3": {
+            "label": "Besedilo"
+          },
+          "options__4": {
+            "label": "Torba"
+          }
+        },
+        "cart_type": {
+          "label": "Vrsta košarice",
+          "drawer": {
+            "label": "Predal"
+          },
+          "page": {
+            "label": "Stran"
+          }
+        },
+        "show_vendor": {
+          "label": "Pokaži prodajalca"
+        },
+        "show_cart_note": {
+          "label": "Omogoči opombo košarice"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Izdelek za zavijanje daril",
+          "info": "Dodajte izdelek, da zagotovite možnost zavijanja daril na strani košarice"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Pokaži oceno stroškov pošiljanja"
+        },
+        "enable_cart_apply_code": {
+          "label": "Omogoči uporabo kode za popust"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Vrstica napredka brezplačne dostave"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Omogoči vrstico napredka brezplačne dostave"
+        },
+        "paragraph_no_free": {
+          "content": "+ Brezplačna dostava ni dosežena"
+        },
+        "paragraph_free": {
+          "content": "+ Brezplačna dostava je dosežena"
+        },
+        "shipping_text_color": {
+          "label": "Barva besedila vrstice"
+        },
+        "shipping_bar_color": {
+          "label": "Barva ozadja vrstice"
+        },
+        "free_shipping_threshold": {
+          "label": "Prag za brezplačno dostavo",
+          "info": "Vnesite celoštevilčni znesek v privzeti valuti trgovine; samodejno se pretvori za druge valute."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Omogoči učinek praznovanja s konfeti",
+          "info": "Učinek praznovanja s konfeti se bo sprožil, ko košarica doseže znesek za brezplačno dostavo"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favikona",
+      "settings": {
+        "favicon": {
+          "label": "Slika favikone",
+          "info": "Se bo pomanjšala na 32 x 32 slikovnih pik"
+        }
+      }
+    },
+    "others": {
+      "name": "Drugo",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Omogoči učinek utripanja naslova zavihka brskalnika",
+          "info": "Preklopite naslov zavihka brskalnika, ko je stran neaktivna, da pritegnete pozornost"
+        },
+        "enable_festival_effect": {
+          "label": "Omogoči festivalski učinek"
+        },
+        "festival": {
+          "label": "Festival",
+          "options__1": {
+            "label": "Božič"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Omogoči prekrivanje glave"
+        },
+        "header_overlay_position": {
+          "label": "Položaj prekrivanja glave",
+          "options__1": {
+            "label": "Zgoraj"
+          },
+          "options__2": {
+            "label": "Spodaj"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Omogoči prekrivanje logotipa"
+        },
+        "enable_christmas_snow": {
+          "label": "Omogoči božični sneg"
+        },
+        "christmas_snow_duration": {
+          "label": "Trajanje snega"
+        },
+        "enable_footer_overlay": {
+          "label": "Omogoči prekrivanje noge"
+        },
+        "cursor_style": {
+          "label": "Slog kazalca",
+          "options__1": {
+            "label": "Privzeto"
+          },
+          "options__2": {
+            "label": "Božična nogavica"
+          },
+          "options__3": {
+            "label": "Božičkova kapa"
+          },
+          "options__4": {
+            "label": "Snežinka"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Prikaz izdelka",
+        "media-layout": "Mediji in postavitev",
+        "content-info": "Vsebina in informacije",
+        "forms-interaction": "Obrazci in interakcija",
+        "navigation-search": "Navigacija in iskanje",
+        "functional-widgets": "Funkcionalni pripomočki",
+        "team-social-proof": "Ekipa in družbeni dokaz",
+        "custom-advanced": "Po meri in napredno"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Omogoči celotno širino"
+        },
+        "grid": {
+          "header_content": "Nastavitve mreže",
+          "paragraph_content": "+ Nastavitve mreže",
+          "label": "Mreža"
+        },
+        "list": {
+          "header_content": "Nastavitve seznama",
+          "paragraph_content": "+ Nastavitve seznama",
+          "label": "Seznam"
+        },
+        "slider": {
+          "header_content": "Nastavitve drsnika",
+          "paragraph_content": "+ Nastavitve drsnika",
+          "label": "Drsnik"
+        },
+        "scroll": {
+          "header_content": "Nastavitve drsenja",
+          "paragraph_content": "+ Nastavitve drsenja",
+          "label": "Drsenje"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Učinkovito na namizju"
+        },
+        "show": {
+          "label": "Pokaži na namizju"
+        }
+      },
+      "mobile": {
+        "header_content": "Nastavitve za mobilne naprave",
+        "hide": {
+          "label": "Skrij na mobilnih napravah"
+        },
+        "show": {
+          "label": "Pokaži na mobilnih napravah"
+        },
+        "effect": {
+          "info": "Učinkovito na mobilnih napravah"
+        },
+        "disable_animation_effect": {
+          "label": "Onemogoči animacijo na mobilnih napravah"
+        }
+      },
+      "animation": {
+        "content": "Animacije",
+        "image_behavior": {
+          "label": "Obnašanje slike",
+          "options__1": {
+            "label": "Brez"
+          },
+          "options__2": {
+            "label": "Ambientno gibanje"
+          },
+          "options__3": {
+            "label": "Fiksni položaj ozadja"
+          },
+          "options__4": {
+            "label": "Povečaj ob drsenju"
+          },
+          "options__5": {
+            "label": "Paralaksno drsenje"
+          },
+          "info": "Učinka povečave in paralakse sta onemogočena na mobilnih napravah, da se izboljša učinkovitost delovanja."
+        }
+      },
+      "padding": {
+        "header_content": "Odmik od roba odseka",
+        "padding_top": {
+          "label": "Zgornji odmik od roba"
+        },
+        "padding_bottom": {
+          "label": "Spodnji odmik od roba"
+        }
+      },
+      "margin": {
+        "header_content": "Rob odseka",
+        "margin_top": {
+          "label": "Zgornji rob"
+        },
+        "margin_bottom": {
+          "label": "Spodnji rob"
+        }
+      },
+      "spacing": "Razmik",
+      "colors": {
+        "header_content": "Nastavitve barv",
+        "scheme": {
+          "label": "Barvna shema"
+        },
+        "foreground": {
+          "label": "Barva ospredja"
+        },
+        "background": {
+          "label": "Barva ozadja"
+        },
+        "enable_custom_color": {
+          "label": "Omogoči barvo po meri"
+        },
+        "custom_color": {
+          "label": "Barva po meri"
+        }
+      },
+      "position": {
+        "label": "Položaj",
+        "options__1": {
+          "label": "Zgoraj levo"
+        },
+        "options__2": {
+          "label": "Zgoraj na sredini"
+        },
+        "options__3": {
+          "label": "Zgoraj desno"
+        },
+        "options__4": {
+          "label": "Na sredini levo"
+        },
+        "options__5": {
+          "label": "Na sredini na sredini"
+        },
+        "options__6": {
+          "label": "Sredina desno"
+        },
+        "options__7": {
+          "label": "Spodaj levo"
+        },
+        "options__8": {
+          "label": "Spodaj na sredini"
+        },
+        "options__9": {
+          "label": "Spodaj desno"
+        }
+      },
+      "text-alignment": {
+        "label": "Poravnava vsebine"
+      },
+      "text-content": {
+        "header_content": "Naslov in opis",
+        "caption": {
+          "label": "Napis"
+        },
+        "heading": {
+          "label": "Naslov",
+          "decorative": {
+            "label": "Okrasni naslov"
+          },
+          "hollow": {
+            "label": "Votla pisava"
+          },
+          "size": {
+            "label": "Velikost naslova",
+            "options__1": {
+              "label": "Majhna"
+            },
+            "options__2": {
+              "label": "Srednja"
+            },
+            "options__3": {
+              "label": "Velika"
+            },
+            "options__4": {
+              "label": "Izjemno velika"
+            }
+          },
+          "uppercase": {
+            "label": "Velike črke v naslovu"
+          },
+          "color": {
+            "label": "Barva naslova"
+          }
+        },
+        "description": {
+          "label": "Opis"
+        },
+        "effect": {
+          "label": "Učinek besedila",
+          "options__1": {
+            "label": "Brez"
+          },
+          "options__2": {
+            "label": "Senca"
+          },
+          "options__3": {
+            "label": "Ozadje"
+          }
+        },
+        "limit_description_height": {
+          "label": "Omeji višino opisa"
+        }
+      },
+      "content": {
+        "header_content": "Nastavitve vsebine",
+        "content_width": {
+          "label": "Širina vsebine",
+          "options__1": {
+            "label": "Ozka"
+          },
+          "options__2": {
+            "label": "Normalna"
+          },
+          "options__3": {
+            "label": "Široka"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Nastavitve kartice",
+        "card_size": {
+          "label": "Velikost kartice",
+          "options_1": {
+            "label": "Majhna"
+          },
+          "options_2": {
+            "label": "Srednja"
+          },
+          "options_3": {
+            "label": "Velika"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Pokaži ovoj kartice"
+        },
+        "card_wrapper_scheme": {
+          "label": "Barvna shema ovoja"
+        }
+      },
+      "columns": {
+        "label": "Število stolpcev",
+        "options__1": {
+          "label": "1 stolpec"
+        },
+        "options__2": {
+          "label": "2 stolpca"
+        },
+        "options__3": {
+          "label": "3 stolpci"
+        },
+        "options__4": {
+          "label": "4 stolpci"
+        }
+      },
+      "banner": {
+        "header_content": "Nastavitve pasice",
+        "top_content": "Nastavitve zgornje pasice",
+        "height": {
+          "label": "Višina pasice",
+          "options__1": {
+            "label": "Majhna",
+            "info": "Priporočena velikost .jpg 1800 x 600 slikovnih pik"
+          },
+          "options__2": {
+            "label": "Srednja",
+            "info": "Priporočena velikost .jpg 1800 x 800 slikovnih pik"
+          },
+          "options__3": {
+            "label": "Velika",
+            "info": "Priporočena velikost .jpg 1800 x 1000 slikovnih pik"
+          },
+          "options__4": {
+            "label": "Prilagodi"
+          },
+          "options__5": {
+            "label": "Ozka",
+            "info": "Priporočena velikost .jpg 1800 x 300 slikovnih pik"
+          }
+        },
+        "height_mobile": {
+          "info": "Priporočena velikost .jpg 640 x 960 slikovnih pik"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Pokaži sledi"
+        }
+      },
+      "icon": {
+        "label": "Ikona",
+        "groups": {
+          "shop": "Trgovina",
+          "shipping": "Pošiljanje",
+          "order": "Naročilo",
+          "communication": "Komunikacija",
+          "tech": "Tehnologija",
+          "food_drink": "Hrana in pijača",
+          "clothing": "Oblačila",
+          "sports": "Šport",
+          "others": "Drugo"
+        },
+        "options__1": {
+          "label": "Brez"
+        },
+        "options__2": {
+          "label": "Košarica"
+        },
+        "options__3": {
+          "label": "Želja"
+        },
+        "options__4": {
+          "label": "Razprodaja"
+        },
+        "options__5": {
+          "label": "Novo"
+        },
+        "options__6": {
+          "label": "Vroče"
+        },
+        "options__7": {
+          "label": "Darilo"
+        },
+        "options__8": {
+          "label": "Tovornjak"
+        },
+        "options__9": {
+          "label": "Letalo"
+        },
+        "options__10": {
+          "label": "Parnik"
+        },
+        "options__11": {
+          "label": "Sledenje"
+        },
+        "options__12": {
+          "label": "Vračilo"
+        },
+        "options__13": {
+          "label": "Povračilo"
+        },
+        "options__14": {
+          "label": "Varnost"
+        },
+        "options__15": {
+          "label": "Kartica"
+        },
+        "options__16": {
+          "label": "Denar"
+        },
+        "options__17": {
+          "label": "Telefon"
+        },
+        "options__18": {
+          "label": "E-pošta"
+        },
+        "options__19": {
+          "label": "Klepet"
+        },
+        "options__20": {
+          "label": "24 ur"
+        },
+        "options__21": {
+          "label": "Storitev"
+        },
+        "options__22": {
+          "label": "Vprašanje"
+        },
+        "options__23": {
+          "label": "Pošlji"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Kamera"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Natisni"
+        },
+        "options__30": {
+          "label": "Skeniraj"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Jabolko"
+        },
+        "options__33": {
+          "label": "Korenček"
+        },
+        "options__34": {
+          "label": "Limona"
+        },
+        "options__35": {
+          "label": "Burger"
+        },
+        "options__36": {
+          "label": "Torta"
+        },
+        "options__37": {
+          "label": "Kava"
+        },
+        "options__38": {
+          "label": "Mleko"
+        },
+        "options__39": {
+          "label": "Pivo"
+        },
+        "options__40": {
+          "label": "Sladoled"
+        },
+        "options__41": {
+          "label": "Vilice in žlica"
+        },
+        "options__42": {
+          "label": "Diamant"
+        },
+        "options__43": {
+          "label": "Ura"
+        },
+        "options__44": {
+          "label": "Ravnilo"
+        },
+        "options__45": {
+          "label": "Oko"
+        },
+        "options__46": {
+          "label": "Zvon"
+        },
+        "options__47": {
+          "label": "Luč"
+        },
+        "options__48": {
+          "label": "Baterija"
+        },
+        "options__49": {
+          "label": "Zvezda"
+        },
+        "options__50": {
+          "label": "Knjiga"
+        },
+        "options__51": {
+          "label": "Obleka"
+        },
+        "options__52": {
+          "label": "Hlače"
+        },
+        "options__53": {
+          "label": "Čevelj"
+        },
+        "options__54": {
+          "label": "Klobuk"
+        },
+        "options__55": {
+          "label": "Krilo"
+        },
+        "options__56": {
+          "label": "Majice"
+        },
+        "options__57": {
+          "label": "Kratke hlače"
+        },
+        "options__58": {
+          "label": "Nogavice"
+        },
+        "options__59": {
+          "label": "Torba"
+        },
+        "options__60": {
+          "label": "Tek"
+        },
+        "options__61": {
+          "label": "Dvigovanje uteži"
+        },
+        "options__62": {
+          "label": "Plavanje"
+        },
+        "options__63": {
+          "label": "Kolesarjenje"
+        },
+        "options__64": {
+          "label": "Joga"
+        },
+        "options__65": {
+          "label": "Smučanje"
+        },
+        "options__66": {
+          "label": "Koledar"
+        }
+      },
+      "media": {
+        "header_content": "Nastavitve predstavnosti",
+        "media_fit": {
+          "label": "Prilagajanje predstavnosti",
+          "options__1": {
+            "label": "Pokrij"
+          },
+          "options__2": {
+            "label": "Vsebuje"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Nastavitve slike",
+        "image_picker": {
+          "label": "Izberite sliko"
+        },
+        "show_image": {
+          "label": "Pokaži sliko"
+        },
+        "show_background_image": {
+          "label": "Pokaži sliko ozadja"
+        },
+        "background_image_picker": {
+          "label": "Slika ozadja"
+        },
+        "image_fixed": {
+          "label": "Fiksni položaj slike"
+        },
+        "image_opacity": {
+          "label": "Prosojnost slike"
+        },
+        "image_blur": {
+          "label": "Zamegljenost slike"
+        },
+        "image_overlay_opacity": {
+          "label": "Prosojnost prekrivne slike"
+        },
+        "image_width": {
+          "label": "Širina slike",
+          "options__1": {
+            "label": "Majhna"
+          },
+          "options__2": {
+            "label": "Srednja"
+          },
+          "options__3": {
+            "label": "Velika"
+          }
+        },
+        "image_height": {
+          "label": "Višina slike",
+          "options__1": {
+            "label": "Majhna"
+          },
+          "options__2": {
+            "label": "Srednja"
+          },
+          "options__3": {
+            "label": "Velika"
+          },
+          "options__4": {
+            "label": "Prilagodi"
+          }
+        },
+        "image_ratio": {
+          "label": "Razmerje slike",
+          "options__1": {
+            "label": "Kvadrat (1:1)"
+          },
+          "options__2": {
+            "label": "Portret (4:5)"
+          },
+          "options__3": {
+            "label": "Ležeče (8:5)"
+          },
+          "options__4": {
+            "label": "Panoramsko (16:9)"
+          },
+          "options__5": {
+            "label": "Ozki (20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Nastavitve videoposnetka",
+        "video": {
+          "label": "Video",
+          "info": "Priporočamo nalaganje kratkih videoposnetkov, dolgih 10–15 sekund, da optimizirate hitrost nalaganja in izkušnjo."
+        },
+        "video_url": {
+          "label": "URL za vdelavo videoposnetka",
+          "info": "Uporabite URL YouTube ali Vimeo"
+        },
+        "enable_controls": {
+          "label": "Omogoči upravljanje videoposnetka"
+        },
+        "enable_autoload": {
+          "label": "Omogoči samodejno nalaganje videoposnetka",
+          "info": "Razmislite o tem, da ga onemogočite, da izboljšate SEO, ko je videoposnetek na glavnem območju prvega zaslona."
+        },
+        "enable_looping": {
+          "label": "Omogoči ponavljanje videoposnetka"
+        },
+        "cover_image": {
+          "label": "Naslovna slika"
+        },
+        "video_overlay_opacity": {
+          "label": "Prosojnost prekrivnega videoposnetka"
+        },
+        "video_width": {
+          "label": "Širina videoposnetka"
+        },
+        "video_height": {
+          "label": "Višina videoposnetka"
+        }
+      },
+      "seo": {
+        "header_content": "Optimizacija SEO",
+        "seo_title": {
+          "label": "Naslov razdelka",
+          "info": "Pomaga napravam opisati ta razdelek, kar izboljša rezultate SEO"
+        },
+        "if_as_main_area": {
+          "label": "Kot glavno območje na prvem zaslonu",
+          "info": "Če je nastavljeno kot glavno območje nad pregibom, bo optimizirano za izboljšanje rezultata SEO. Preberite več o [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Izberite zbirko izdelkov"
+      },
+      "url": {
+        "label": "Izberite povezavo"
+      },
+      "link-list": {
+        "label": "Meni"
+      },
+      "social-list": {
+        "header_content": "Družabne nastavitve",
+        "show_social": {
+          "label": "Pokaži družabno"
+        },
+        "social_style": {
+          "label": "Družabni slog",
+          "options__1": {
+            "label": "Ikona"
+          },
+          "options__2": {
+            "label": "Obroba"
+          },
+          "options__3": {
+            "label": "Ovoj"
+          }
+        },
+        "social_type": {
+          "label": "Družabni tip"
+        }
+      },
+      "product-list": {
+        "label": "Izberite seznam izdelkov"
+      },
+      "product": {
+        "label": "Izberite izdelek"
+      },
+      "article": {
+        "label": "Izberite članek"
+      },
+      "blog": {
+        "label": "Izberite blog"
+      },
+      "slider": {
+        "header_content": "Nastavitve drsnika",
+        "paragraph_content": "+ Nastavitve drsnika",
+        "enable_desktop_slider": {
+          "label": "Omogoči drsnik na namizju"
+        },
+        "enable_mobile_slider": {
+          "label": "Omogoči drsnik na mobilnih napravah"
+        },
+        "enable_slider_overlay": {
+          "label": "Omogoči prekrivanje drsnika"
+        },
+        "auto_rotate": {
+          "label": "Omogoči samodejno predvajanje"
+        },
+        "change_slides_speed": {
+          "label": "Interval samodejnega predvajanja"
+        },
+        "show_nav_buttons": {
+          "label": "Pokaži navigacijske gumbe"
+        },
+        "nav_button_style": {
+          "label": "Slog navigacijskega gumba",
+          "options__1": {
+            "label": "Preprost"
+          },
+          "options__2": {
+            "label": "Obroba"
+          },
+          "options__3": {
+            "label": "Poln"
+          },
+          "options__4": {
+            "label": "Lebdeč"
+          }
+        },
+        "show_page_dots": {
+          "label": "Pokaži pike za oštevilčenje strani"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Slog oštevilčenja strani",
+          "options__1": {
+            "label": "Oštevilčevalnik strani"
+          },
+          "options__2": {
+            "label": "Naloži več"
+          },
+          "options__3": {
+            "label": "Neskončno nalaganje"
+          }
+        },
+        "items_per_page": {
+          "label": "Število elementov na stran"
+        }
+      },
+      "button": {
+        "header_content": "Nastavitve gumba",
+        "header_primary_content": "Primarni gumb",
+        "header_secondary_content": "Sekundarni gumb",
+        "show_button": {
+          "label": "Pokaži gumb"
+        },
+        "button_label": {
+          "label": "Napis na gumbu",
+          "info": "Pustite prazno, da skrijete gumb"
+        },
+        "button_link": {
+          "label": "Povezava gumba"
+        },
+        "button_style": {
+          "label": "Slog gumba",
+          "options__1": {
+            "label": "Primarni"
+          },
+          "options__2": {
+            "label": "Sekundarni"
+          }
+        },
+        "button_arrow": {
+          "label": "Gumb prikazuje puščico"
+        }
+      },
+      "newsletter": {
+        "header_content": "E-novice",
+        "show_newsletter": {
+          "label": "Pokaži e-novice",
+          "info": "Vsaka prijava bo ustvarila stranko v vaši trgovini."
+        },
+        "input_style": {
+          "label": "Slog vnosa",
+          "options__1": {
+            "label": "Običajno"
+          },
+          "options__2": {
+            "label": "Črta"
+          },
+          "options__3": {
+            "label": "Ločeno"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Avtor",
+        "name": {
+          "label": "Ime avtorja"
+        },
+        "avatar": {
+          "label": "Avatar avtorja"
+        },
+        "show_verified": {
+          "label": "Pokaži preverjeno"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Koda za popust"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Privzeto razširi"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Pokaži priporočene izdelke"
+        },
+        "type": {
+          "label": "Način priporočanja",
+          "info": "Pametna priporočila bodo samodejno predlagala sorodne izdelke na podlagi nedavne zgodovine brskanja",
+          "options__1": {
+            "label": "Pametno"
+          },
+          "options__2": {
+            "label": "Ročno"
+          }
+        },
+        "header_auto": {
+          "content": "Nastavitve pametnih priporočil"
+        },
+        "paragraph_auto": {
+          "content": "+ Nastavitve pametnih priporočil"
+        },
+        "auto_limit": {
+          "label": "Največje število izdelkov za prikaz"
+        },
+        "header_manual": {
+          "content": "Nastavitve ročnih priporočil"
+        },
+        "paragraph_manual": {
+          "content": "+ Nastavitve ročnih priporočil"
+        }
+      }
+    },
+    "apps": {
+      "name": "Aplikacije",
+      "settings": {
+        "include_margins": {
+          "label": "Naj bodo robovi razdelka enaki kot pri temi"
+        }
+      },
+      "presets": {
+        "name": "Aplikacije"
+      }
+    },
+    "breadcrumb": {
+      "name": "Drobtinice"
+    },
+    "announcement-bar": {
+      "name": "Oglasna vrstica",
+      "settings": {
+        "social_media": {
+          "content": "Družbeni mediji"
+        },
+        "show_social": {
+          "label": "Pokaži družbene medije"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Objava",
+          "settings": {
+            "content": {
+              "label": "Objava"
+            },
+            "link": {
+              "label": "Povezava"
+            }
+          }
+        },
+        "link": {
+          "name": "Hitra povezava",
+          "settings": {
+            "text": {
+              "label": "Besedilo"
+            },
+            "link": {
+              "label": "Povezava"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Oglasna vrstica"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Brezšivno drsenje",
+      "settings": {
+        "direction": {
+          "label": "Smer drsenja",
+          "options__1": {
+            "label": "Na levo"
+          },
+          "options__2": {
+            "label": "Na desno"
+          }
+        },
+        "gap": {
+          "label": "Razmik med celicami"
+        },
+        "speed": {
+          "label": "Hitrost",
+          "info": "Razdalja, premaknjena na sekundo, v px"
+        },
+        "display_border_blur": {
+          "label": "Prikaži zameglitev obrobe"
+        },
+        "enable_scroll_synergy": {
+          "label": "Omogoči sinergijo drsenja"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Besedilo",
+          "settings": {
+            "content": {
+              "label": "Vsebina"
+            },
+            "font_size": {
+              "label": "Velikost pisave"
+            },
+            "font_weight": {
+              "label": "Debelina pisave",
+              "options__1": {
+                "label": "Tanek"
+              },
+              "options__2": {
+                "label": "Lahek"
+              },
+              "options__3": {
+                "label": "Običajen"
+              },
+              "options__4": {
+                "label": "Krepko"
+              },
+              "options__5": {
+                "label": "Črno"
+              },
+              "info": "Možnosti debeline pisave so odvisne od izbrane družine pisav; nekatere podpirajo manj debelin"
+            },
+            "header_custom_color": {
+              "content": "Nastavitve barve po meri"
+            }
+          }
+        },
+        "icon": {
+          "name": "Ikona",
+          "settings": {
+            "icon_size": {
+              "label": "Velikost ikone"
+            },
+            "header_custom_color": {
+              "content": "Nastavitve barve po meri"
+            }
+          }
+        },
+        "image": {
+          "name": "Slika",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 100 x 100 slikovnih pik .jpg"
+            },
+            "image_size": {
+              "label": "Velikost slike"
+            },
+            "image_rotate": {
+              "label": "Kot vrtenja slike"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Razmik",
+          "settings": {
+            "width": {
+              "label": "Širina razmika"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Brezšivno drsenje"
+      }
+    },
+    "countdown": {
+      "name": "Odštevanje",
+      "settings": {
+        "show": {
+          "label": "Pokaži odštevanje"
+        },
+        "simple_style": {
+          "label": "Omogoči preprost slog"
+        },
+        "countdown_header": {
+          "content": "Nastavitve odštevanja"
+        },
+        "end_time": {
+          "label": "Končni čas",
+          "info": "Format končnega časa: yyyy-mm-dd hh:mm, npr. 2024-05-01 12:25, uporablja nastavitve časovnega pasu trgovine, [Spremeni časovni pas trgovine](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Sporočilo po koncu"
+        },
+        "hide_when_end": {
+          "label": "Skrij odštevanje po koncu"
+        },
+        "timer_background_color": {
+          "label": "Barva ozadja časovnika"
+        },
+        "timer_foreground_color": {
+          "label": "Barva besedila časovnika"
+        }
+      },
+      "presets": {
+        "name": "Odštevanje"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Sličice zbirk",
+      "settings": {
+        "style": {
+          "label": "Slog postavitve",
+          "options__1": {
+            "label": "Vodoravno"
+          },
+          "options__2": {
+            "label": "Navpično"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Prilagodi za prozorno sliko",
+          "info": "Če ima slika zbirke prozorno ozadje, je priporočljivo omogočiti to možnost za optimalen prikaz."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Zbirka",
+          "settings": {
+            "heading": {
+              "info": "Pustite prazno, da uporabite naslov izbrane zbirke"
+            },
+            "image": {
+              "info": "Priporočena velikost: 200 x 200 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Sličice zbirk"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Ozka pasica s sliko",
+      "settings": {
+        "image_mobile": {
+          "info": "Priporočena velikost: 640 x 150 slikovnih pik .jpg"
+        }
+      },
+      "presets": {
+        "name": "Ozka pasica s sliko"
+      }
+    },
+    "drawer": {
+      "name": "Stranski predal"
+    },
+    "cart-drawer": {
+      "name": "Predal za košarico",
+      "settings": {
+        "paragraph": {
+          "content": "Za prikaz predala za košarico pojdite na [Nastavitve predloge](/editor?context=theme&category=cart) in v nastavitvah košarice izberite »Predal« kot vrsto košarice."
+        },
+        "header_empty": {
+          "content": "Nastavitve prazne košarice"
+        },
+        "header_not_empty": {
+          "content": "Nastavitve neprazne košarice"
+        },
+        "show_complementary_products": {
+          "label": "Pokaži dopolnilne izdelke",
+          "info": "Prikaži izdelke, povezane z zadnjim dodanim izdelkom v košarici. Najprej dodajte dopolnilne izdelke k izdelkom"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Regija in jezik",
+      "settings": {
+        "show_filter": {
+          "label": "Pokaži iskanje"
+        },
+        "show_regions": {
+          "label": "Pokaži regije"
+        },
+        "show_languages": {
+          "label": "Pokaži jezike"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Predal za iskanje"
+    },
+    "quick-add-drawer": {
+      "name": "Predal za hiter nakup",
+      "settings": {
+        "product": {
+          "label": "Predogled izdelka",
+          "info": "Upoštevajte, da je predogled izdelka namenjen samo preizkušanju postavitve in sloga"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Tabela za primerjavo izdelkov",
+      "settings": {
+        "header_content": {
+          "content": "Nastavitve tabele"
+        },
+        "show_variant_options": {
+          "label": "Pokaži možnosti različic",
+          "info": "Nadzira, ali se v tabeli za primerjavo prikažejo atributi različic izdelkov (kot so barva, velikost itd.)"
+        },
+        "show_weight": {
+          "label": "Pokaži težo izdelka"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Meta polje kategorije",
+          "settings": {
+            "key": {
+              "label": "Ključ atributa"
+            },
+            "label": {
+              "label": "Oznaka atributa",
+              "info": "Prilagodljiva vrednost oznake"
+            },
+            "paragraph__1": {
+              "content": "Vrednost ključa meta polj lahko nastavite in si jo ogledate v območju »Nastavitve« > »Meta polja« v skrbniškem območju Shopify. Za več podrobnosti si oglejte [Meta polja po meri](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Meta polja kategorij so vgrajena meta polja Shopify z imenskim prostorom »shopify«. Za več podrobnosti si oglejte [Meta polja kategorij](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Meta polje po meri",
+          "settings": {
+            "key": {
+              "label": "Ključ atributa"
+            },
+            "label": {
+              "label": "Oznaka atributa"
+            },
+            "paragraph": {
+              "content": "Ključno vrednost metapolj lahko nastavite in si jo ogledate v območju »Nastavitve« > »Metapolja« v skrbniškem območju Shopify. Za več podrobnosti si oglejte [Metapolja po meri](https://help.shopify.com/en/manual/custom-data/metafields). Podprte vrste vrednosti vključujejo datum, denar, težo, datum in čas, oceno, barvo, enovrstično besedilo, celo število, decimalno število, dimenzijo in prostornino. Seznam vrednosti ni podprt."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tabela za primerjavo izdelkov"
+      }
+    },
+    "testimonial": {
+      "name": "Mnenja strank",
+      "settings": {
+        "paragraph": {
+          "content": "Dodajte dovolj blokov, da omogočite drsenje"
+        },
+        "direction": {
+          "label": "Smer drsenja",
+          "options__1": {
+            "label": "Enako"
+          },
+          "options__2": {
+            "label": "Nasprotno"
+          }
+        },
+        "speed": {
+          "label": "Hitrost",
+          "info": "Razdalja, ki se premakne na sekundo, v px"
+        },
+        "star_color": {
+          "label": "Barva zvezde"
+        },
+        "enlarge_first_letter": {
+          "label": "Povečaj prvo črko"
+        },
+        "image": {
+          "info": "Priporočena velikost: 800 x 600 slikovnih pik .jpg"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Mnenje stranke",
+          "settings": {
+            "rating": {
+              "label": "Ocena"
+            },
+            "content": {
+              "label": "Vsebina mnenja"
+            },
+            "author_avatar": {
+              "info": "Priporočena velikost: 50 x 50 slikovnih pik .jpg"
+            }
+          }
+        },
+        "image": {
+          "name": "Slika",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 400 x 300 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Mnenja strank"
+      }
+    },
+    "custom-section-header": {
+      "name": "Glava odseka po meri",
+      "settings": {
+        "header_header": {
+          "content": "Nastavitve glave odseka"
+        },
+        "show_section_header": {
+          "label": "Pokaži glavo odseka"
+        },
+        "water_text": {
+          "label": "Besedilo vodnega žiga v ozadju"
+        },
+        "show_title_bottom_line": {
+          "label": "Pokaži spodnjo črto"
+        }
+      },
+      "presets": {
+        "name": "Glava odseka po meri"
+      }
+    },
+    "custom-liquid": {
+      "name": "Tekočina po meri",
+      "settings": {
+        "custom_liquid": {
+          "label": "Koda tekočine",
+          "info": "Dodajte izrezke aplikacij ali drugo kodo za ustvarjanje naprednih prilagoditev. [Več o tem](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Tekočina po meri"
+      }
+    },
+    "contact-form": {
+      "name": "Kontaktni obrazec",
+      "settings": {
+        "heading": {
+          "label": "Naslov obrazca"
+        },
+        "description": {
+          "label": "Opis obrazca"
+        },
+        "show_form_phone": {
+          "label": "Pokaži polje telefonske številke"
+        },
+        "form_first": {
+          "label": "Obrazec je na prvem mestu"
+        },
+        "header_more": {
+          "content": "Več kontaktnih informacij"
+        },
+        "show_more_contact": {
+          "label": "Pokaži več kontaktnih informacij"
+        },
+        "more_address": {
+          "label": "Kontaktni naslov"
+        },
+        "more_phone": {
+          "label": "Kontaktna telefonska številka"
+        },
+        "more_email": {
+          "label": "Kontaktni e-poštni naslov"
+        },
+        "more_business_hours": {
+          "label": "Delovni čas"
+        }
+      },
+      "presets": {
+        "name": "Kontaktni obrazec"
+      }
+    },
+    "popup": {
+      "name": "Pojavno opozorilo"
+    },
+    "popup-newsletter": {
+      "name": "Pojavno okno za dogodek",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Onemogoči za prijavljene uporabnike",
+          "info": "Ne velja, ko je tema v načinu urejanja."
+        },
+        "delay": {
+          "label": "Čas zakasnitve",
+          "info": "Zakasnitev ne velja, ko je tema v načinu urejanja."
+        },
+        "frequency": {
+          "label": "Pogostost prikaza"
+        },
+        "image": {
+          "info": "Priporočena velikost: 360 x 480 slikovnih pik .jpg. Se ne prikaže v mobilni napravi, da bi izpolnjevali Googlove smernice za vmesne oglase za izboljšano optimizacijo SEO"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Naslov"
+        },
+        "text": {
+          "name": "Besedilo"
+        },
+        "newsletter": {
+          "name": "Obrazec za prijavo na novice"
+        },
+        "buttons": {
+          "name": "Gumbi"
+        },
+        "social_list": {
+          "name": "Seznam družbenih omrežij"
+        },
+        "discount": {
+          "name": "Popust"
+        },
+        "countdown": {
+          "name": "Odštevanje"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Pojavno okno za preverjanje starosti",
+      "settings": {
+        "debug_mode": {
+          "label": "Omogoči način za odpravljanje napak",
+          "info": "Vsakič, ko osvežite stran, prisilno prikažite pojavno okno za preverjanje starosti samo za namene urejanja. Ko zaženete svojo trgovino, obvezno onemogočite [način za odpravljanje napak]."
+        },
+        "header_background": {
+          "content": "Nastavitve ozadja"
+        },
+        "paragraph_message": {
+          "content": "+ Sporočilo za mladoletne"
+        },
+        "declined_heading": {
+          "label": "Zavrnjeni naslov"
+        },
+        "declined_description": {
+          "label": "Zavrnjeni opis"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Orodna vrstica",
+      "settings": {
+        "position": {
+          "label": "Položaj prikaza",
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Desno"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Iskanje"
+        },
+        "global": {
+          "name": "Jezik in regija"
+        },
+        "phone": {
+          "name": "Telefon",
+          "settings": {
+            "phone": {
+              "label": "Telefon"
+            }
+          }
+        },
+        "email": {
+          "name": "E-pošta",
+          "settings": {
+            "email": {
+              "label": "E-pošta"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Pojavno okno za dogodek",
+          "settings": {
+            "icon": {
+              "label": "Ikona",
+              "options__1": {
+                "label": "E-pošta"
+              },
+              "options__2": {
+                "label": "Darilo"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Seznam logotipov",
+      "settings": {
+        "enable_gray": {
+          "label": "Omogoči sivine"
+        },
+        "enable_chaser_light": {
+          "label": "Omogoči učinek svetlobnega sledilca",
+          "info": "Učinek tekoče svetlobe je na voljo samo, če je omogočena sivinska lestvica"
+        },
+        "interval": {
+          "label": "Interval osvetlitve"
+        },
+        "new_tab_open": {
+          "label": "Odpri v novem zavihku",
+          "info": "Odprite povezavo v novem zavihku, velja za zunanje povezave"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logotip",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 300 x 300 slikovnih pik .png"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Seznam logotipov"
+      }
+    },
+    "text-with-icons": {
+      "name": "Besedilo z ikonami",
+      "settings": {
+        "icon_size": {
+          "label": "Velikost ikone",
+          "options__1": {
+            "label": "Majhna"
+          },
+          "options__2": {
+            "label": "Srednja"
+          },
+          "options__3": {
+            "label": "Velika"
+          }
+        },
+        "hide_description": {
+          "label": "Skrij opis na mobilnih napravah",
+          "info": "Za bolj kompaktno postavitev na mobilnih napravah lahko skrijete opis"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Besedilo ikone",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 100 x 100 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Besedilo z ikonami"
+      }
+    },
+    "video-banner": {
+      "name": "Video pasica",
+      "settings": {
+        "video_height": {
+          "label": "Višina videa",
+          "options__1": {
+            "label": "Prilagodi"
+          },
+          "options__2": {
+            "label": "Majhna"
+          },
+          "options__3": {
+            "label": "Srednja"
+          },
+          "options__4": {
+            "label": "Velika"
+          }
+        }
+      },
+      "presets": {
+        "name": "Video pasica"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Pasica za primerjavo slik",
+      "settings": {
+        "comparison_direction": {
+          "label": "Smer primerjave",
+          "options__1": {
+            "label": "Vodoravna primerjava"
+          },
+          "options__2": {
+            "label": "Navpična primerjava"
+          }
+        },
+        "header_before": {
+          "content": "Nastavitve pred"
+        },
+        "before_image": {
+          "label": "Slika pred"
+        },
+        "before_heading": {
+          "label": "Naslov pred"
+        },
+        "before_heading_color": {
+          "label": "Barva naslova pred"
+        },
+        "header_after": {
+          "content": "Nastavitve po"
+        },
+        "after_image": {
+          "label": "Slika po"
+        },
+        "after_heading": {
+          "label": "Naslov po"
+        },
+        "after_heading_color": {
+          "label": "Barva naslova po"
+        }
+      },
+      "presets": {
+        "name": "Pasica za primerjavo slik"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Pasica s točkami zanimanja na sliki",
+      "settings": {
+        "enable_open_first": {
+          "label": "Privzeto odpri prvo točko zanimanja"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Točka zanimanja",
+          "settings": {
+            "vertical_position": {
+              "label": "Navpični položaj"
+            },
+            "horizontal_position": {
+              "label": "Vodoravni položaj"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Pasica s točkami zanimanja na sliki"
+      }
+    },
+    "image-text-list": {
+      "name": "Seznam slik in besedila",
+      "blocks": {
+        "image_text": {
+          "name": "Slika in besedilo",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 500 x 500 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Seznam slik in besedila"
+      }
+    },
+    "map-banner": {
+      "name": "Zemljevid",
+      "settings": {
+        "map_image": {
+          "label": "Slika zemljevida",
+          "info": "Če ni dodana koda zemljevida, bo prikazana ta slika. Priporočena velikost: 1800 x 800 slikovnih pik .jpg"
+        },
+        "map_iframe": {
+          "label": "Koda za vdelavo Google Zemljevidov",
+          "info": "Uporabite obliko <iframe></iframe>. Za podrobna navodila si oglejte [Kako pridobiti kodo za vdelavo zemljevida](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Zemljevid"
+      }
+    },
+    "image-gallery": {
+      "name": "Galerija slik",
+      "blocks": {
+        "image": {
+          "name": "Slika",
+          "settings": {
+            "columns": {
+              "label": "Širina"
+            },
+            "rows": {
+              "label": "Višina"
+            },
+            "header_title": {
+              "content": "Nastavitve naslova"
+            },
+            "mobile_columns": {
+              "label": "Širina"
+            },
+            "mobile_rows": {
+              "label": "Višina"
+            },
+            "image": {
+              "info": "Priporočena najmanjša velikost enote je 400 x 300 slikovnih pik .jpg, [glejte podrobnosti](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Priporočena najmanjša velikost enote je 320 x 240 slikovnih pik .jpg, [glejte podrobnosti](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Položaj naslova"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Galerija slik"
+      }
+    },
+    "composite-display": {
+      "name": "Sestavljeni prikaz",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Širina stolpca",
+            "options__1": {
+              "label": "Majhna"
+            },
+            "options__2": {
+              "label": "Srednja"
+            },
+            "options__3": {
+              "label": "Velika"
+            }
+          }
+        },
+        "image": {
+          "name": "Slika",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 640 x 480 slikovnih pik .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        },
+        "content": {
+          "name": "Vsebina"
+        },
+        "product": {
+          "name": "Izdelek"
+        }
+      },
+      "presets": {
+        "name": "Sestavljeni prikaz"
+      }
+    },
+    "search-banner": {
+      "name": "Iskalna pasica",
+      "presets": {
+        "name": "Iskalna pasica"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Lepljive kartice s slikami",
+      "blocks": {
+        "image_card": {
+          "name": "Kartica s sliko",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 800 x 600 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Lepljive kartice s slikami"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Povečava besedila z lečo",
+      "settings": {
+        "paragraph": {
+          "content": "Za izboljšanje gladkosti na mobilnih napravah učinek povečave besedila ni na voljo"
+        },
+        "heading": {
+          "info": "Dolga vsebina ni priporočljiva"
+        }
+      },
+      "presets": {
+        "name": "Povečava besedila z lečo"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Razširitev slike ob drsenju",
+      "settings": {
+        "image_original_size": {
+          "label": "Začetna velikost slike",
+          "options__1": {
+            "label": "Majhna"
+          },
+          "options__2": {
+            "label": "Srednja"
+          },
+          "options__3": {
+            "label": "Velika"
+          }
+        },
+        "heading": {
+          "label": "Naslov"
+        },
+        "description": {
+          "label": "Opis"
+        }
+      },
+      "presets": {
+        "name": "Razširitev slike ob drsenju"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Sprožilec konfetov",
+      "settings": {
+        "trigger_position": {
+          "label": "Položaj sprožilca",
+          "info": "Izberite, kje na strani naj se sproži učinek konfetov.",
+          "options__1": {
+            "label": "Na vrhu strani"
+          },
+          "options__2": {
+            "label": "Na sredini strani"
+          },
+          "options__3": {
+            "label": "Na dnu strani"
+          }
+        },
+        "effect": {
+          "label": "Učinek",
+          "options__1": {
+            "label": "Top"
+          },
+          "options__2": {
+            "label": "Ognjemet"
+          },
+          "options__3": {
+            "label": "Praznovanje v kampusu"
+          },
+          "options__4": {
+            "label": "Padajoči trakovi"
+          }
+        },
+        "trigger_once": {
+          "label": "Sproži samo enkrat"
+        }
+      },
+      "presets": {
+        "name": "Sprožilec konfetov"
+      }
+    },
+    "multicolumn": {
+      "name": "Več stolpcev",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Ohrani poravnan gumb",
+          "info": "To bo vplivalo na razmerje stranic slike"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Stolpec",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 500 x 500 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Več stolpcev"
+      }
+    },
+    "collection-list": {
+      "name": "Seznam zbirk",
+      "settings": {
+        "background_alpha": {
+          "label": "Prosojnost ozadja",
+          "info": "Če je ozadje gradientno, učinek ne bo viden"
+        },
+        "enable_background_blur": {
+          "label": "Omogoči zameglitev ozadja"
+        },
+        "show_count": {
+          "label": "Prikaži število izdelkov"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Zbirka",
+          "settings": {
+            "heading": {
+              "info": "Pustite prazno, da uporabite naslov izbrane zbirke"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Seznam zbirk"
+      }
+    },
+    "featured-collection": {
+      "name": "Izpostavljena zbirka",
+      "settings": {
+        "header_collection_image": {
+          "content": "Nastavitve slike zbirke"
+        },
+        "show_collection_image": {
+          "label": "Prikaži sliko zbirke"
+        },
+        "collection_image_position": {
+          "label": "Položaj slike",
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Desno"
+          }
+        },
+        "feature_image": {
+          "info": "Privzeto je slika zbirke, priporočena velikost: 600 x 800 slikovnih pik .jpg"
+        },
+        "feature_image_mobile": {
+          "info": "Priporočena velikost: 640 x 640 slikovnih pik .jpg"
+        },
+        "collection_title": {
+          "info": "Privzeto je naslov zbirke"
+        },
+        "products_to_show": {
+          "label": "Število izdelkov za prikaz"
+        }
+      },
+      "presets": {
+        "name": "Izpostavljena zbirka"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Zavihki izpostavljene zbirke",
+      "settings": {
+        "tab_style": {
+          "label": "Slog zavihka",
+          "options__1": {
+            "label": "Tableta"
+          },
+          "options__2": {
+            "label": "Podčrtano"
+          },
+          "options__3": {
+            "label": "Zbledi"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Zbirka",
+          "settings": {
+            "header_tab": {
+              "content": "Nastavitve zavihka"
+            },
+            "heading": {
+              "info": "Pustite prazno, da uporabite naslov izbrane zbirke"
+            },
+            "header_collection": {
+              "content": "Nastavitve zbirke"
+            },
+            "products_to_show": {
+              "label": "Izdelki za prikaz"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zavihki izpostavljene zbirke"
+      }
+    },
+    "featured-product": {
+      "name": "Izpostavljen izdelek",
+      "presets": {
+        "name": "Izpostavljen izdelek"
+      }
+    },
+    "featured-blog": {
+      "name": "Izpostavljen blog",
+      "settings": {
+        "blog": {
+          "label": "Izberite blog"
+        },
+        "articles_to_show": {
+          "label": "Število člankov za prikaz"
+        },
+        "show_tags": {
+          "label": "Prikaži oznake"
+        },
+        "show_date": {
+          "label": "Prikaži datum"
+        },
+        "show_author": {
+          "label": "Prikaži avtorja"
+        },
+        "show_excerpt": {
+          "label": "Prikaži izvleček"
+        }
+      },
+      "presets": {
+        "name": "Izpostavljen blog"
+      }
+    },
+    "rich-text": {
+      "name": "Obogateno besedilo",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Sredina"
+          },
+          "options__3": {
+            "label": "Desno"
+          },
+          "label": "Položaj vsebine na namizju",
+          "info": "Položaj je samodejno optimiziran za mobilne naprave."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Sredina"
+          },
+          "options__3": {
+            "label": "Desno"
+          },
+          "label": "Poravnava vsebine"
+        },
+        "full_width": {
+          "label": "Naj bo odsek polne širine"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Napis"
+        },
+        "heading": {
+          "name": "Naslov"
+        },
+        "text": {
+          "name": "Besedilna vsebina"
+        },
+        "buttons": {
+          "name": "Gumbi"
+        },
+        "highlight_stats": {
+          "name": "Poudarjene statistike",
+          "settings": {
+            "header_stats_1": {
+              "content": "Statistika 1"
+            },
+            "stats": {
+              "label": "Vrednost statistike",
+              "info": "Pustite prazno, da skrijete"
+            },
+            "description": {
+              "label": "Opis statistike"
+            },
+            "header_stats_2": {
+              "content": "Statistika 2"
+            },
+            "header_stats_3": {
+              "content": "Statistika 3"
+            },
+            "header_stats_4": {
+              "content": "Statistika 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Obogateno besedilo"
+      }
+    },
+    "slideshow": {
+      "name": "Diaprojekcija",
+      "settings": {
+        "slide_height": {
+          "label": "Višina diapozitiva",
+          "options__1": {
+            "label": "Prilagodi"
+          },
+          "options__2": {
+            "label": "Majhna"
+          },
+          "options__3": {
+            "label": "Srednja"
+          },
+          "options__4": {
+            "label": "Velika"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Prilagodi se prosojnemu glavi",
+          "info": "Če je omogočen prosojni glavi, lahko prilagoditev nanj doda zgornjo notranjo obrobo, da prepreči prekrivanje vsebine."
+        },
+        "controller_color": {
+          "label": "Barva krmilnika",
+          "info": "Barva za navigacijske puščice in pike za oštevilčevanje strani"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Slikovni diapozitiv"
+        },
+        "video_slide": {
+          "name": "Video diapozitiv"
+        }
+      },
+      "presets": {
+        "name": "Diaprojekcija"
+      }
+    },
+    "faq": {
+      "name": "Pogosta vprašanja",
+      "settings": {
+        "image": {
+          "info": "Priporočena velikost: 640 x 480 slikovnih pik .jpg"
+        },
+        "open_first": {
+          "label": "Odpri prvo postavko pogostih vprašanj"
+        },
+        "show_order_number": {
+          "label": "Prikaži zaporedno številko"
+        },
+        "enable_structured_data": {
+          "label": "Omogoči strukturirane podatke",
+          "info": "Na isti strani je lahko omogočen samo en"
+        },
+        "button_link": {
+          "info": "Uporabite tel:(000)1244567 za telefonske povezave in mailto:support@example.com za e-poštne povezave."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Naslov kategorije"
+        },
+        "faq_item": {
+          "name": "Postavka pogostih vprašanj",
+          "settings": {
+            "question": {
+              "label": "Vprašanje"
+            },
+            "answer": {
+              "label": "Odgovor"
+            },
+            "page": {
+              "label": "Vsebina strani",
+              "info": "Prikazana vsebina bo imela prednost"
+            },
+            "image": {
+              "info": "Priporočena velikost: 800 x 600 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Pogosta vprašanja"
+      }
+    },
+    "footer": {
+      "name": "Noga",
+      "settings": {
+        "show_border_top": {
+          "label": "Prikaži zgornjo obrobo"
+        },
+        "heading_uppercase": {
+          "label": "Velike črke v naslovu"
+        },
+        "header_background": {
+          "content": "Nastavitve ozadja"
+        },
+        "background_image": {
+          "label": "Slika ozadja"
+        },
+        "background_alpha": {
+          "label": "Prosojnost slike ozadja"
+        },
+        "enable_background_fixed": {
+          "label": "Fiksiraj sliko ozadja"
+        },
+        "header_follow_on_shop": {
+          "content": "Sledi v Shop",
+          "info": "Če želite strankam omogočiti, da sledijo vaši trgovini v aplikaciji Shop iz vaše trgovine, mora biti omogočen Shop Pay. [Več informacij](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Pokaži sledenje v Shop"
+        },
+        "header_trust_badge": {
+          "content": "Značka zaupanja Shopify"
+        },
+        "show_trust_badge": {
+          "label": "Pokaži značko zaupanja"
+        },
+        "header_localization": {
+          "content": "Izbirnik jezika in države",
+          "info": "Če želite dodati jezik, pojdite na [nastavitve jezika.](/admin/settings/languages)"
+        },
+        "enable_localization_selector": {
+          "label": "Pokaži izbirnik jezika in države"
+        },
+        "header_payment": {
+          "content": "Načini plačila"
+        },
+        "payment_enable": {
+          "label": "Pokaži ikone plačil"
+        },
+        "header_policy": {
+          "content": "Povezave do pravilnikov",
+          "info": "Če želite dodati pravilnike trgovine, pojdite na [nastavitve pravilnikov](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Pokaži povezave do pravilnikov"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Meni",
+          "settings": {
+            "menu": {
+              "label": "Meni",
+              "info": "Prikaže samo elemente menija najvišje ravni."
+            },
+            "padding_left": {
+              "label": "Leva notranja razdalja"
+            }
+          }
+        },
+        "social": {
+          "name": "Družbeni mediji",
+          "settings": {
+            "paragraph": {
+              "content": "Če želite prikazati svoje račune v družbenih medijih, dodajte njihove povezave v [Nastavitve teme](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Informacije o blagovni znamki",
+          "settings": {
+            "email": {
+              "label": "E-pošta"
+            },
+            "phone": {
+              "label": "Telefon"
+            },
+            "introduction": {
+              "label": "Predstavitev blagovne znamke"
+            },
+            "apple_download_link": {
+              "label": "Povezava za prenos aplikacije Apple"
+            },
+            "android_download_link": {
+              "label": "Povezava za prenos aplikacije Android"
+            }
+          }
+        },
+        "text": {
+          "name": "Besedilo"
+        },
+        "image": {
+          "name": "Slika",
+          "settings": {
+            "image": {
+              "info": "Priporočena velikost: 300 x 300 slikovnih pik .jpg"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "E-novice"
+        },
+        "rating": {
+          "name": "Ocena trgovine",
+          "settings": {
+            "rating": {
+              "label": "Ocena",
+              "info": "Ocena od 5"
+            },
+            "total": {
+              "label": "Skupno število ocen"
+            },
+            "link": {
+              "label": "Povezava do strani z ocenami"
+            },
+            "star_color": {
+              "label": "Barva zvezde"
+            },
+            "bar_color": {
+              "label": "Barva vrstice zvezde"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Glava",
+      "settings": {
+        "header_logo": {
+          "content": "Nastavitve logotipa"
+        },
+        "logo": {
+          "label": "Logotip"
+        },
+        "logo_width": {
+          "label": "Širina logotipa"
+        },
+        "logo_position": {
+          "label": "Položaj logotipa",
+          "info": "Izberite, kje je logotip nameščen glede na meni",
+          "options__1": {
+            "label": "Logotip levo, meni levo"
+          },
+          "options__2": {
+            "label": "Logotip levo, meni na sredini"
+          },
+          "options__3": {
+            "label": "Logotip levo, spodnji meni"
+          },
+          "options__4": {
+            "label": "Logotip na sredini, meni levo"
+          },
+          "options__5": {
+            "label": "Logotip na sredini, spodnji meni"
+          }
+        },
+        "header_menu": {
+          "content": "Nastavitve menija"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Meni prve ravni z velikimi tiskanimi črkami"
+        },
+        "menu_type_desktop": {
+          "label": "Vrsta menija",
+          "info": "Izberite, kako naj bo meni prikazan na namizju",
+          "options__1": {
+            "label": "Spustni meni"
+          },
+          "options__2": {
+            "label": "Predal"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Dovoli odpiranje menija s premikom miške"
+        },
+        "sticky_header_type": {
+          "label": "Vrsta lepljive glave",
+          "options__1": {
+            "label": "Brez"
+          },
+          "options__2": {
+            "label": "Pri pomikanju navzgor"
+          },
+          "options__3": {
+            "label": "Vedno"
+          },
+          "options__4": {
+            "label": "Zmanjšaj velikost logotipa"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Nastavitve prozorne glave"
+        },
+        "paragraph_transparent_header": {
+          "content": "Prozorna glava je učinkovita samo na domači strani"
+        },
+        "enable_transparent_header": {
+          "label": "Omogoči prozorno glavo"
+        },
+        "transparent_foreground_color": {
+          "label": "Barva besedila"
+        },
+        "hide_transparent_border": {
+          "label": "Skrij spodnjo črto"
+        },
+        "header_phone": {
+          "content": "Nastavitve kontaktnega telefona"
+        },
+        "show_phone_on_desktop": {
+          "label": "Učinkovito, ko je meni na dnu"
+        },
+        "header_account": {
+          "content": "Nastavitve računa"
+        },
+        "login_method": {
+          "label": "Način prijave",
+          "info": "Način pojavnega okna uporablja komponento računa Shopify in podpira prijavo brez gesla.",
+          "options": {
+            "page": "Povezava do strani računa",
+            "popup": "Pojavno okno (račun Shopify)"
+          }
+        },
+        "account_menu": {
+          "label": "Meni računa",
+          "info": "Prikazano v pojavnem oknu računa. Privzeto je glavni meni računa stranke."
+        },
+        "header_others": {
+          "content": "Druge nastavitve"
+        },
+        "enable_localization_selector": {
+          "label": "Pokaži izbirnik jezika in območja"
+        },
+        "show_localization_flag": {
+          "label": "Pokaži zastavo trenutne regije"
+        },
+        "logo_width_mobile": {
+          "label": "Širina logotipa"
+        },
+        "logo_position_mobile": {
+          "label": "Položaj logotipa",
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Sredina"
+          },
+          "options__3": {
+            "label": "Desno"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Omogoči plavajočo iskalno vrstico",
+          "info": "Učinkovito samo na domači strani"
+        },
+        "phone": {
+          "label": "Telefonska številka"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Poveži z glavnim menijem",
+            "info": "S to nastavitvijo določite, na katerem mestu v glavnem meniju naj se prikaže Mega Meni. Številčenje se začne z 1, kar predstavlja vrstni red od leve proti desni."
+          },
+          "heading": {
+            "label": "Naslov"
+          },
+          "column": {
+            "label": "Širina",
+            "options__1": {
+              "label": "1/5 stolpca"
+            },
+            "options__2": {
+              "label": "2/5 stolpca"
+            },
+            "options__3": {
+              "label": "3/5 stolpca"
+            },
+            "options__4": {
+              "label": "4/5 stolpca"
+            },
+            "options__5": {
+              "label": "5/5 stolpca"
+            }
+          },
+          "paragraph_mega": {
+            "content": "Mega Meni bo prikazan samo na namizju, medtem ko se bosta mobilni meni in meni predala samodejno prilagodila in optimizirala."
+          }
+        },
+        "mega_image": {
+          "name": "Mega Meni – predstavljena slika",
+          "settings": {
+            "header_image_title": {
+              "content": "Naslov slike"
+            },
+            "title": {
+              "label": "Besedilo naslova"
+            },
+            "title_size": {
+              "label": "Velikost naslova",
+              "options__1": {
+                "label": "Majhna"
+              },
+              "options__2": {
+                "label": "Srednja"
+              },
+              "options__3": {
+                "label": "Velika"
+              }
+            },
+            "title_position": {
+              "label": "Položaj naslova"
+            },
+            "image": {
+              "info": "Priporočeno: 600 x 600 slikovnih pik .jpg"
+            },
+            "image_mobile": {
+              "info": "Priporočeno: 460 x 320 slikovnih pik .jpg"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Mega Meni – predstavljena slika (besedilo spodaj)"
+        },
+        "mega_links": {
+          "name": "Mega Meni – meni po meri",
+          "settings": {
+            "heading": {
+              "info": "Pustite prazno, če želite uporabiti naslov izbranega menija"
+            },
+            "image": {
+              "info": "Priporočeno: 320 x 200 slikovnih pik .jpg"
+            },
+            "image_mobile": {
+              "info": "Priporočeno: 50 x 50 slikovnih pik .jpg"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Mega Meni – seznam izdelkov",
+          "settings": {
+            "show_number": {
+              "label": "Prikaži število izdelkov"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Mega Meni – seznam člankov",
+          "settings": {
+            "show_number": {
+              "label": "Prikaži število člankov"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Mehurček",
+          "settings": {
+            "text": {
+              "label": "Besedilo mehurčka"
+            },
+            "icon": {
+              "label": "Ikona mehurčka"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Slikovno pasico",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Prilagodi se prosojnemu glavi",
+          "info": "Omogočite to, da dodate zgornji rob za prosojne glave."
+        },
+        "show_text_box": {
+          "label": "Prikaži polje z vsebino"
+        },
+        "text_box_opacity": {
+          "label": "Prosojnost polja z vsebino"
+        },
+        "enabled_blur_effect": {
+          "label": "Omogoči učinek zameglitve ozadja",
+          "info": "Učinkovito samo, če je omogočeno prikazovanje polja z vsebino"
+        },
+        "header_animation": {
+          "content": "Nastavitve animacije"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Napis"
+        },
+        "heading": {
+          "name": "Naslov"
+        },
+        "description": {
+          "name": "Opis"
+        },
+        "button": {
+          "name": "Gumb"
+        }
+      },
+      "presets": {
+        "name": "Slikovno pasico"
+      }
+    },
+    "image-with-text": {
+      "name": "Slika z besedilom",
+      "settings": {
+        "paragraph_image": {
+          "content": "Priporočeno: Uporabite eno sliko 800 × 600 slikovnih pik .jpg ali dve sliki 400 × 600 slikovnih pik .jpg"
+        },
+        "image": {
+          "label": "Prva slika"
+        },
+        "image_secondary": {
+          "label": "Sekundarna slika"
+        },
+        "image_first": {
+          "label": "Slika, prikazana na levi"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Naslov"
+        },
+        "caption": {
+          "name": "Napis"
+        },
+        "text": {
+          "name": "Besedilo"
+        },
+        "button": {
+          "name": "Gumbi"
+        },
+        "social_list": {
+          "name": "Seznam družbenih omrežij"
+        }
+      },
+      "presets": {
+        "name": "Slika z besedilom"
+      }
+    },
+    "video-with-text": {
+      "name": "Video z besedilom",
+      "settings": {
+        "video_first": {
+          "label": "Prikaži video na levi"
+        }
+      },
+      "presets": {
+        "name": "Video z besedilom"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Zavihki s sliko in besedilom",
+      "settings": {
+        "switch_type": {
+          "label": "Vrsta preklopa",
+          "options__1": {
+            "label": "Lebdenje"
+          },
+          "options__2": {
+            "label": "Klik"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Slika-besedilo",
+          "settings": {
+            "image": {
+              "info": "Priporočeno: 900 x 600 slikovnih pik .jpg"
+            },
+            "header_products": {
+              "content": "Povezani izdelki"
+            },
+            "product_list": {
+              "info": "Dodate lahko do 5 izdelkov."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zavihki s sliko in besedilom"
+      }
+    },
+    "collage-with-text": {
+      "name": "Kolaž z besedilom",
+      "setting": {
+        "angle_style": {
+          "label": "Slog kota",
+          "options_1": {
+            "label": "Čisto"
+          },
+          "options_2": {
+            "label": "Razpršeno"
+          },
+          "options_3": {
+            "label": "Nagnjeno levo"
+          },
+          "options_4": {
+            "label": "Nagnjeno desno"
+          }
+        },
+        "show_image_frame": {
+          "label": "Prikaži okvir slike"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Slika"
+        }
+      },
+      "presets": {
+        "name": "Kolaž z besedilom"
+      }
+    },
+    "newsletter": {
+      "name": "E-novice",
+      "blocks": {
+        "email_form": {
+          "name": "E-poštni obrazec"
+        },
+        "social_list": {
+          "name": "Seznam družbenih omrežij"
+        }
+      },
+      "presets": {
+        "name": "E-novice"
+      }
+    },
+    "related-products": {
+      "name": "Povezani izdelki",
+      "settings": {
+        "products_to_show": {
+          "label": "Največje število izdelkov za prikaz"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Nedavno ogledani izdelki",
+      "presets": {
+        "name": "Nedavno ogledani izdelki"
+      }
+    },
+    "quote": {
+      "name": "Citat",
+      "settings": {
+        "icon_color": {
+          "label": "Barva ikone"
+        },
+        "content": {
+          "label": "Vsebina citata"
+        },
+        "author_name": {
+          "label": "Ime avtorja"
+        },
+        "author_role": {
+          "label": "Vloga avtorja"
+        },
+        "author_image": {
+          "label": "Slika avtorja",
+          "info": "Priporočeno: 50 x 50 slikovnih pik .jpg"
+        }
+      },
+      "presets": {
+        "name": "Citat"
+      }
+    },
+    "team": {
+      "name": "Ekipa",
+      "blocks": {
+        "member": {
+          "name": "Član",
+          "settings": {
+            "member_image": {
+              "label": "Slika člana",
+              "info": "Priporočeno: 200 x 200 slikovnih pik .jpg"
+            },
+            "member_name": {
+              "label": "Ime člana"
+            },
+            "member_role": {
+              "label": "Vloga člana"
+            },
+            "header_social": {
+              "content": "Profili na družbenih omrežjih"
+            },
+            "member_facebook": {
+              "label": "URL profila na Facebooku"
+            },
+            "member_instagram": {
+              "label": "URL profila na Instagramu"
+            },
+            "member_linkedin": {
+              "label": "URL profila na LinkedInu"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Ekipa"
+      }
+    },
+    "milestones": {
+      "name": "Mejniki",
+      "settings": {
+        "spot_color": {
+          "label": "Barva poudarka"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Korak",
+          "settings": {
+            "year": {
+              "label": "Leto"
+            },
+            "content": {
+              "label": "Opis"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Mejniki"
+      }
+    },
+    "highlight-features": {
+      "name": "Poudarjene funkcije",
+      "settings": {
+        "image": {
+          "info": "Priporočeno: 600 x 600 slikovnih pik .jpg"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Poudarek",
+          "settings": {
+            "vertical_position": {
+              "label": "Navpični položaj"
+            },
+            "horizontal_position": {
+              "label": "Vodoravni položaj"
+            },
+            "position": {
+              "label": "Položaj",
+              "options__1": {
+                "label": "Levo"
+              },
+              "options__2": {
+                "label": "Desno"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Poudarjene funkcije"
+      }
+    },
+    "steps": {
+      "name": "Koraki",
+      "blocks": {
+        "step": {
+          "name": "Korak",
+          "settings": {
+            "image": {
+              "info": "Priporočeno: 200 x 200 slikovnih pik .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Koraki"
+      }
+    },
+    "media-wall": {
+      "name": "Medijska stena",
+      "blocks": {
+        "image": {
+          "name": "Slika",
+          "settings": {
+            "image": {
+              "info": "Priporočeno: 480 x 640 slikovnih pik .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        }
+      },
+      "presets": {
+        "name": "Medijska stena"
+      }
+    },
+    "download-list": {
+      "name": "Seznam za prenos",
+      "blocks": {
+        "file": {
+          "name": "Datoteka",
+          "settings": {
+            "image": {
+              "info": "Priporočeno: 100 x 100 slikovnih pik .jpg"
+            },
+            "name": {
+              "label": "Ime datoteke"
+            },
+            "link": {
+              "info": "Vnesite naslov povezave do datoteke"
+            },
+            "size": {
+              "label": "Velikost datoteke",
+              "info": "Enota: MB"
+            },
+            "update": {
+              "label": "Datum posodobitve",
+              "info": "Na primer, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Seznam za prenos"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Vdelana slika z naslovom",
+      "presets": {
+        "name": "Vdelana slika z naslovom"
+      }
+    },
+    "flexible-images": {
+      "name": "Prilagodljive slike",
+      "blocks": {
+        "image": {
+          "name": "Slika"
+        }
+      },
+      "presets": {
+        "name": "Prilagodljive slike"
+      }
+    },
+    "reading-text": {
+      "name": "Besedilo za branje",
+      "settings": {
+        "heading": {
+          "info": "Ta vsebina bo uporabljena za animacijo"
+        },
+        "header_animation": {
+          "content": "Nastavitve učinka animacije"
+        },
+        "animation": {
+          "label": "Učinek animacije",
+          "options__1": {
+            "label": "Lebdenje"
+          },
+          "options__2": {
+            "label": "Poglabljanje"
+          },
+          "options__3": {
+            "label": "Sprememba barve"
+          },
+          "options__4": {
+            "label": "Izrez"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Nastavitve učinka spremembe barve"
+        },
+        "color_before": {
+          "label": "Izvirna barva"
+        },
+        "color_after": {
+          "label": "Barva učinka"
+        }
+      },
+      "presets": {
+        "name": "Besedilo za branje"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Nakupujte iz vira",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Omogoči plavajoče okno"
+        },
+        "floating_window_position": {
+          "label": "Položaj plavajočega okna",
+          "options__1": {
+            "label": "Spodaj levo"
+          },
+          "options__2": {
+            "label": "Spodaj desno"
+          }
+        },
+        "header_social_info": {
+          "content": "Socialne informacije"
+        },
+        "show_social_info": {
+          "label": "Pokaži socialne informacije"
+        },
+        "social_avatar": {
+          "label": "Socialni avatar"
+        },
+        "social_nickname": {
+          "label": "Vzdevek"
+        },
+        "social_username": {
+          "label": "Uporabniško ime"
+        },
+        "header_follow_button": {
+          "content": "Nastavitve gumba za sledenje"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Vir",
+          "settings": {
+            "product": {
+              "info": "Učinkovito, ko je omogočeno plavajoče okno"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Nakupujte iz vira"
+      }
+    },
+    "main-product": {
+      "name": "Informacije o izdelku",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Razpoložljivost prevzema"
+        },
+        "gift": {
+          "name": "Darilo",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Kako dodati darilo"
+            },
+            "paragraph_how_to_add": {
+              "content": "Darila lahko dodate izdelkom ali različicam izdelkov. Vsakemu izdelku ali različici lahko dodate največ 6 daril. Darila je treba dodati prek metapolj. Za več podrobnosti si oglejte [dokumentacijo](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Zgornja ločilna črta"
+            },
+            "show_separator_line": {
+              "label": "Pokaži zgornjo ločilno črto"
+            },
+            "header_title_settings": {
+              "content": "Nastavitve naslova"
+            },
+            "block_heading": {
+              "label": "Naslov"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Odštevanje"
+        },
+        "payment-security": {
+          "name": "Plačilo in varnost",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Pokaži značko zaupanja Shopify"
+            },
+            "show_payment_icons": {
+              "label": "Pokaži ikone plačil"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Povezane kategorije",
+          "settings": {
+            "paragraph": {
+              "content": "Pokaži vse kategorije, povezane s tem izdelkom"
+            },
+            "max_to_show": {
+              "label": "Največje število za prikaz"
+            }
+          }
+        },
+        "image": {
+          "name": "Slika",
+          "settings": {
+            "paragraph": {
+              "content": "Trgovci lahko prikažejo običajne značke zaupanja ali promocijske slike, da povečajo zaupanje strank in poudarijo posebne ponudbe"
+            },
+            "image": {
+              "info": "Priporočeno: 600 x 300 slikovnih pik .jpg"
+            }
+          }
+        },
+        "separator": {
+          "name": "Ločilo",
+          "settings": {
+            "margin_top": {
+              "label": "Zgornji rob"
+            },
+            "margin_bottom": {
+              "label": "Spodnji rob"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Zavihek po meri",
+          "settings": {
+            "tab_title": {
+              "label": "Naslov zavihka"
+            },
+            "content": {
+              "label": "Vsebina po meri"
+            },
+            "page": {
+              "label": "Stran",
+              "info": "Ima prednost pred opisom izdelka"
+            },
+            "html": {
+              "label": "HTML skript",
+              "info": "Ima najvišjo prioriteto"
+            }
+          }
+        },
+        "text": {
+          "name": "Besedilo",
+          "settings": {
+            "text": {
+              "label": "Opis besedila"
+            }
+          }
+        },
+        "title": {
+          "name": "Naslov",
+          "settings": {
+            "size": {
+              "label": "Velikost pisave",
+              "options__1": {
+                "label": "Majhna"
+              },
+              "options__2": {
+                "label": "Srednja"
+              },
+              "options__3": {
+                "label": "Velika"
+              }
+            },
+            "header_rating": {
+              "content": "Ocena izdelka"
+            },
+            "show_rating": {
+              "label": "Pokaži oceno izdelka"
+            },
+            "star_size": {
+              "label": "Velikost zvezde",
+              "options__1": {
+                "label": "Majhna"
+              },
+              "options__2": {
+                "label": "Srednja"
+              },
+              "options__3": {
+                "label": "Velika"
+              }
+            },
+            "star_color": {
+              "label": "Barva zvezde"
+            },
+            "enable_rating_preview": {
+              "label": "Omogoči predogledni način",
+              "info": "Prikaži simulirane podatke o ocenah"
+            },
+            "show_total_count": {
+              "label": "Pokaži skupno število ocen"
+            },
+            "rating_target": {
+              "label": "Ciljni ID sidra",
+              "info": "Vnesite ciljni ID sidra, npr. #review-details"
+            },
+            "header_vendor": {
+              "content": "Prodajalec izdelka"
+            },
+            "show_vendor": {
+              "label": "Pokaži prodajalca"
+            }
+          }
+        },
+        "price": {
+          "name": "Cena",
+          "settings": {
+            "show_tax": {
+              "label": "Pokaži obvestilo o davku in poštnini"
+            },
+            "show_sale_badge": {
+              "label": "Pokaži oznako za razprodajo/ni na zalogi"
+            },
+            "sale_badge_type": {
+              "label": "Vrsta oznake za razprodajo",
+              "info": "Prepiše globalno nastavitev vrste oznake za razprodajo",
+              "options__1": {
+                "label": "Znesek"
+              },
+              "options__2": {
+                "label": "Odstotek"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "SKU"
+        },
+        "inventory": {
+          "name": "Obvestilo o zalogi",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Prag zaloge",
+              "info": "Nastavite prag za sprožitev opozorila o nizki zalogi"
+            },
+            "low_stock_alert": {
+              "label": "Opozorilo o nizki zalogi",
+              "info": "Uporabite [stock] za prikaz trenutne količine zaloge"
+            },
+            "full_stock_alert": {
+              "label": "Opozorilo o polni zalogi",
+              "info": "Uporabite [stock] za prikaz trenutne količine zaloge"
+            },
+            "show_percentage_bar": {
+              "label": "Pokaži vrstico z odstotki"
+            },
+            "low_stock_bar_color": {
+              "label": "Barva vrstice za nizko zalogo"
+            },
+            "full_stock_bar_color": {
+              "label": "Barva vrstice za polno zalogo"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Izbirnik različic",
+          "settings": {
+            "header_default_picker": {
+              "content": "Osnovni izbirnik"
+            },
+            "picker_type": {
+              "label": "Vrsta izbirnika",
+              "options__1": {
+                "label": "Spustni meni"
+              },
+              "options__2": {
+                "label": "Gumb"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Skrij nedostopne različice"
+            },
+            "auto_dropdown": {
+              "label": "Samodejni preklop sloga",
+              "info": "Samodejno preklopi na spustni izbirnik, ko število možnosti preseže spodnji prag, s čimer ohranja stran bolj pregledno"
+            },
+            "dropdown_threshold": {
+              "label": "Prag spustnega menija"
+            },
+            "header_swatch_picker": {
+              "content": "Izbirnik barvnih vzorcev"
+            },
+            "enable_first_swatch_image": {
+              "label": "Prikaži sliko različice",
+              "info": "Prikaži sliko različice za prvo možnost barvnega vzorca"
+            },
+            "swatch_size": {
+              "label": "Velikost izbirnika",
+              "options__1": {
+                "label": "Majhna"
+              },
+              "options__2": {
+                "label": "Srednja"
+              },
+              "options__3": {
+                "label": "Velika"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Gumbi za nakup",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Pokaži izbirnik količine"
+            },
+            "is_selector_standalone": {
+              "label": "Prikaži izbirnik količine v svoji vrstici",
+              "info": "Se bo samodejno zavil, če je zaslon ozek"
+            },
+            "show_dynamic_checkout": {
+              "label": "Pokaži gumb za dinamično blagajno",
+              "info": "Prikaže gumb za blagajno poleg gumba za dodajanje v košarico"
+            },
+            "show_notify_form": {
+              "label": "Pokaži obvestilo o ponovni zalogi",
+              "info": "Prikaže se, ko izdelek ni na zalogi in ni na voljo za prednaročilo"
+            },
+            "show_mini_checkout": {
+              "label": "Pokaži mini blagajno"
+            },
+            "mini_checkout_position": {
+              "label": "Položaj mini blagajne",
+              "options__1": {
+                "label": "Zgoraj"
+              },
+              "options__2": {
+                "label": "Spodaj"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Pokaži polje prejemnika darilne kartice",
+              "info": "Kupcu omogoča, da pošlje darilno kartico neposredno prejemniku"
+            }
+          }
+        },
+        "description": {
+          "name": "Opis izdelka",
+          "settings": {
+            "enable_brief": {
+              "label": "Pokaži kratek opis"
+            },
+            "limit": {
+              "label": "Omejitev znakov za kratek opis"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Zložljiv zavihek",
+          "settings": {
+            "heading": {
+              "label": "Naslov",
+              "info": "Naslov zložljive vrstice."
+            },
+            "show_product_description": {
+              "label": "Pokaži opis izdelka"
+            },
+            "show_in_box_products": {
+              "label": "Pokaži izdelke v škatli",
+              "info": "Najprej dodajte izdelke v škatlo. Za podrobnosti glejte [Kaj je v škatli](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Vsebina"
+            },
+            "page": {
+              "label": "Stran"
+            }
+          }
+        },
+        "popup": {
+          "name": "Pojavno okno",
+          "settings": {
+            "link_label": {
+              "label": "Oznaka povezave pojavnega okna"
+            },
+            "content": {
+              "label": "Vsebina"
+            },
+            "page": {
+              "label": "Stran"
+            },
+            "image": {
+              "info": "Priporočena velikost 600 x 600 slikovnih pik .jpg"
+            },
+            "bind_size_picker": {
+              "label": "Poveži izbirnik velikosti"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Seznam ikon",
+          "settings": {
+            "header_icon_1": {
+              "content": "Ikona 1"
+            },
+            "header_icon_2": {
+              "content": "Ikona 2"
+            },
+            "header_icon_3": {
+              "content": "Ikona 3"
+            },
+            "header_icon_4": {
+              "content": "Ikona 4"
+            },
+            "header_icon_5": {
+              "content": "Ikona 5"
+            },
+            "image": {
+              "info": "Priporočena velikost 50 x 50 slikovnih pik .jpg"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Ikona z besedilom"
+        },
+        "custom_attribute": {
+          "name": "Atribut po meri",
+          "settings": {
+            "title": {
+              "label": "Ime atributa"
+            },
+            "value": {
+              "label": "Vrednost atributa"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Izdelek v škatli",
+          "settings": {
+            "paragraph": {
+              "content": "To mora biti nameščeno v zložljivem zavihku za prikaz. Za podrobno pomoč pri uporabi glejte [Izdelek v škatli](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Naslov izdelka"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Vrstica indikatorja učinkovitosti",
+          "settings": {
+            "value": {
+              "label": "Vrednost indikatorja"
+            },
+            "header_levels": {
+              "label": "Nastavitev ravni"
+            },
+            "label_low": {
+              "label": "Nizka oznaka"
+            },
+            "color_low": {
+              "label": "Nizka barva"
+            },
+            "label_medium": {
+              "label": "Srednja oznaka"
+            },
+            "color_medium": {
+              "label": "Srednja barva"
+            },
+            "label_high": {
+              "label": "Visoka oznaka"
+            },
+            "color_high": {
+              "label": "Visoka barva"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "Predviden čas dostave",
+          "settings": {
+            "processing_time": {
+              "label": "Čas obdelave"
+            },
+            "time_variance": {
+              "label": "Časovno odstopanje"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Sorodni izdelek",
+          "settings": {
+            "paragraph": {
+              "content": "Sorodni izdelki iz iste serije se lahko povežejo za prikaz. Za podrobna navodila si oglejte [Kako ustvariti sorodne izdelke](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Ime možnosti",
+              "info": "Na primer Rdeča, XXL"
+            },
+            "image": {
+              "info": "Privzeto je izbrana slika izdelka, priporočena je 300 x 300px .jpg"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Dopolnilni izdelki",
+          "settings": {
+            "paragraph": {
+              "content": "Prikažite izdelke, ki se dobro ujemajo s trenutnim izdelkom."
+            },
+            "top_separator": {
+              "content": "Zgornja ločilna črta"
+            },
+            "show_separator_line": {
+              "label": "Pokaži zgornjo ločilno črto"
+            },
+            "header_title": {
+              "content": "Nastavitve naslova"
+            },
+            "heading": {
+              "label": "Naslov"
+            },
+            "display_settings": {
+              "content": "Nastavitve prikaza"
+            },
+            "product_list_limit": {
+              "label": "Omejitev seznama izdelkov"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Nastavitve predstavnosti",
+          "info": "Konfigurirajte postavitev in videz predstavnosti."
+        },
+        "enable_sticky_media": {
+          "label": "Omogoči lepljivo predstavnost na namizju"
+        },
+        "media_layout": {
+          "label": "Postavitev predstavnosti",
+          "options__1": {
+            "label": "Sklad"
+          },
+          "options__2": {
+            "label": "Vrtiljak s sličicami spodaj"
+          },
+          "options__3": {
+            "label": "Vrtiljak s sličicami na levi"
+          },
+          "options__4": {
+            "label": "Vrtiljak s sličicami na desni"
+          }
+        },
+        "media_size": {
+          "label": "Velikost predstavnosti",
+          "options__1": {
+            "label": "Majhna"
+          },
+          "options__2": {
+            "label": "Srednja"
+          },
+          "options__3": {
+            "label": "Velika"
+          }
+        },
+        "media_position": {
+          "label": "Položaj predstavnosti",
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Desno"
+          }
+        },
+        "hide_variants": {
+          "label": "Skrij druge slike različic",
+          "info": "Uporabite atribut alt za združevanje slik po različicah, kar vam omogoča, da prikažete ustrezne slike za izbrano različico in skrijete druge. Za več podrobnosti si oglejte [Stran izdelka](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Omogoči samodejno predvajanje videa"
+        },
+        "enable_video_looping": {
+          "label": "Omogoči ponavljanje videa"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Skrij sličice na mobilnih napravah",
+          "info": "Učinkovito, ko je postavitev predstavnosti nastavljena na vrtiljak."
+        },
+        "header_tabs": {
+          "content": "Nastavitve zavihkov"
+        },
+        "show_description_tab": {
+          "label": "Pokaži zavihek z opisom izdelka"
+        },
+        "show_description_icon": {
+          "label": "Pokaži ikono opisa"
+        },
+        "header_others": {
+          "content": "Druge nastavitve"
+        },
+        "enable_share": {
+          "label": "Omogoči deljenje"
+        },
+        "show_category_metafields": {
+          "label": "Pokaži tabelo metapolj kategorije",
+          "info": "Za navodila o tem, kako dodati metapolja kategorije izdelku, si lahko ogledate [Metapolja kategorije izdelka](https://help.shopify.com/manual/custom-data/metafields/category-metafields)"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Objava na blogu",
+      "settings": {
+        "comments_per_page": {
+          "label": "Komentarjev na stran",
+          "info": "Učinkovito samo, če so komentarji omogočeni"
+        },
+        "aside_position": {
+          "label": "Položaj povezane vsebine",
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Desno"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Povezani izdelki",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Omogoči samodejno priporočilo",
+              "info": "Samodejno priporočite povezane izdelke na podlagi oznak članka"
+            },
+            "products": {
+              "info": "Ročne nastavitve priporočil izdelkov"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Povezani članki",
+          "settings": {
+            "paragraph_content": {
+              "content": "Povezani članki bodo prikazali druge članke z istimi oznakami"
+            },
+            "limit": {
+              "label": "Število prikazanih člankov"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Oglas",
+          "settings": {
+            "image": {
+              "info": "Priporočena je 480 x 300px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Objave na blogu",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Pokaži filter oznak"
+        },
+        "show_tag_count": {
+          "label": "Pokaži število člankov z oznakami",
+          "info": "Vključuje neobjavljene članke"
+        },
+        "header_featured": {
+          "content": "Nastavitve predstavljenega članka"
+        },
+        "badge_background_color": {
+          "label": "Barva ozadja značke »Predstavljeno«"
+        },
+        "badge_foreground_color": {
+          "label": "Barva ospredja značke »Predstavljeno«"
+        },
+        "featured_image_right": {
+          "label": "Predstavljena slika na desni"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Predstavljeni članek"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Glavna košarica"
+    },
+    "main-search": {
+      "name": "Rezultati iskanja",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Nastavitve kartice izdelka"
+        },
+        "paragraph_card_article": {
+          "content": "+ Nastavitve kartice članka"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Zbirka",
+      "settings": {
+        "show_collection_description": {
+          "label": "Pokaži opis zbirke"
+        },
+        "background_image": {
+          "label": "Slika ozadja po meri"
+        },
+        "header_filter": {
+          "content": "Filtriranje in razvrščanje"
+        },
+        "enable_sorting": {
+          "label": "Omogoči razvrščanje"
+        },
+        "enable_filtering": {
+          "label": "Omogoči filtriranje",
+          "info": "Prilagodite filtre z aplikacijo Search and Discovery. [Več informacij](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Vrsta filtra",
+          "options__1": {
+            "label": "Vodoravno"
+          },
+          "options__2": {
+            "label": "Navpično"
+          },
+          "options__3": {
+            "label": "Predal"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Nastavitve navpične postavitve"
+        },
+        "enable_sticky_filter": {
+          "label": "Omogoči lepljiv filter"
+        },
+        "vertical_side": {
+          "label": "Položaj filtra",
+          "options__1": {
+            "label": "Levo"
+          },
+          "options__2": {
+            "label": "Desno"
+          },
+          "info": "Učinkovito, ko je vrsta filtra nastavljena na navpično."
+        },
+        "default_expand_facets": {
+          "label": "Privzeto razširi možnosti filtra",
+          "info": "Velja za navpično postavitev filtra",
+          "options__1": {
+            "label": "Brez"
+          },
+          "options__2": {
+            "label": "Razširi prvega"
+          },
+          "options__3": {
+            "label": "Razširi vse"
+          }
+        },
+        "header_side_menu": {
+          "content": "Stranski meni"
+        },
+        "paragraph_side_menu": {
+          "content": "Učinkovito na namizju in se vedno prikaže ob strani"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Oglas",
+          "settings": {
+            "paragraph": {
+              "content": "Oglas se bo pojavil na koncu mreže izdelkov, omejeno na enega na stran, prikazano v vrstnem redu dodajanja"
+            },
+            "image": {
+              "info": "Priporočena velikost: 300 x 400 slikovnih pik .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Podkategorija",
+          "settings": {
+            "heading": {
+              "info": "Pustite prazno, da uporabite naslov izbrane zbirke"
+            },
+            "image": {
+              "info": "Priporočena velikost: 100 x 100 slikovnih pik .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Stran s seznamom zbirk",
+      "settings": {
+        "sort": {
+          "label": "Razvrsti zbirke po:",
+          "options__1": {
+            "label": "Po abecedi, A–Ž"
+          },
+          "options__2": {
+            "label": "Po abecedi, Ž–A"
+          },
+          "options__3": {
+            "label": "Datum, od novega do starega"
+          },
+          "options__4": {
+            "label": "Datum, od starega do novega"
+          },
+          "options__5": {
+            "label": "Število izdelkov, od visokega do nizkega"
+          },
+          "options__6": {
+            "label": "Število izdelkov, od nizkega do visokega"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Predstavljena zbirka",
+          "settings": {
+            "paragraph": "Predstavljenih kategorij ni mogoče oštevilčiti"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Stran"
+    },
+    "main-password": {
+      "name": "Glavno geslo"
+    },
+    "main-login": {
+      "name": "Prijava",
+      "settings": {
+        "shop_login_button": {
+          "label": "Omogoči prijavo s trgovino"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Naročilo"
+    },
+    "main-account": {
+      "name": "Račun"
+    },
+    "main-activate-account": {
+      "name": "Aktivacija računa"
+    },
+    "main-addresses": {
+      "name": "Naslovi"
+    },
+    "main-register": {
+      "name": "Registracija"
+    },
+    "main-reset-password": {
+      "name": "Ponastavitev gesla"
+    }
+  }
+}

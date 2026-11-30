@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Tata Letak",
+      "settings": {
+        "enable_rtl": {
+          "label": "Aktifkan RTL",
+          "info": "Alihkan arah tata letak menjadi kanan-ke-kiri untuk bahasa seperti Arab atau Ibrani."
+        },
+        "rtl_languages": {
+          "label": "Bahasa yang mendukung RTL",
+          "info": "Masukkan [kode bahasa ISO](https://www.loc.gov/standards/iso639-2/php/code_list.php), dipisahkan dengan koma. Kosongkan untuk menerapkan ke semua bahasa."
+        },
+        "page_width": {
+          "label": "Lebar halaman"
+        },
+        "enable_page_full_width": {
+          "label": "Aktifkan lebar penuh halaman",
+          "info": "Jika lebar penuh diaktifkan, pengaturan lebar halaman tidak akan berlaku lagi"
+        },
+        "header_style": {
+          "content": "Gaya"
+        },
+        "small_corner_radius": {
+          "label": "Radius sudut kecil",
+          "info": "Menyesuaikan radius sudut untuk elemen dengan sudut membulat kecil, tanpa memengaruhi elemen yang sepenuhnya melingkar.",
+          "options__1": {
+            "label": "Kecil"
+          },
+          "options__2": {
+            "label": "Sedang"
+          },
+          "options__3": {
+            "label": "Besar"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Warna",
+      "settings": {
+        "header_background": {
+          "content": "Latar Belakang"
+        },
+        "background": {
+          "label": "Warna latar belakang"
+        },
+        "background_gradient": {
+          "label": "Warna latar belakang gradien",
+          "info": "Atur warna latar belakang gradien untuk visual yang lebih dinamis."
+        },
+        "header_text": {
+          "content": "Teks"
+        },
+        "text": {
+          "label": "Warna teks"
+        },
+        "sale_price": {
+          "label": "Warna harga obral"
+        },
+        "header_button": {
+          "content": "Tombol"
+        },
+        "button": {
+          "label": "Warna latar belakang tombol utama"
+        },
+        "button_label": {
+          "label": "Warna label tombol utama"
+        },
+        "secondary_button_label": {
+          "label": "Warna teks dan batas tombol sekunder"
+        },
+        "header_page_scheme": {
+          "content": "Skema warna halaman"
+        },
+        "paragraph_page_scheme": {
+          "content": "Konfigurasikan skema warna global halaman situs web"
+        },
+        "header_other_colors": {
+          "content": "Definisi warna lainnya"
+        },
+        "color_success": {
+          "label": "Warna sukses",
+          "info": "Menunjukkan operasi yang berhasil atau status normal"
+        },
+        "color_error": {
+          "label": "Warna kesalahan",
+          "info": "Menunjukkan operasi yang gagal atau pesan kesalahan"
+        },
+        "color_warning": {
+          "label": "Warna peringatan",
+          "info": "Mengingatkan pengguna tentang sesuatu yang memerlukan perhatian atau tindakan"
+        }
+      }
+    },
+    "typography": {
+      "name": "Tipografi",
+      "settings": {
+        "font_spacing": {
+          "label": "Jarak antar huruf font",
+          "options__1": {
+            "label": "Rapat"
+          },
+          "options__2": {
+            "label": "Standar"
+          },
+          "options__3": {
+            "label": "Longgar"
+          },
+          "options__4": {
+            "label": "Lebar"
+          }
+        },
+        "header_heading": {
+          "content": "Font judul"
+        },
+        "type_header_font": {
+          "label": "Font",
+          "info": "Memilih font yang berbeda dapat memengaruhi kecepatan toko Anda. [Pelajari lebih lanjut tentang font sistem.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Font isi"
+        },
+        "type_body_font": {
+          "label": "Font",
+          "info": "Memilih font yang berbeda dapat memengaruhi kecepatan toko Anda. [Pelajari lebih lanjut tentang font sistem.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Font dekoratif"
+        },
+        "type_decorative_font": {
+          "label": "Font",
+          "info": "Font artistik paling baik dipilih dalam gaya skrip atau non-tradisional untuk meningkatkan kreativitas dan keunikan dalam desain."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Breadcrumb",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Aktifkan breadcrumb"
+        }
+      }
+    },
+    "animations": {
+      "name": "Animasi",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Ungkap bagian saat digulir"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Aktifkan lazy loading gambar"
+        },
+        "lazy_loading_animation": {
+          "label": "Animasi lazy loading",
+          "options__1": {
+            "label": "Piksel"
+          },
+          "options__2": {
+            "label": "Bernapas"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Header bagian",
+      "settings": {
+        "section_alignment": {
+          "label": "Penjajaran konten"
+        },
+        "section_title_size": {
+          "label": "Ukuran judul",
+          "options__1": {
+            "label": "Kecil"
+          },
+          "options__2": {
+            "label": "Sedang"
+          },
+          "options__3": {
+            "label": "Besar"
+          },
+          "options__4": {
+            "label": "Super besar"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Judul huruf besar"
+        },
+        "section_title_decorative": {
+          "label": "Judul dekoratif"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Tampilkan garis bawah"
+        },
+        "section_button_arrow": {
+          "label": "Tombol menampilkan panah"
+        }
+      }
+    },
+    "cards": {
+      "name": "Kartu produk",
+      "settings": {
+        "header_media": {
+          "content": "Pengaturan gambar produk"
+        },
+        "card_media_padding": {
+          "label": "Padding gambar",
+          "info": "Cocok untuk kartu produk yang menampilkan pembungkusan konten"
+        },
+        "card_media_background_alpha": {
+          "label": "Opasitas latar belakang",
+          "info": "Atur tingkat opasitas untuk latar belakang gambar transparan"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Arahkan untuk menampilkan gambar kedua"
+        },
+        "card_hover_effect": {
+          "label": "Animasi transisi gambar",
+          "options__1": {
+            "label": "Pudar"
+          },
+          "options__2": {
+            "label": "Dorong"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Tampilkan vendor"
+        },
+        "card_truncate_title": {
+          "label": "Batasi panjang judul"
+        },
+        "card_enable_quick_add": {
+          "label": "Aktifkan tombol tambah cepat"
+        },
+        "card_quick_add_icon": {
+          "label": "Ikon tambah cepat",
+          "options__1": {
+            "label": "Mata"
+          },
+          "options__2": {
+            "label": "Tas"
+          },
+          "options__3": {
+            "label": "Keranjang"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Pengaturan contoh warna/gambar"
+        },
+        "card_enable_color_swatch": {
+          "label": "Aktifkan contoh warna/gambar"
+        },
+        "card_color_swatch_type": {
+          "label": "Jenis pratinjau contoh",
+          "options__1": {
+            "label": "Gambar varian"
+          },
+          "options__2": {
+            "label": "Warna"
+          }
+        },
+        "header_card_rating": {
+          "content": "Pengaturan peringkat produk"
+        },
+        "card_show_rating": {
+          "label": "Tampilkan peringkat produk"
+        },
+        "card_star_size": {
+          "label": "Ukuran bintang",
+          "options": {
+            "small": "Kecil",
+            "medium": "Sedang",
+            "large": "Besar"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Tampilkan skor"
+        },
+        "enable_rating_preview": {
+          "label": "Aktifkan mode pratinjau",
+          "info": "Tampilkan data peringkat simulasi"
+        }
+      }
+    },
+    "badge": {
+      "name": "Lencana",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Pengaturan lencana obral"
+        },
+        "enable_sale_badge": {
+          "label": "Aktifkan lencana obral"
+        },
+        "sale_badge_type": {
+          "label": "Jenis Lencana Obral",
+          "options__1": {
+            "label": "Teks"
+          },
+          "options__2": {
+            "label": "Jumlah"
+          },
+          "options__3": {
+            "label": "Persentase"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Pengaturan lencana hadiah"
+        },
+        "enable_gift_badge": {
+          "label": "Aktifkan lencana hadiah"
+        },
+        "header_new_badge": {
+          "content": "Pengaturan lencana baru"
+        },
+        "enable_new_badge": {
+          "label": "Aktifkan lencana baru"
+        },
+        "new_label_basis": {
+          "label": "Basis label baru",
+          "options__1": {
+            "label": "Hari publikasi"
+          },
+          "options__2": {
+            "label": "Tag"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Tag lencana baru",
+          "info": "Efektif ketika basis label baru diatur ke 'Tag'"
+        },
+        "new_product_days": {
+          "label": "Hari produk baru",
+          "info": "Atur jumlah hari setelah produk dianggap baru. Efektif ketika basis label baru diatur ke 'Hari Publikasi'. Produk yang diterbitkan dalam jangka waktu ini akan ditandai sebagai 'Baru'",
+          "options__1": {
+            "label": "7 hari"
+          },
+          "options__2": {
+            "label": "14 hari"
+          },
+          "options__3": {
+            "label": "30 hari"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Pengaturan lencana pra-pemesanan"
+        },
+        "enable_preorder_badge": {
+          "label": "Aktifkan lencana pra-pemesanan",
+          "info": "Ketika lencana pra-pemesanan diaktifkan, halaman produk juga akan menampilkan tombol pra-pemesanan (jika produk memenuhi persyaratan pra-pemesanan)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Pengaturan lencana edisi terbatas"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Aktifkan lencana edisi terbatas"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Tag produk edisi terbatas",
+          "info": "Tentukan tag produk untuk menampilkan lencana edisi terbatas"
+        },
+        "header_custom_badge": {
+          "content": "Pengaturan Lencana Kustom"
+        },
+        "paragraph_custom_badge": {
+          "content": "Tambahkan tag ke produk dalam format _badge_name"
+        },
+        "enable_custom_badge": {
+          "label": "Aktifkan Lencana Kustom"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Media sosial",
+      "settings": {
+        "header_share": {
+          "content": "Pengaturan berbagi sosial"
+        },
+        "enable_share_facebook": {
+          "label": "Aktifkan berbagi ke Facebook"
+        },
+        "enable_share_twitter": {
+          "label": "Aktifkan berbagi ke Twitter"
+        },
+        "enable_share_pinterest": {
+          "label": "Aktifkan berbagi ke Pinterest"
+        },
+        "enable_share_linkedin": {
+          "label": "Aktifkan berbagi ke Linkedin"
+        },
+        "header_socials": {
+          "content": "Akun sosial saya"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Perilaku pencarian",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Aktifkan saran pencarian"
+        },
+        "search_popular_keywords": {
+          "label": "Kata kunci pencarian populer",
+          "info": "Pisahkan beberapa kata kunci dengan koma"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Format mata uang",
+      "settings": {
+        "content": "Kode mata uang",
+        "paragraph": "Harga keranjang dan checkout selalu menampilkan kode mata uang. Contoh: $1.00 USD.",
+        "currency_code_enabled": {
+          "label": "Tampilkan kode mata uang"
+        }
+      }
+    },
+    "cart": {
+      "name": "Pengaturan keranjang",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Gaya gelembung",
+          "options__1": {
+            "label": "Keranjang"
+          },
+          "options__2": {
+            "label": "Bingkai"
+          },
+          "options__3": {
+            "label": "Teks"
+          },
+          "options__4": {
+            "label": "Tas"
+          }
+        },
+        "cart_type": {
+          "label": "Jenis keranjang",
+          "drawer": {
+            "label": "Laci"
+          },
+          "page": {
+            "label": "Halaman"
+          }
+        },
+        "show_vendor": {
+          "label": "Tampilkan vendor"
+        },
+        "show_cart_note": {
+          "label": "Aktifkan catatan keranjang"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Produk pembungkus kado",
+          "info": "Tambahkan produk untuk menyediakan opsi pembungkus kado di halaman keranjang"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Tampilkan perkiraan pengiriman"
+        },
+        "enable_cart_apply_code": {
+          "label": "Aktifkan penerapan kode diskon"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Bilah kemajuan pengiriman gratis"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Aktifkan bilah kemajuan pengiriman gratis"
+        },
+        "paragraph_no_free": {
+          "content": "+ Pengiriman gratis belum terpenuhi"
+        },
+        "paragraph_free": {
+          "content": "+ Pengiriman gratis terpenuhi"
+        },
+        "shipping_text_color": {
+          "label": "Warna teks bilah"
+        },
+        "shipping_bar_color": {
+          "label": "Warna latar belakang bilah"
+        },
+        "free_shipping_threshold": {
+          "label": "Ambang batas pengiriman gratis",
+          "info": "Masukkan jumlah bilangan bulat dalam mata uang default toko; otomatis dikonversi untuk mata uang lain."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Aktifkan efek perayaan confetti",
+          "info": "Efek perayaan confetti akan dipicu ketika keranjang mencapai jumlah pengiriman gratis"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Gambar Favicon",
+          "info": "Akan diperkecil menjadi 32 x 32px"
+        }
+      }
+    },
+    "others": {
+      "name": "Lainnya",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Aktifkan efek kedipan judul",
+          "info": "Alihkan judul tab browser saat halaman tidak aktif untuk menarik perhatian"
+        },
+        "enable_festival_effect": {
+          "label": "Aktifkan efek festival"
+        },
+        "festival": {
+          "label": "Festival",
+          "options__1": {
+            "label": "Natal"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Aktifkan overlay header"
+        },
+        "header_overlay_position": {
+          "label": "Posisi overlay header",
+          "options__1": {
+            "label": "Atas"
+          },
+          "options__2": {
+            "label": "Bawah"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Aktifkan overlay logo"
+        },
+        "enable_christmas_snow": {
+          "label": "Aktifkan salju natal"
+        },
+        "christmas_snow_duration": {
+          "label": "Durasi salju"
+        },
+        "enable_footer_overlay": {
+          "label": "Aktifkan overlay footer"
+        },
+        "cursor_style": {
+          "label": "Gaya kursor",
+          "options__1": {
+            "label": "Default"
+          },
+          "options__2": {
+            "label": "Kaus kaki Natal"
+          },
+          "options__3": {
+            "label": "Topi Santa"
+          },
+          "options__4": {
+            "label": "Kepingan salju"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Tampilan produk",
+        "media-layout": "Media & tata letak",
+        "content-info": "Konten & info",
+        "forms-interaction": "Formulir & interaksi",
+        "navigation-search": "Navigasi & pencarian",
+        "functional-widgets": "Widget fungsional",
+        "team-social-proof": "Tim & bukti sosial",
+        "custom-advanced": "Kustom & lanjutan"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Aktifkan lebar penuh"
+        },
+        "grid": {
+          "header_content": "Pengaturan kisi",
+          "paragraph_content": "+ Pengaturan kisi",
+          "label": "Kisi"
+        },
+        "list": {
+          "header_content": "Pengaturan daftar",
+          "paragraph_content": "+ Pengaturan daftar",
+          "label": "Daftar"
+        },
+        "slider": {
+          "header_content": "Pengaturan slider",
+          "paragraph_content": "+ Pengaturan slider",
+          "label": "Slider"
+        },
+        "scroll": {
+          "header_content": "Pengaturan gulir",
+          "paragraph_content": "+ Pengaturan gulir",
+          "label": "Gulir"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Efektif di desktop"
+        },
+        "show": {
+          "label": "Tampilkan di desktop"
+        }
+      },
+      "mobile": {
+        "header_content": "Pengaturan seluler",
+        "hide": {
+          "label": "Sembunyikan di seluler"
+        },
+        "show": {
+          "label": "Tampilkan di seluler"
+        },
+        "effect": {
+          "info": "Efektif di seluler"
+        },
+        "disable_animation_effect": {
+          "label": "Nonaktifkan animasi di seluler"
+        }
+      },
+      "animation": {
+        "content": "Animasi",
+        "image_behavior": {
+          "label": "Perilaku gambar",
+          "options__1": {
+            "label": "Tidak ada"
+          },
+          "options__2": {
+            "label": "Gerakan ambien"
+          },
+          "options__3": {
+            "label": "Posisi latar belakang tetap"
+          },
+          "options__4": {
+            "label": "Perbesar saat menggulir"
+          },
+          "options__5": {
+            "label": "Pengguliran paralaks"
+          },
+          "info": "Efek Zoom dan Paralaks dinonaktifkan di seluler untuk meningkatkan kinerja."
+        }
+      },
+      "padding": {
+        "header_content": "Padding bagian",
+        "padding_top": {
+          "label": "Padding atas"
+        },
+        "padding_bottom": {
+          "label": "Padding bawah"
+        }
+      },
+      "margin": {
+        "header_content": "Margin bagian",
+        "margin_top": {
+          "label": "Margin atas"
+        },
+        "margin_bottom": {
+          "label": "Margin bawah"
+        }
+      },
+      "spacing": "Jarak",
+      "colors": {
+        "header_content": "Pengaturan warna",
+        "scheme": {
+          "label": "Skema warna"
+        },
+        "foreground": {
+          "label": "Warna latar depan"
+        },
+        "background": {
+          "label": "Warna latar belakang"
+        },
+        "enable_custom_color": {
+          "label": "Aktifkan warna kustom"
+        },
+        "custom_color": {
+          "label": "Warna kustom"
+        }
+      },
+      "position": {
+        "label": "Posisi",
+        "options__1": {
+          "label": "Kiri atas"
+        },
+        "options__2": {
+          "label": "Tengah atas"
+        },
+        "options__3": {
+          "label": "Kanan atas"
+        },
+        "options__4": {
+          "label": "Kiri tengah"
+        },
+        "options__5": {
+          "label": "Tengah tengah"
+        },
+        "options__6": {
+          "label": "Kanan tengah"
+        },
+        "options__7": {
+          "label": "Kiri bawah"
+        },
+        "options__8": {
+          "label": "Tengah bawah"
+        },
+        "options__9": {
+          "label": "Kanan bawah"
+        }
+      },
+      "text-alignment": {
+        "label": "Penataan konten"
+      },
+      "text-content": {
+        "header_content": "Judul dan deskripsi",
+        "caption": {
+          "label": "Keterangan"
+        },
+        "heading": {
+          "label": "Judul",
+          "decorative": {
+            "label": "Judul dekoratif"
+          },
+          "hollow": {
+            "label": "Font berongga"
+          },
+          "size": {
+            "label": "Ukuran judul",
+            "options__1": {
+              "label": "Kecil"
+            },
+            "options__2": {
+              "label": "Sedang"
+            },
+            "options__3": {
+              "label": "Besar"
+            },
+            "options__4": {
+              "label": "Ekstra besar"
+            }
+          },
+          "uppercase": {
+            "label": "Judul huruf besar"
+          },
+          "color": {
+            "label": "Warna judul"
+          }
+        },
+        "description": {
+          "label": "Deskripsi"
+        },
+        "effect": {
+          "label": "Efek teks",
+          "options__1": {
+            "label": "Tidak ada"
+          },
+          "options__2": {
+            "label": "Bayangan"
+          },
+          "options__3": {
+            "label": "Latar belakang"
+          }
+        },
+        "limit_description_height": {
+          "label": "Batasi tinggi deskripsi"
+        }
+      },
+      "content": {
+        "header_content": "Pengaturan konten",
+        "content_width": {
+          "label": "Lebar konten",
+          "options__1": {
+            "label": "Sempit"
+          },
+          "options__2": {
+            "label": "Normal"
+          },
+          "options__3": {
+            "label": "Lebar"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Pengaturan kartu",
+        "card_size": {
+          "label": "Ukuran kartu",
+          "options_1": {
+            "label": "Kecil"
+          },
+          "options_2": {
+            "label": "Sedang"
+          },
+          "options_3": {
+            "label": "Besar"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Tampilkan pembungkus kartu"
+        },
+        "card_wrapper_scheme": {
+          "label": "Skema warna pembungkus"
+        }
+      },
+      "columns": {
+        "label": "Jumlah kolom",
+        "options__1": {
+          "label": "1 kolom"
+        },
+        "options__2": {
+          "label": "2 kolom"
+        },
+        "options__3": {
+          "label": "3 kolom"
+        },
+        "options__4": {
+          "label": "4 kolom"
+        }
+      },
+      "banner": {
+        "header_content": "Pengaturan banner",
+        "top_content": "Pengaturan banner atas",
+        "height": {
+          "label": "Tinggi banner",
+          "options__1": {
+            "label": "Kecil",
+            "info": "Disarankan 1800 x 600px .jpg"
+          },
+          "options__2": {
+            "label": "Sedang",
+            "info": "Disarankan 1800 x 800px .jpg"
+          },
+          "options__3": {
+            "label": "Besar",
+            "info": "Disarankan 1800 x 1000px .jpg"
+          },
+          "options__4": {
+            "label": "Sesuaikan"
+          },
+          "options__5": {
+            "label": "Sempit",
+            "info": "Disarankan 1800 x 300px .jpg"
+          }
+        },
+        "height_mobile": {
+          "info": "Disarankan 640 x 960px .jpg"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Tampilkan breadcrumb"
+        }
+      },
+      "icon": {
+        "label": "Ikon",
+        "groups": {
+          "shop": "Toko",
+          "shipping": "Pengiriman",
+          "order": "Pesanan",
+          "communication": "Komunikasi",
+          "tech": "Teknologi",
+          "food_drink": "Makanan dan minuman",
+          "clothing": "Pakaian",
+          "sports": "Olahraga",
+          "others": "Lainnya"
+        },
+        "options__1": {
+          "label": "Tidak ada"
+        },
+        "options__2": {
+          "label": "Keranjang"
+        },
+        "options__3": {
+          "label": "Wishlist"
+        },
+        "options__4": {
+          "label": "Obral"
+        },
+        "options__5": {
+          "label": "Baru"
+        },
+        "options__6": {
+          "label": "Hot"
+        },
+        "options__7": {
+          "label": "Hadiah"
+        },
+        "options__8": {
+          "label": "Truk"
+        },
+        "options__9": {
+          "label": "Pesawat"
+        },
+        "options__10": {
+          "label": "Kapal uap"
+        },
+        "options__11": {
+          "label": "Lacak"
+        },
+        "options__12": {
+          "label": "Pengembalian"
+        },
+        "options__13": {
+          "label": "Pengembalian dana"
+        },
+        "options__14": {
+          "label": "Keamanan"
+        },
+        "options__15": {
+          "label": "Kartu"
+        },
+        "options__16": {
+          "label": "Uang"
+        },
+        "options__17": {
+          "label": "Telepon"
+        },
+        "options__18": {
+          "label": "Email"
+        },
+        "options__19": {
+          "label": "Obrolan"
+        },
+        "options__20": {
+          "label": "24 Jam"
+        },
+        "options__21": {
+          "label": "Layanan"
+        },
+        "options__22": {
+          "label": "Pertanyaan"
+        },
+        "options__23": {
+          "label": "Kirim"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Kamera"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Cetak"
+        },
+        "options__30": {
+          "label": "Pindai"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Apel"
+        },
+        "options__33": {
+          "label": "Wortel"
+        },
+        "options__34": {
+          "label": "Lemon"
+        },
+        "options__35": {
+          "label": "Burger"
+        },
+        "options__36": {
+          "label": "Kue"
+        },
+        "options__37": {
+          "label": "Kopi"
+        },
+        "options__38": {
+          "label": "Susu"
+        },
+        "options__39": {
+          "label": "Bir"
+        },
+        "options__40": {
+          "label": "Es krim"
+        },
+        "options__41": {
+          "label": "Garpu dan Sendok"
+        },
+        "options__42": {
+          "label": "Berlian"
+        },
+        "options__43": {
+          "label": "Jam"
+        },
+        "options__44": {
+          "label": "Penggaris"
+        },
+        "options__45": {
+          "label": "Mata"
+        },
+        "options__46": {
+          "label": "Bel"
+        },
+        "options__47": {
+          "label": "Cahaya"
+        },
+        "options__48": {
+          "label": "Baterai"
+        },
+        "options__49": {
+          "label": "Bintang"
+        },
+        "options__50": {
+          "label": "Buku"
+        },
+        "options__51": {
+          "label": "Gaun"
+        },
+        "options__52": {
+          "label": "Celana"
+        },
+        "options__53": {
+          "label": "Sepatu"
+        },
+        "options__54": {
+          "label": "Topi"
+        },
+        "options__55": {
+          "label": "Rok"
+        },
+        "options__56": {
+          "label": "Atasan"
+        },
+        "options__57": {
+          "label": "Celana pendek"
+        },
+        "options__58": {
+          "label": "Kaus kaki"
+        },
+        "options__59": {
+          "label": "Tas"
+        },
+        "options__60": {
+          "label": "Lari"
+        },
+        "options__61": {
+          "label": "Angkat berat"
+        },
+        "options__62": {
+          "label": "Berenang"
+        },
+        "options__63": {
+          "label": "Bersepeda"
+        },
+        "options__64": {
+          "label": "Yoga"
+        },
+        "options__65": {
+          "label": "Ski"
+        },
+        "options__66": {
+          "label": "Kalender"
+        }
+      },
+      "media": {
+        "header_content": "Pengaturan media",
+        "media_fit": {
+          "label": "Penyesuaian media",
+          "options__1": {
+            "label": "Tutupi"
+          },
+          "options__2": {
+            "label": "Muat"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Pengaturan gambar",
+        "image_picker": {
+          "label": "Pilih gambar"
+        },
+        "show_image": {
+          "label": "Tampilkan gambar"
+        },
+        "show_background_image": {
+          "label": "Tampilkan gambar latar belakang"
+        },
+        "background_image_picker": {
+          "label": "Gambar latar belakang"
+        },
+        "image_fixed": {
+          "label": "Posisi gambar tetap"
+        },
+        "image_opacity": {
+          "label": "Opasitas gambar"
+        },
+        "image_blur": {
+          "label": "Blur gambar"
+        },
+        "image_overlay_opacity": {
+          "label": "Opasitas overlay gambar"
+        },
+        "image_width": {
+          "label": "Lebar gambar",
+          "options__1": {
+            "label": "Kecil"
+          },
+          "options__2": {
+            "label": "Sedang"
+          },
+          "options__3": {
+            "label": "Besar"
+          }
+        },
+        "image_height": {
+          "label": "Tinggi gambar",
+          "options__1": {
+            "label": "Kecil"
+          },
+          "options__2": {
+            "label": "Sedang"
+          },
+          "options__3": {
+            "label": "Besar"
+          },
+          "options__4": {
+            "label": "Sesuaikan"
+          }
+        },
+        "image_ratio": {
+          "label": "Rasio gambar",
+          "options__1": {
+            "label": "Persegi(1:1)"
+          },
+          "options__2": {
+            "label": "Potret(4:5)"
+          },
+          "options__3": {
+            "label": "Lanskap(8:5)"
+          },
+          "options__4": {
+            "label": "Panoramik(16:9)"
+          },
+          "options__5": {
+            "label": "Sempit(20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Pengaturan video",
+        "video": {
+          "label": "Video",
+          "info": "Disarankan mengunggah video pendek 10-15 detik untuk mengoptimalkan kecepatan dan pengalaman memuat."
+        },
+        "video_url": {
+          "label": "Sematkan URL video",
+          "info": "Gunakan URL YouTube atau Vimeo"
+        },
+        "enable_controls": {
+          "label": "Aktifkan kontrol video"
+        },
+        "enable_autoload": {
+          "label": "Aktifkan muat otomatis video",
+          "info": "Pertimbangkan untuk menonaktifkan untuk meningkatkan SEO saat video berada di area utama layar pertama."
+        },
+        "enable_looping": {
+          "label": "Aktifkan pemutaran video berulang"
+        },
+        "cover_image": {
+          "label": "Gambar sampul"
+        },
+        "video_overlay_opacity": {
+          "label": "Opasitas overlay video"
+        },
+        "video_width": {
+          "label": "Lebar video"
+        },
+        "video_height": {
+          "label": "Tinggi video"
+        }
+      },
+      "seo": {
+        "header_content": "Optimasi SEO",
+        "seo_title": {
+          "label": "Judul bagian",
+          "info": "Membantu perangkat mendeskripsikan bagian ini, meningkatkan skor SEO"
+        },
+        "if_as_main_area": {
+          "label": "Sebagai area utama di layar pertama",
+          "info": "Jika ditetapkan sebagai area utama di atas lipatan, itu akan dioptimalkan untuk meningkatkan skor SEO. Pelajari lebih lanjut tentang [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Pilih koleksi produk"
+      },
+      "url": {
+        "label": "Pilih tautan"
+      },
+      "link-list": {
+        "label": "Menu"
+      },
+      "social-list": {
+        "header_content": "Pengaturan sosial",
+        "show_social": {
+          "label": "Tampilkan sosial"
+        },
+        "social_style": {
+          "label": "Gaya sosial",
+          "options__1": {
+            "label": "Ikon"
+          },
+          "options__2": {
+            "label": "Batas"
+          },
+          "options__3": {
+            "label": "Pembungkus"
+          }
+        },
+        "social_type": {
+          "label": "Jenis sosial"
+        }
+      },
+      "product-list": {
+        "label": "Pilih daftar produk"
+      },
+      "product": {
+        "label": "Pilih produk"
+      },
+      "article": {
+        "label": "Pilih artikel"
+      },
+      "blog": {
+        "label": "Pilih blog"
+      },
+      "slider": {
+        "header_content": "Pengaturan slider",
+        "paragraph_content": "+ Pengaturan slider",
+        "enable_desktop_slider": {
+          "label": "Aktifkan slider di desktop"
+        },
+        "enable_mobile_slider": {
+          "label": "Aktifkan slider di seluler"
+        },
+        "enable_slider_overlay": {
+          "label": "Aktifkan lapisan slider"
+        },
+        "auto_rotate": {
+          "label": "Aktifkan putar otomatis"
+        },
+        "change_slides_speed": {
+          "label": "Interval putar otomatis"
+        },
+        "show_nav_buttons": {
+          "label": "Tampilkan tombol navigasi"
+        },
+        "nav_button_style": {
+          "label": "Gaya tombol navigasi",
+          "options__1": {
+            "label": "Sederhana"
+          },
+          "options__2": {
+            "label": "Batas"
+          },
+          "options__3": {
+            "label": "Padat"
+          },
+          "options__4": {
+            "label": "Mengambang"
+          }
+        },
+        "show_page_dots": {
+          "label": "Tampilkan titik halaman"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Gaya penomoran halaman",
+          "options__1": {
+            "label": "Paginator"
+          },
+          "options__2": {
+            "label": "Muat lebih banyak"
+          },
+          "options__3": {
+            "label": "Pemuatan tak terbatas"
+          }
+        },
+        "items_per_page": {
+          "label": "Item per halaman"
+        }
+      },
+      "button": {
+        "header_content": "Pengaturan tombol",
+        "header_primary_content": "Tombol utama",
+        "header_secondary_content": "Tombol sekunder",
+        "show_button": {
+          "label": "Tampilkan tombol"
+        },
+        "button_label": {
+          "label": "Label tombol",
+          "info": "Kosongkan untuk menyembunyikan tombol"
+        },
+        "button_link": {
+          "label": "Tautan tombol"
+        },
+        "button_style": {
+          "label": "Gaya tombol",
+          "options__1": {
+            "label": "Utama"
+          },
+          "options__2": {
+            "label": "Sekunder"
+          }
+        },
+        "button_arrow": {
+          "label": "Tombol menampilkan panah"
+        }
+      },
+      "newsletter": {
+        "header_content": "Newsletter",
+        "show_newsletter": {
+          "label": "Tampilkan newsletter",
+          "info": "Setiap pendaftaran akan membuat pelanggan di toko Anda."
+        },
+        "input_style": {
+          "label": "Gaya input",
+          "options__1": {
+            "label": "Normal"
+          },
+          "options__2": {
+            "label": "Garis"
+          },
+          "options__3": {
+            "label": "Terpisah"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Penulis",
+        "name": {
+          "label": "Nama penulis"
+        },
+        "avatar": {
+          "label": "Avatar penulis"
+        },
+        "show_verified": {
+          "label": "Tampilkan terverifikasi"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Kode diskon"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Perluas default"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Tampilkan produk yang direkomendasikan"
+        },
+        "type": {
+          "label": "Metode rekomendasi",
+          "info": "Rekomendasi cerdas akan secara otomatis menyarankan produk terkait berdasarkan riwayat penelusuran terbaru",
+          "options__1": {
+            "label": "Cerdas"
+          },
+          "options__2": {
+            "label": "Manual"
+          }
+        },
+        "header_auto": {
+          "content": "Pengaturan rekomendasi cerdas"
+        },
+        "paragraph_auto": {
+          "content": "+ Pengaturan rekomendasi cerdas"
+        },
+        "auto_limit": {
+          "label": "Jumlah maksimum produk yang akan ditampilkan"
+        },
+        "header_manual": {
+          "content": "Pengaturan rekomendasi manual"
+        },
+        "paragraph_manual": {
+          "content": "+ Pengaturan rekomendasi manual"
+        }
+      }
+    },
+    "apps": {
+      "name": "Aplikasi",
+      "settings": {
+        "include_margins": {
+          "label": "Buat margin bagian sama dengan tema"
+        }
+      },
+      "presets": {
+        "name": "Aplikasi"
+      }
+    },
+    "breadcrumb": {
+      "name": "Breadcrumb"
+    },
+    "announcement-bar": {
+      "name": "Bilah pengumuman",
+      "settings": {
+        "social_media": {
+          "content": "Media sosial"
+        },
+        "show_social": {
+          "label": "Tampilkan media sosial"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Pengumuman",
+          "settings": {
+            "content": {
+              "label": "Pengumuman"
+            },
+            "link": {
+              "label": "Tautan"
+            }
+          }
+        },
+        "link": {
+          "name": "Tautan cepat",
+          "settings": {
+            "text": {
+              "label": "Teks"
+            },
+            "link": {
+              "label": "Tautan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Bilah pengumuman"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Gulir mulus",
+      "settings": {
+        "direction": {
+          "label": "Arah gulir",
+          "options__1": {
+            "label": "Ke kiri"
+          },
+          "options__2": {
+            "label": "Ke kanan"
+          }
+        },
+        "gap": {
+          "label": "Jarak sel"
+        },
+        "speed": {
+          "label": "Kecepatan",
+          "info": "Jarak yang dipindahkan per detik, dalam px"
+        },
+        "display_border_blur": {
+          "label": "Tampilkan blur batas"
+        },
+        "enable_scroll_synergy": {
+          "label": "Aktifkan sinergi gulir"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Teks",
+          "settings": {
+            "content": {
+              "label": "Konten"
+            },
+            "font_size": {
+              "label": "Ukuran font"
+            },
+            "font_weight": {
+              "label": "Ketebalan font",
+              "options__1": {
+                "label": "Tipis"
+              },
+              "options__2": {
+                "label": "Ringan"
+              },
+              "options__3": {
+                "label": "Reguler"
+              },
+              "options__4": {
+                "label": "Tebal"
+              },
+              "options__5": {
+                "label": "Hitam"
+              },
+              "info": "Opsi ketebalan font bergantung pada keluarga font yang dipilih; beberapa mendukung lebih sedikit ketebalan"
+            },
+            "header_custom_color": {
+              "content": "Pengaturan warna khusus"
+            }
+          }
+        },
+        "icon": {
+          "name": "Ikon",
+          "settings": {
+            "icon_size": {
+              "label": "Ukuran ikon"
+            },
+            "header_custom_color": {
+              "content": "Pengaturan warna khusus"
+            }
+          }
+        },
+        "image": {
+          "name": "Gambar",
+          "settings": {
+            "image": {
+              "info": "100 x 100px .jpg direkomendasikan"
+            },
+            "image_size": {
+              "label": "Ukuran gambar"
+            },
+            "image_rotate": {
+              "label": "Sudut rotasi gambar"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Spacer",
+          "settings": {
+            "width": {
+              "label": "Lebar spacer"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Gulir mulus"
+      }
+    },
+    "countdown": {
+      "name": "Hitung mundur",
+      "settings": {
+        "show": {
+          "label": "Tampilkan hitung mundur"
+        },
+        "simple_style": {
+          "label": "Aktifkan gaya sederhana"
+        },
+        "countdown_header": {
+          "content": "Pengaturan hitung mundur"
+        },
+        "end_time": {
+          "label": "Waktu berakhir",
+          "info": "Format waktu berakhir: yyyy-mm-dd hh:mm, misalnya, 2024-05-01 12:25, menggunakan pengaturan zona waktu toko, [Ubah zona waktu toko](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Pesan setelah berakhir"
+        },
+        "hide_when_end": {
+          "label": "Sembunyikan hitung mundur setelah berakhir"
+        },
+        "timer_background_color": {
+          "label": "Warna latar belakang pewaktu"
+        },
+        "timer_foreground_color": {
+          "label": "Warna teks pewaktu"
+        }
+      },
+      "presets": {
+        "name": "Hitung mundur"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Thumbnail koleksi",
+      "settings": {
+        "style": {
+          "label": "Gaya tata letak",
+          "options__1": {
+            "label": "Horizontal"
+          },
+          "options__2": {
+            "label": "Vertikal"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Sesuaikan untuk gambar transparan",
+          "info": "Jika gambar koleksi memiliki latar belakang transparan, disarankan untuk mengaktifkan opsi ini untuk tampilan optimal."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Koleksi",
+          "settings": {
+            "heading": {
+              "info": "Biarkan kosong untuk menggunakan judul koleksi yang dipilih"
+            },
+            "image": {
+              "info": "200 x 200px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Thumbnail koleksi"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Gambar banner sempit",
+      "settings": {
+        "image_mobile": {
+          "info": "640 x 150px .jpg direkomendasikan"
+        }
+      },
+      "presets": {
+        "name": "Gambar banner sempit"
+      }
+    },
+    "drawer": {
+      "name": "Laci samping"
+    },
+    "cart-drawer": {
+      "name": "Laci keranjang",
+      "settings": {
+        "paragraph": {
+          "content": "Untuk menampilkan laci keranjang, silakan buka [Pengaturan Template](/editor?context=theme&category=cart) dan pilih \"Laci\" sebagai jenis keranjang di pengaturan keranjang."
+        },
+        "header_empty": {
+          "content": "Pengaturan keranjang kosong"
+        },
+        "header_not_empty": {
+          "content": "Pengaturan keranjang tidak kosong"
+        },
+        "show_complementary_products": {
+          "label": "Tampilkan produk pelengkap",
+          "info": "Tampilkan produk yang terkait dengan item keranjang yang paling baru ditambahkan. Tambahkan produk pelengkap ke item terlebih dahulu"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Wilayah dan bahasa",
+      "settings": {
+        "show_filter": {
+          "label": "Tampilkan pencarian"
+        },
+        "show_regions": {
+          "label": "Tampilkan wilayah"
+        },
+        "show_languages": {
+          "label": "Tampilkan bahasa"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Laci pencarian"
+    },
+    "quick-add-drawer": {
+      "name": "Laci beli cepat",
+      "settings": {
+        "product": {
+          "label": "Pratinjau produk",
+          "info": "Harap perhatikan bahwa pratinjau produk hanya untuk menguji tata letak dan gaya"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Tabel perbandingan produk",
+      "settings": {
+        "header_content": {
+          "content": "Pengaturan tabel"
+        },
+        "show_variant_options": {
+          "label": "Tampilkan opsi varian",
+          "info": "Mengontrol apakah akan menampilkan atribut varian produk (seperti warna, ukuran, dll.) di tabel perbandingan"
+        },
+        "show_weight": {
+          "label": "Tampilkan berat produk"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Metafield kategori",
+          "settings": {
+            "key": {
+              "label": "Kunci atribut"
+            },
+            "label": {
+              "label": "Label atribut",
+              "info": "Nilai label yang dapat disesuaikan"
+            },
+            "paragraph__1": {
+              "content": "Nilai kunci metafield dapat diatur dan dilihat melalui area 'Pengaturan' > 'Metafield' di admin Shopify. Untuk detail lebih lanjut, silakan merujuk ke [Metafield Kustom](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Metafield kategori adalah metafield bawaan Shopify dengan namespace 'shopify'. Untuk detail lebih lanjut, silakan merujuk ke [Metafield Kategori](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Metafield kustom",
+          "settings": {
+            "key": {
+              "label": "Kunci atribut"
+            },
+            "label": {
+              "label": "Label atribut"
+            },
+            "paragraph": {
+              "content": "Nilai kunci metafield dapat diatur dan dilihat melalui area 'Pengaturan' > 'Metafield' di admin Shopify. Untuk detail selengkapnya, silakan lihat [Metafield Kustom](https://help.shopify.com/en/manual/custom-data/metafields). Jenis nilai yang didukung meliputi Tanggal, Uang, Berat, Tanggal dan waktu, Peringkat, Warna, Teks baris tunggal, Integer, Desimal, Dimensi, dan Volume. Daftar nilai tidak didukung."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tabel perbandingan produk"
+      }
+    },
+    "testimonial": {
+      "name": "Testimoni",
+      "settings": {
+        "paragraph": {
+          "content": "Tambahkan blok yang cukup untuk mengaktifkan pengguliran"
+        },
+        "direction": {
+          "label": "Arah gulir",
+          "options__1": {
+            "label": "Sama"
+          },
+          "options__2": {
+            "label": "Berlawanan"
+          }
+        },
+        "speed": {
+          "label": "Kecepatan",
+          "info": "Jarak yang ditempuh per detik, dalam px"
+        },
+        "star_color": {
+          "label": "Warna bintang"
+        },
+        "enlarge_first_letter": {
+          "label": "Perbesar huruf pertama"
+        },
+        "image": {
+          "info": "800 x 600px .jpg direkomendasikan"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Ulasan pelanggan",
+          "settings": {
+            "rating": {
+              "label": "Peringkat"
+            },
+            "content": {
+              "label": "Isi ulasan"
+            },
+            "author_avatar": {
+              "info": "50 x 50px .jpg direkomendasikan"
+            }
+          }
+        },
+        "image": {
+          "name": "Gambar",
+          "settings": {
+            "image": {
+              "info": "400 x 300px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Testimoni"
+      }
+    },
+    "custom-section-header": {
+      "name": "Header bagian kustom",
+      "settings": {
+        "header_header": {
+          "content": "Pengaturan header bagian"
+        },
+        "show_section_header": {
+          "label": "Tampilkan header bagian"
+        },
+        "water_text": {
+          "label": "Teks latar belakang watermark"
+        },
+        "show_title_bottom_line": {
+          "label": "Tampilkan garis bawah"
+        }
+      },
+      "presets": {
+        "name": "Header bagian kustom"
+      }
+    },
+    "custom-liquid": {
+      "name": "Liquid kustom",
+      "settings": {
+        "custom_liquid": {
+          "label": "Kode Liquid",
+          "info": "Tambahkan cuplikan aplikasi atau kode lain untuk membuat penyesuaian tingkat lanjut. [Pelajari lebih lanjut](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Liquid kustom"
+      }
+    },
+    "contact-form": {
+      "name": "Formulir kontak",
+      "settings": {
+        "heading": {
+          "label": "Judul formulir"
+        },
+        "description": {
+          "label": "Deskripsi formulir"
+        },
+        "show_form_phone": {
+          "label": "Tampilkan kolom nomor telepon"
+        },
+        "form_first": {
+          "label": "Formulir ditampilkan pertama"
+        },
+        "header_more": {
+          "content": "Informasi kontak lainnya"
+        },
+        "show_more_contact": {
+          "label": "Tampilkan informasi kontak lainnya"
+        },
+        "more_address": {
+          "label": "Alamat kontak"
+        },
+        "more_phone": {
+          "label": "Nomor telepon kontak"
+        },
+        "more_email": {
+          "label": "Email kontak"
+        },
+        "more_business_hours": {
+          "label": "Jam kerja"
+        }
+      },
+      "presets": {
+        "name": "Formulir kontak"
+      }
+    },
+    "popup": {
+      "name": "Peringatan popup"
+    },
+    "popup-newsletter": {
+      "name": "Popup acara",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Nonaktifkan untuk pengguna yang masuk",
+          "info": "Tidak berlaku saat tema dalam mode pengeditan."
+        },
+        "delay": {
+          "label": "Waktu tunda",
+          "info": "Penundaan tidak berlaku saat tema dalam mode pengeditan."
+        },
+        "frequency": {
+          "label": "Frekuensi tampilan"
+        },
+        "image": {
+          "info": "360 x 480px .jpg direkomendasikan. Tidak muncul di seluler untuk memenuhi pedoman interstitial Google untuk peningkatan SEO"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Judul"
+        },
+        "text": {
+          "name": "Teks"
+        },
+        "newsletter": {
+          "name": "Formulir berlangganan"
+        },
+        "buttons": {
+          "name": "Tombol"
+        },
+        "social_list": {
+          "name": "Daftar sosial"
+        },
+        "discount": {
+          "name": "Diskon"
+        },
+        "countdown": {
+          "name": "Hitung mundur"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Popup verifikasi usia",
+      "settings": {
+        "debug_mode": {
+          "label": "Aktifkan mode debug",
+          "info": "Paksa popup verifikasi usia untuk ditampilkan pada setiap penyegaran hanya untuk tujuan pengeditan. Pastikan untuk menonaktifkan [mode debug] saat meluncurkan toko Anda."
+        },
+        "header_background": {
+          "content": "Pengaturan latar belakang"
+        },
+        "paragraph_message": {
+          "content": "+ Pesan di bawah umur"
+        },
+        "declined_heading": {
+          "label": "Judul ditolak"
+        },
+        "declined_description": {
+          "label": "Deskripsi ditolak"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Bilah alat",
+      "settings": {
+        "position": {
+          "label": "Posisi tampilan",
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Kanan"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Cari"
+        },
+        "global": {
+          "name": "Bahasa dan wilayah"
+        },
+        "phone": {
+          "name": "Telepon",
+          "settings": {
+            "phone": {
+              "label": "Telepon"
+            }
+          }
+        },
+        "email": {
+          "name": "Email",
+          "settings": {
+            "email": {
+              "label": "Email"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Popup acara",
+          "settings": {
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Email"
+              },
+              "options__2": {
+                "label": "Hadiah"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Daftar logo",
+      "settings": {
+        "enable_gray": {
+          "label": "Aktifkan skala abu-abu"
+        },
+        "enable_chaser_light": {
+          "label": "Aktifkan efek cahaya pengejar",
+          "info": "Efek lampu kejar hanya tersedia jika skala abu-abu diaktifkan"
+        },
+        "interval": {
+          "label": "Interval pencahayaan"
+        },
+        "new_tab_open": {
+          "label": "Buka di tab baru",
+          "info": "Buka tautan di tab baru, berlaku untuk tautan eksternal"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logo",
+          "settings": {
+            "image": {
+              "info": "300 x 300px .png direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Daftar logo"
+      }
+    },
+    "text-with-icons": {
+      "name": "Teks dengan ikon",
+      "settings": {
+        "icon_size": {
+          "label": "Ukuran ikon",
+          "options__1": {
+            "label": "Kecil"
+          },
+          "options__2": {
+            "label": "Sedang"
+          },
+          "options__3": {
+            "label": "Besar"
+          }
+        },
+        "hide_description": {
+          "label": "Sembunyikan deskripsi di seluler",
+          "info": "Untuk membuat tata letak seluler lebih ringkas, Anda dapat memilih untuk menyembunyikan deskripsi"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Teks ikon",
+          "settings": {
+            "image": {
+              "info": "100 x 100px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Teks dengan ikon"
+      }
+    },
+    "video-banner": {
+      "name": "Banner video",
+      "settings": {
+        "video_height": {
+          "label": "Tinggi video",
+          "options__1": {
+            "label": "Adaptasi"
+          },
+          "options__2": {
+            "label": "Kecil"
+          },
+          "options__3": {
+            "label": "Sedang"
+          },
+          "options__4": {
+            "label": "Besar"
+          }
+        }
+      },
+      "presets": {
+        "name": "Banner video"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Banner perbandingan gambar",
+      "settings": {
+        "comparison_direction": {
+          "label": "Arah perbandingan",
+          "options__1": {
+            "label": "Perbandingan horizontal"
+          },
+          "options__2": {
+            "label": "Perbandingan vertikal"
+          }
+        },
+        "header_before": {
+          "content": "Pengaturan sebelum"
+        },
+        "before_image": {
+          "label": "Gambar sebelum"
+        },
+        "before_heading": {
+          "label": "Judul sebelum"
+        },
+        "before_heading_color": {
+          "label": "Warna judul sebelum"
+        },
+        "header_after": {
+          "content": "Pengaturan sesudah"
+        },
+        "after_image": {
+          "label": "Gambar sesudah"
+        },
+        "after_heading": {
+          "label": "Judul sesudah"
+        },
+        "after_heading_color": {
+          "label": "Warna judul sesudah"
+        }
+      },
+      "presets": {
+        "name": "Banner perbandingan gambar"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Banner titik panas gambar",
+      "settings": {
+        "enable_open_first": {
+          "label": "Buka titik panas pertama secara default"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Titik panas",
+          "settings": {
+            "vertical_position": {
+              "label": "Posisi vertikal"
+            },
+            "horizontal_position": {
+              "label": "Posisi horizontal"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Banner titik panas gambar"
+      }
+    },
+    "image-text-list": {
+      "name": "Daftar gambar-teks",
+      "blocks": {
+        "image_text": {
+          "name": "Gambar-teks",
+          "settings": {
+            "image": {
+              "info": "500 x 500px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Daftar gambar-teks"
+      }
+    },
+    "map-banner": {
+      "name": "Peta",
+      "settings": {
+        "map_image": {
+          "label": "Gambar peta",
+          "info": "Jika tidak ada kode peta yang ditambahkan, gambar ini akan ditampilkan. 1800 x 800px .jpg direkomendasikan"
+        },
+        "map_iframe": {
+          "label": "Kode sematan Google Maps",
+          "info": "Gunakan format <iframe></iframe>. Untuk instruksi terperinci, lihat [Cara mendapatkan kode sematan peta](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Peta"
+      }
+    },
+    "image-gallery": {
+      "name": "Galeri gambar",
+      "blocks": {
+        "image": {
+          "name": "Gambar",
+          "settings": {
+            "columns": {
+              "label": "Lebar"
+            },
+            "rows": {
+              "label": "Tinggi"
+            },
+            "header_title": {
+              "content": "Pengaturan judul"
+            },
+            "mobile_columns": {
+              "label": "Lebar"
+            },
+            "mobile_rows": {
+              "label": "Tinggi"
+            },
+            "image": {
+              "info": "Ukuran rekomendasi unit minimum adalah 400 x 300px .jpg, [lihat detail](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Ukuran rekomendasi unit minimum adalah 320 x 240px .jpg, [lihat detail](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Posisi judul"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Galeri gambar"
+      }
+    },
+    "composite-display": {
+      "name": "Tampilan komposit",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Lebar kolom",
+            "options__1": {
+              "label": "Kecil"
+            },
+            "options__2": {
+              "label": "Sedang"
+            },
+            "options__3": {
+              "label": "Besar"
+            }
+          }
+        },
+        "image": {
+          "name": "Gambar",
+          "settings": {
+            "image": {
+              "info": "640 x 480px .jpg direkomendasikan"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        },
+        "content": {
+          "name": "Konten"
+        },
+        "product": {
+          "name": "Produk"
+        }
+      },
+      "presets": {
+        "name": "Tampilan komposit"
+      }
+    },
+    "search-banner": {
+      "name": "Banner pencarian",
+      "presets": {
+        "name": "Banner pencarian"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Kartu gambar lengket",
+      "blocks": {
+        "image_card": {
+          "name": "Kartu gambar",
+          "settings": {
+            "image": {
+              "info": "800 x 600px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kartu gambar lengket"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Zoom lensa teks",
+      "settings": {
+        "paragraph": {
+          "content": "Untuk meningkatkan kelancaran seluler, efek zoom teks tidak tersedia di seluler"
+        },
+        "heading": {
+          "info": "Konten panjang tidak direkomendasikan"
+        }
+      },
+      "presets": {
+        "name": "Zoom lensa teks"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Perluas gambar gulir",
+      "settings": {
+        "image_original_size": {
+          "label": "Ukuran gambar awal",
+          "options__1": {
+            "label": "Kecil"
+          },
+          "options__2": {
+            "label": "Sedang"
+          },
+          "options__3": {
+            "label": "Besar"
+          }
+        },
+        "heading": {
+          "label": "Judul"
+        },
+        "description": {
+          "label": "Deskripsi"
+        }
+      },
+      "presets": {
+        "name": "Perluas gambar gulir"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Pemicu confetti",
+      "settings": {
+        "trigger_position": {
+          "label": "Posisi pemicu",
+          "info": "Pilih di mana pada halaman efek confetti harus dipicu.",
+          "options__1": {
+            "label": "Di bagian atas halaman"
+          },
+          "options__2": {
+            "label": "Di tengah halaman"
+          },
+          "options__3": {
+            "label": "Di bagian bawah halaman"
+          }
+        },
+        "effect": {
+          "label": "Efek",
+          "options__1": {
+            "label": "Meriam"
+          },
+          "options__2": {
+            "label": "Kembang api"
+          },
+          "options__3": {
+            "label": "Perayaan kampus"
+          },
+          "options__4": {
+            "label": "Pita berjatuhan"
+          }
+        },
+        "trigger_once": {
+          "label": "Picu sekali saja"
+        }
+      },
+      "presets": {
+        "name": "Pemicu confetti"
+      }
+    },
+    "multicolumn": {
+      "name": "Multikolom",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Jaga tombol tetap sejajar",
+          "info": "Ini akan memengaruhi rasio aspek gambar"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Kolom",
+          "settings": {
+            "image": {
+              "info": "500 x 500px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Multikolom"
+      }
+    },
+    "collection-list": {
+      "name": "Daftar koleksi",
+      "settings": {
+        "background_alpha": {
+          "label": "Opasitas latar belakang",
+          "info": "Tidak ada efek jika latar belakang adalah gradien"
+        },
+        "enable_background_blur": {
+          "label": "Aktifkan blur latar belakang"
+        },
+        "show_count": {
+          "label": "Tampilkan jumlah produk"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Koleksi",
+          "settings": {
+            "heading": {
+              "info": "Biarkan kosong untuk menggunakan judul koleksi yang dipilih"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Daftar koleksi"
+      }
+    },
+    "featured-collection": {
+      "name": "Koleksi unggulan",
+      "settings": {
+        "header_collection_image": {
+          "content": "Pengaturan gambar koleksi"
+        },
+        "show_collection_image": {
+          "label": "Tampilkan gambar koleksi"
+        },
+        "collection_image_position": {
+          "label": "Posisi gambar",
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Kanan"
+          }
+        },
+        "feature_image": {
+          "info": "Standarnya adalah gambar koleksi, 600 x 800px .jpg direkomendasikan"
+        },
+        "feature_image_mobile": {
+          "info": "640 x 640px .jpg direkomendasikan"
+        },
+        "collection_title": {
+          "info": "Standarnya adalah judul koleksi"
+        },
+        "products_to_show": {
+          "label": "Jumlah Produk yang Ditampilkan"
+        }
+      },
+      "presets": {
+        "name": "Koleksi unggulan"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Tab koleksi unggulan",
+      "settings": {
+        "tab_style": {
+          "label": "Gaya tab",
+          "options__1": {
+            "label": "Pil"
+          },
+          "options__2": {
+            "label": "Garis bawah"
+          },
+          "options__3": {
+            "label": "Pudar"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Koleksi",
+          "settings": {
+            "header_tab": {
+              "content": "Pengaturan tab"
+            },
+            "heading": {
+              "info": "Biarkan kosong untuk menggunakan judul koleksi yang dipilih"
+            },
+            "header_collection": {
+              "content": "Pengaturan koleksi"
+            },
+            "products_to_show": {
+              "label": "Produk yang ditampilkan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tab koleksi unggulan"
+      }
+    },
+    "featured-product": {
+      "name": "Produk unggulan",
+      "presets": {
+        "name": "Produk unggulan"
+      }
+    },
+    "featured-blog": {
+      "name": "Blog unggulan",
+      "settings": {
+        "blog": {
+          "label": "Pilih blog"
+        },
+        "articles_to_show": {
+          "label": "Jumlah artikel yang ditampilkan"
+        },
+        "show_tags": {
+          "label": "Tampilkan tag"
+        },
+        "show_date": {
+          "label": "Tampilkan tanggal"
+        },
+        "show_author": {
+          "label": "Tampilkan penulis"
+        },
+        "show_excerpt": {
+          "label": "Tampilkan kutipan"
+        }
+      },
+      "presets": {
+        "name": "Blog unggulan"
+      }
+    },
+    "rich-text": {
+      "name": "Teks kaya",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Tengah"
+          },
+          "options__3": {
+            "label": "Kanan"
+          },
+          "label": "Posisi konten desktop",
+          "info": "Posisi secara otomatis dioptimalkan untuk seluler."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Tengah"
+          },
+          "options__3": {
+            "label": "Kanan"
+          },
+          "label": "Penjajaran konten"
+        },
+        "full_width": {
+          "label": "Jadikan bagian lebar penuh"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Keterangan"
+        },
+        "heading": {
+          "name": "Judul"
+        },
+        "text": {
+          "name": "Konten teks"
+        },
+        "buttons": {
+          "name": "Tombol"
+        },
+        "highlight_stats": {
+          "name": "Sorot statistik",
+          "settings": {
+            "header_stats_1": {
+              "content": "Statistik 1"
+            },
+            "stats": {
+              "label": "Nilai statistik",
+              "info": "Biarkan kosong untuk menyembunyikan"
+            },
+            "description": {
+              "label": "Deskripsi statistik"
+            },
+            "header_stats_2": {
+              "content": "Statistik 2"
+            },
+            "header_stats_3": {
+              "content": "Statistik 3"
+            },
+            "header_stats_4": {
+              "content": "Statistik 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Teks kaya"
+      }
+    },
+    "slideshow": {
+      "name": "Slideshow",
+      "settings": {
+        "slide_height": {
+          "label": "Tinggi slide",
+          "options__1": {
+            "label": "Adaptasi"
+          },
+          "options__2": {
+            "label": "Kecil"
+          },
+          "options__3": {
+            "label": "Sedang"
+          },
+          "options__4": {
+            "label": "Besar"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Sesuaikan dengan header transparan",
+          "info": "Jika header transparan diaktifkan, menyesuaikan dengannya dapat menambahkan padding atas untuk mencegah konten tumpang tindih."
+        },
+        "controller_color": {
+          "label": "Warna pengontrol",
+          "info": "Warna untuk panah navigasi dan titik-titik penomoran halaman"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Slide gambar"
+        },
+        "video_slide": {
+          "name": "Slide video"
+        }
+      },
+      "presets": {
+        "name": "Slideshow"
+      }
+    },
+    "faq": {
+      "name": "FAQ",
+      "settings": {
+        "image": {
+          "info": "640 x 480px .jpg direkomendasikan"
+        },
+        "open_first": {
+          "label": "Buka item FAQ pertama"
+        },
+        "show_order_number": {
+          "label": "Tampilkan nomor seri"
+        },
+        "enable_structured_data": {
+          "label": "Aktifkan data terstruktur",
+          "info": "Hanya satu yang dapat diaktifkan pada halaman yang sama"
+        },
+        "button_link": {
+          "info": "Gunakan tel:(000)1244567 untuk tautan telepon dan mailto:support@example.com untuk tautan email."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Judul kategori"
+        },
+        "faq_item": {
+          "name": "Item FAQ",
+          "settings": {
+            "question": {
+              "label": "Pertanyaan"
+            },
+            "answer": {
+              "label": "Jawaban"
+            },
+            "page": {
+              "label": "Konten halaman",
+              "info": "Konten yang ditampilkan akan diprioritaskan"
+            },
+            "image": {
+              "info": "800 x 600px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "FAQ"
+      }
+    },
+    "footer": {
+      "name": "Footer",
+      "settings": {
+        "show_border_top": {
+          "label": "Tampilkan batas atas"
+        },
+        "heading_uppercase": {
+          "label": "Judul huruf besar"
+        },
+        "header_background": {
+          "content": "Pengaturan latar belakang"
+        },
+        "background_image": {
+          "label": "Gambar latar belakang"
+        },
+        "background_alpha": {
+          "label": "Opasitas gambar latar belakang"
+        },
+        "enable_background_fixed": {
+          "label": "Perbaiki gambar latar belakang"
+        },
+        "header_follow_on_shop": {
+          "content": "Ikuti di Shop",
+          "info": "Untuk mengizinkan pelanggan mengikuti toko Anda di aplikasi Shop dari etalase Anda, Shop Pay harus diaktifkan. [Pelajari lebih lanjut](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Tampilkan ikuti di Shop"
+        },
+        "header_trust_badge": {
+          "content": "Lencana kepercayaan Shopify"
+        },
+        "show_trust_badge": {
+          "label": "Tampilkan lencana kepercayaan"
+        },
+        "header_localization": {
+          "content": "Pemilih bahasa dan negara",
+          "info": "Untuk menambahkan bahasa, buka [pengaturan bahasa](/admin/settings/languages) Anda."
+        },
+        "enable_localization_selector": {
+          "label": "Tampilkan pemilih bahasa dan negara"
+        },
+        "header_payment": {
+          "content": "Metode pembayaran"
+        },
+        "payment_enable": {
+          "label": "Tampilkan ikon pembayaran"
+        },
+        "header_policy": {
+          "content": "Tautan kebijakan",
+          "info": "Untuk menambahkan kebijakan toko, buka [pengaturan kebijakan](/admin/settings/legal) Anda."
+        },
+        "show_policy": {
+          "label": "Tampilkan tautan kebijakan"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Menu",
+          "settings": {
+            "menu": {
+              "label": "Menu",
+              "info": "Hanya menampilkan item menu tingkat atas."
+            },
+            "padding_left": {
+              "label": "Padding kiri"
+            }
+          }
+        },
+        "social": {
+          "name": "Media sosial",
+          "settings": {
+            "paragraph": {
+              "content": "Untuk menampilkan akun media sosial Anda, tambahkan tautannya di [Pengaturan Tema](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Informasi merek",
+          "settings": {
+            "email": {
+              "label": "Email"
+            },
+            "phone": {
+              "label": "Telepon"
+            },
+            "introduction": {
+              "label": "Pengenalan merek"
+            },
+            "apple_download_link": {
+              "label": "Tautan unduhan aplikasi Apple"
+            },
+            "android_download_link": {
+              "label": "Tautan unduhan aplikasi Android"
+            }
+          }
+        },
+        "text": {
+          "name": "Teks"
+        },
+        "image": {
+          "name": "Gambar",
+          "settings": {
+            "image": {
+              "info": "300 x 300px .jpg direkomendasikan"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Newsletter"
+        },
+        "rating": {
+          "name": "Peringkat toko",
+          "settings": {
+            "rating": {
+              "label": "Peringkat",
+              "info": "Peringkat dari 5"
+            },
+            "total": {
+              "label": "Total ulasan"
+            },
+            "link": {
+              "label": "Tautan halaman ulasan"
+            },
+            "star_color": {
+              "label": "Warna bintang"
+            },
+            "bar_color": {
+              "label": "Warna bilah bintang"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Header",
+      "settings": {
+        "header_logo": {
+          "content": "Pengaturan logo"
+        },
+        "logo": {
+          "label": "Logo"
+        },
+        "logo_width": {
+          "label": "Lebar logo"
+        },
+        "logo_position": {
+          "label": "Posisi logo",
+          "info": "Pilih di mana logo diposisikan relatif terhadap menu",
+          "options__1": {
+            "label": "Logo kiri, menu kiri"
+          },
+          "options__2": {
+            "label": "Logo kiri, menu tengah"
+          },
+          "options__3": {
+            "label": "Logo kiri, menu bawah"
+          },
+          "options__4": {
+            "label": "Logo tengah, menu kiri"
+          },
+          "options__5": {
+            "label": "Logo tengah, menu bawah"
+          }
+        },
+        "header_menu": {
+          "content": "Pengaturan menu"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Menu tingkat pertama huruf besar"
+        },
+        "menu_type_desktop": {
+          "label": "Jenis menu",
+          "info": "Pilih bagaimana menu ditampilkan di desktop",
+          "options__1": {
+            "label": "Dropdown"
+          },
+          "options__2": {
+            "label": "Laci"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Izinkan mengarahkan kursor untuk membuka menu"
+        },
+        "sticky_header_type": {
+          "label": "Jenis header tetap",
+          "options__1": {
+            "label": "Tidak ada"
+          },
+          "options__2": {
+            "label": "Saat menggulir ke atas"
+          },
+          "options__3": {
+            "label": "Selalu"
+          },
+          "options__4": {
+            "label": "Kurangi ukuran logo"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Pengaturan header transparan"
+        },
+        "paragraph_transparent_header": {
+          "content": "Header transparan hanya efektif di beranda"
+        },
+        "enable_transparent_header": {
+          "label": "Aktifkan header transparan"
+        },
+        "transparent_foreground_color": {
+          "label": "Warna teks"
+        },
+        "hide_transparent_border": {
+          "label": "Sembunyikan garis bawah"
+        },
+        "header_phone": {
+          "content": "Pengaturan telepon kontak"
+        },
+        "show_phone_on_desktop": {
+          "label": "Efektif saat menu berada di bagian bawah"
+        },
+        "header_account": {
+          "content": "Pengaturan akun"
+        },
+        "login_method": {
+          "label": "Metode login",
+          "info": "Mode popup menggunakan komponen akun Shopify dan mendukung masuk tanpa kata sandi.",
+          "options": {
+            "page": "Tautkan ke halaman akun",
+            "popup": "Popup (akun Shopify)"
+          }
+        },
+        "account_menu": {
+          "label": "Menu akun",
+          "info": "Ditampilkan di popup akun. Standarnya adalah menu utama akun pelanggan."
+        },
+        "header_others": {
+          "content": "Pengaturan lainnya"
+        },
+        "enable_localization_selector": {
+          "label": "Tampilkan pemilih lokal dan bahasa"
+        },
+        "show_localization_flag": {
+          "label": "Tampilkan bendera wilayah saat ini"
+        },
+        "logo_width_mobile": {
+          "label": "lebar logo"
+        },
+        "logo_position_mobile": {
+          "label": "Posisi logo",
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Tengah"
+          },
+          "options__3": {
+            "label": "Kanan"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Aktifkan bilah pencarian mengambang",
+          "info": "Hanya efektif di halaman beranda"
+        },
+        "phone": {
+          "label": "Nomor telepon"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Ikat ke menu utama",
+            "info": "Gunakan pengaturan ini untuk menentukan posisi di menu utama tempat Mega Menu akan muncul. Penomoran dimulai dari 1, mewakili urutan dari kiri ke kanan."
+          },
+          "heading": {
+            "label": "Judul"
+          },
+          "column": {
+            "label": "Lebar",
+            "options__1": {
+              "label": "Kolom 1/5"
+            },
+            "options__2": {
+              "label": "Kolom 2/5"
+            },
+            "options__3": {
+              "label": "Kolom 3/5"
+            },
+            "options__4": {
+              "label": "Kolom 4/5"
+            },
+            "options__5": {
+              "label": "Kolom 5/5"
+            }
+          },
+          "paragraph_mega": {
+            "content": "Mega Menu hanya akan ditampilkan di desktop, sedangkan menu seluler dan laci akan secara otomatis disesuaikan dan dioptimalkan."
+          }
+        },
+        "mega_image": {
+          "name": "Mega Menu - gambar unggulan",
+          "settings": {
+            "header_image_title": {
+              "content": "Judul gambar"
+            },
+            "title": {
+              "label": "Teks judul"
+            },
+            "title_size": {
+              "label": "Ukuran judul",
+              "options__1": {
+                "label": "Kecil"
+              },
+              "options__2": {
+                "label": "Sedang"
+              },
+              "options__3": {
+                "label": "Besar"
+              }
+            },
+            "title_position": {
+              "label": "Posisi judul"
+            },
+            "image": {
+              "info": "600 x 600px .jpg direkomendasikan"
+            },
+            "image_mobile": {
+              "info": "460 x 320px .jpg direkomendasikan"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Mega Menu - gambar unggulan (teks bawah)"
+        },
+        "mega_links": {
+          "name": "Mega Menu - menu kustom",
+          "settings": {
+            "heading": {
+              "info": "Biarkan kosong untuk menggunakan judul menu yang dipilih"
+            },
+            "image": {
+              "info": "320 x 200px .jpg direkomendasikan"
+            },
+            "image_mobile": {
+              "info": "50 x 50px .jpg direkomendasikan"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Mega Menu - daftar produk",
+          "settings": {
+            "show_number": {
+              "label": "Tampilkan jumlah produk"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Mega Menu - daftar artikel",
+          "settings": {
+            "show_number": {
+              "label": "Tampilkan jumlah artikel"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Gelembung",
+          "settings": {
+            "text": {
+              "label": "Teks gelembung"
+            },
+            "icon": {
+              "label": "Ikon gelembung"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Banner gambar",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Sesuaikan dengan header transparan",
+          "info": "Aktifkan ini untuk menambahkan padding atas untuk header transparan."
+        },
+        "show_text_box": {
+          "label": "Tampilkan kotak konten"
+        },
+        "text_box_opacity": {
+          "label": "Opasitas kotak konten"
+        },
+        "enabled_blur_effect": {
+          "label": "Aktifkan efek buram latar belakang",
+          "info": "Efektif hanya jika kotak tampilan konten diaktifkan"
+        },
+        "header_animation": {
+          "content": "Pengaturan animasi"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Keterangan"
+        },
+        "heading": {
+          "name": "Judul"
+        },
+        "description": {
+          "name": "Deskripsi"
+        },
+        "button": {
+          "name": "Tombol"
+        }
+      },
+      "presets": {
+        "name": "Banner gambar"
+      }
+    },
+    "image-with-text": {
+      "name": "Gambar dengan teks",
+      "settings": {
+        "paragraph_image": {
+          "content": "Disarankan: Gunakan satu gambar .jpg 800 × 600px atau dua gambar .jpg 400 × 600px"
+        },
+        "image": {
+          "label": "Gambar pertama"
+        },
+        "image_secondary": {
+          "label": "Gambar sekunder"
+        },
+        "image_first": {
+          "label": "Gambar ditampilkan di sebelah kiri"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Judul"
+        },
+        "caption": {
+          "name": "Keterangan"
+        },
+        "text": {
+          "name": "Teks"
+        },
+        "button": {
+          "name": "Tombol"
+        },
+        "social_list": {
+          "name": "Daftar sosial"
+        }
+      },
+      "presets": {
+        "name": "Gambar dengan teks"
+      }
+    },
+    "video-with-text": {
+      "name": "Video dengan teks",
+      "settings": {
+        "video_first": {
+          "label": "Tampilkan video di sebelah kiri"
+        }
+      },
+      "presets": {
+        "name": "Video dengan teks"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Tab gambar-teks",
+      "settings": {
+        "switch_type": {
+          "label": "Jenis peralihan",
+          "options__1": {
+            "label": "Arahkan"
+          },
+          "options__2": {
+            "label": "Klik"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Gambar-teks",
+          "settings": {
+            "image": {
+              "info": "900 x 600px .jpg direkomendasikan"
+            },
+            "header_products": {
+              "content": "Produk terkait"
+            },
+            "product_list": {
+              "info": "Anda dapat menambahkan hingga 5 produk."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tab gambar-teks"
+      }
+    },
+    "collage-with-text": {
+      "name": "Kolase dengan teks",
+      "setting": {
+        "angle_style": {
+          "label": "Gaya sudut",
+          "options_1": {
+            "label": "Bersih"
+          },
+          "options_2": {
+            "label": "Tersebar"
+          },
+          "options_3": {
+            "label": "Miring ke kiri"
+          },
+          "options_4": {
+            "label": "Miring ke kanan"
+          }
+        },
+        "show_image_frame": {
+          "label": "Tampilkan bingkai gambar"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Gambar"
+        }
+      },
+      "presets": {
+        "name": "Kolase dengan teks"
+      }
+    },
+    "newsletter": {
+      "name": "Surat berita",
+      "blocks": {
+        "email_form": {
+          "name": "Formulir email"
+        },
+        "social_list": {
+          "name": "Daftar sosial"
+        }
+      },
+      "presets": {
+        "name": "Surat berita"
+      }
+    },
+    "related-products": {
+      "name": "Produk terkait",
+      "settings": {
+        "products_to_show": {
+          "label": "Maksimum produk untuk ditampilkan"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Produk yang baru dilihat",
+      "presets": {
+        "name": "Produk yang baru dilihat"
+      }
+    },
+    "quote": {
+      "name": "Kutipan",
+      "settings": {
+        "icon_color": {
+          "label": "Warna ikon"
+        },
+        "content": {
+          "label": "Konten kutipan"
+        },
+        "author_name": {
+          "label": "Nama penulis"
+        },
+        "author_role": {
+          "label": "Peran penulis"
+        },
+        "author_image": {
+          "label": "Gambar penulis",
+          "info": "50 x 50px .jpg direkomendasikan"
+        }
+      },
+      "presets": {
+        "name": "Kutipan"
+      }
+    },
+    "team": {
+      "name": "Tim",
+      "blocks": {
+        "member": {
+          "name": "Anggota",
+          "settings": {
+            "member_image": {
+              "label": "Gambar anggota",
+              "info": "200 x 200px .jpg direkomendasikan"
+            },
+            "member_name": {
+              "label": "Nama anggota"
+            },
+            "member_role": {
+              "label": "Peran anggota"
+            },
+            "header_social": {
+              "content": "Profil sosial"
+            },
+            "member_facebook": {
+              "label": "URL profil Facebook"
+            },
+            "member_instagram": {
+              "label": "URL profil Instagram"
+            },
+            "member_linkedin": {
+              "label": "URL profil LinkedIn"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tim"
+      }
+    },
+    "milestones": {
+      "name": "Tonggak sejarah",
+      "settings": {
+        "spot_color": {
+          "label": "Warna titik"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Langkah",
+          "settings": {
+            "year": {
+              "label": "Tahun"
+            },
+            "content": {
+              "label": "Deskripsi"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Pencapaian"
+      }
+    },
+    "highlight-features": {
+      "name": "Sorot fitur",
+      "settings": {
+        "image": {
+          "info": "600 x 600px .jpg direkomendasikan"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Sorotan",
+          "settings": {
+            "vertical_position": {
+              "label": "Posisi vertikal"
+            },
+            "horizontal_position": {
+              "label": "Posisi horizontal"
+            },
+            "position": {
+              "label": "Posisi",
+              "options__1": {
+                "label": "Kiri"
+              },
+              "options__2": {
+                "label": "Kanan"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Sorot fitur"
+      }
+    },
+    "steps": {
+      "name": "Langkah",
+      "blocks": {
+        "step": {
+          "name": "Langkah",
+          "settings": {
+            "image": {
+              "info": "200 x 200px .jpg direkomendasikan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Langkah"
+      }
+    },
+    "media-wall": {
+      "name": "Dinding media",
+      "blocks": {
+        "image": {
+          "name": "Gambar",
+          "settings": {
+            "image": {
+              "info": "480 x 640px .jpg direkomendasikan"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        }
+      },
+      "presets": {
+        "name": "Dinding media"
+      }
+    },
+    "download-list": {
+      "name": "Daftar unduhan",
+      "blocks": {
+        "file": {
+          "name": "Berkas",
+          "settings": {
+            "image": {
+              "info": "100 x 100px .jpg direkomendasikan"
+            },
+            "name": {
+              "label": "Nama berkas"
+            },
+            "link": {
+              "info": "Masukkan alamat tautan berkas"
+            },
+            "size": {
+              "label": "Ukuran berkas",
+              "info": "Satuan: MB"
+            },
+            "update": {
+              "label": "Tanggal pembaruan",
+              "info": "Contoh, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Daftar unduhan"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Judul gambar tersemat",
+      "presets": {
+        "name": "Judul gambar tersemat"
+      }
+    },
+    "flexible-images": {
+      "name": "Gambar fleksibel",
+      "blocks": {
+        "image": {
+          "name": "Gambar"
+        }
+      },
+      "presets": {
+        "name": "Gambar fleksibel"
+      }
+    },
+    "reading-text": {
+      "name": "Membaca teks",
+      "settings": {
+        "heading": {
+          "info": "Konten ini akan digunakan untuk animasi"
+        },
+        "header_animation": {
+          "content": "Pengaturan efek animasi"
+        },
+        "animation": {
+          "label": "Efek animasi",
+          "options__1": {
+            "label": "Mengapung masuk"
+          },
+          "options__2": {
+            "label": "Memperdalam"
+          },
+          "options__3": {
+            "label": "Perubahan warna"
+          },
+          "options__4": {
+            "label": "Potongan"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Pengaturan efek perubahan warna"
+        },
+        "color_before": {
+          "label": "Warna asli"
+        },
+        "color_after": {
+          "label": "Warna efek"
+        }
+      },
+      "presets": {
+        "name": "Membaca teks"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Belanja umpan",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Aktifkan jendela mengambang"
+        },
+        "floating_window_position": {
+          "label": "Posisi jendela mengambang",
+          "options__1": {
+            "label": "Kiri bawah"
+          },
+          "options__2": {
+            "label": "Kanan bawah"
+          }
+        },
+        "header_social_info": {
+          "content": "Info Sosial"
+        },
+        "show_social_info": {
+          "label": "Tampilkan info sosial"
+        },
+        "social_avatar": {
+          "label": "Avatar sosial"
+        },
+        "social_nickname": {
+          "label": "Nama panggilan"
+        },
+        "social_username": {
+          "label": "Nama pengguna"
+        },
+        "header_follow_button": {
+          "content": "Pengaturan tombol ikuti"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Umpan",
+          "settings": {
+            "product": {
+              "info": "Efektif saat jendela mengambang diaktifkan"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Belanja umpan"
+      }
+    },
+    "main-product": {
+      "name": "Informasi produk",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Ketersediaan pengambilan"
+        },
+        "gift": {
+          "name": "Hadiah",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Cara menambahkan hadiah"
+            },
+            "paragraph_how_to_add": {
+              "content": "Anda dapat menambahkan hadiah ke produk atau varian produk. Maksimal 6 hadiah dapat ditambahkan ke setiap produk atau varian. Hadiah perlu ditambahkan melalui metafield. Untuk detail lebih lanjut, silakan lihat [dokumentasi](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Garis pemisah atas"
+            },
+            "show_separator_line": {
+              "label": "Tampilkan garis pemisah atas"
+            },
+            "header_title_settings": {
+              "content": "Pengaturan judul"
+            },
+            "block_heading": {
+              "label": "Judul"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Hitung mundur"
+        },
+        "payment-security": {
+          "name": "Pembayaran dan keamanan",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Tampilkan lencana kepercayaan Shopify"
+            },
+            "show_payment_icons": {
+              "label": "Tampilkan ikon pembayaran"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Kategori terkait",
+          "settings": {
+            "paragraph": {
+              "content": "Tampilkan semua kategori yang terkait dengan produk ini"
+            },
+            "max_to_show": {
+              "label": "Jumlah maksimum yang ditampilkan"
+            }
+          }
+        },
+        "image": {
+          "name": "Gambar",
+          "settings": {
+            "paragraph": {
+              "content": "Pedagang dapat menampilkan lencana kepercayaan umum atau gambar promosi untuk meningkatkan kepercayaan pelanggan dan menyoroti penawaran khusus"
+            },
+            "image": {
+              "info": "600 x 300px .jpg direkomendasikan"
+            }
+          }
+        },
+        "separator": {
+          "name": "Pemisah",
+          "settings": {
+            "margin_top": {
+              "label": "Margin atas"
+            },
+            "margin_bottom": {
+              "label": "Margin bawah"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Tab khusus",
+          "settings": {
+            "tab_title": {
+              "label": "Judul tab"
+            },
+            "content": {
+              "label": "Konten khusus"
+            },
+            "page": {
+              "label": "Halaman",
+              "info": "Mengambil prioritas alih deskripsi produk"
+            },
+            "html": {
+              "label": "Skrip HTML",
+              "info": "Memiliki prioritas tertinggi"
+            }
+          }
+        },
+        "text": {
+          "name": "Teks",
+          "settings": {
+            "text": {
+              "label": "Deskripsi teks"
+            }
+          }
+        },
+        "title": {
+          "name": "Judul",
+          "settings": {
+            "size": {
+              "label": "Ukuran font",
+              "options__1": {
+                "label": "Kecil"
+              },
+              "options__2": {
+                "label": "Sedang"
+              },
+              "options__3": {
+                "label": "Besar"
+              }
+            },
+            "header_rating": {
+              "content": "Peringkat produk"
+            },
+            "show_rating": {
+              "label": "Tampilkan peringkat produk"
+            },
+            "star_size": {
+              "label": "Ukuran bintang",
+              "options__1": {
+                "label": "Kecil"
+              },
+              "options__2": {
+                "label": "Sedang"
+              },
+              "options__3": {
+                "label": "Besar"
+              }
+            },
+            "star_color": {
+              "label": "Warna bintang"
+            },
+            "enable_rating_preview": {
+              "label": "Aktifkan mode pratinjau",
+              "info": "Tampilkan data peringkat yang disimulasikan"
+            },
+            "show_total_count": {
+              "label": "Tampilkan jumlah total ulasan"
+            },
+            "rating_target": {
+              "label": "ID jangkar target",
+              "info": "Masukkan ID jangkar target, misalnya, #review-details"
+            },
+            "header_vendor": {
+              "content": "Vendor Produk"
+            },
+            "show_vendor": {
+              "label": "Tampilkan vendor"
+            }
+          }
+        },
+        "price": {
+          "name": "Harga",
+          "settings": {
+            "show_tax": {
+              "label": "Tampilkan pemberitahuan pajak dan pengiriman"
+            },
+            "show_sale_badge": {
+              "label": "Tampilkan badge obral/kehabisan stok"
+            },
+            "sale_badge_type": {
+              "label": "Jenis badge obral",
+              "info": "Menimpa pengaturan jenis badge obral global",
+              "options__1": {
+                "label": "Jumlah"
+              },
+              "options__2": {
+                "label": "Persentase"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "SKU"
+        },
+        "inventory": {
+          "name": "Pemberitahuan inventaris",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Ambang batas inventaris",
+              "info": "Atur ambang batas untuk memicu peringatan stok rendah"
+            },
+            "low_stock_alert": {
+              "label": "Peringatan stok rendah",
+              "info": "Gunakan [stock] untuk menampilkan kuantitas stok saat ini"
+            },
+            "full_stock_alert": {
+              "label": "Peringatan stok penuh",
+              "info": "Gunakan [stock] untuk menampilkan kuantitas stok saat ini"
+            },
+            "show_percentage_bar": {
+              "label": "Tampilkan bilah persentase"
+            },
+            "low_stock_bar_color": {
+              "label": "Warna bilah stok rendah"
+            },
+            "full_stock_bar_color": {
+              "label": "Warna bilah stok penuh"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Pemilih varian",
+          "settings": {
+            "header_default_picker": {
+              "content": "Pemilih dasar"
+            },
+            "picker_type": {
+              "label": "Jenis pemilih",
+              "options__1": {
+                "label": "Dropdown"
+              },
+              "options__2": {
+                "label": "Tombol"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Sembunyikan varian yang tidak tersedia"
+            },
+            "auto_dropdown": {
+              "label": "Gaya pengalihan otomatis",
+              "info": "Secara otomatis beralih ke pemilih dropdown ketika jumlah opsi melebihi ambang batas di bawah, menjaga halaman tetap bersih"
+            },
+            "dropdown_threshold": {
+              "label": "Ambang batas dropdown"
+            },
+            "header_swatch_picker": {
+              "content": "Pemilih contoh warna"
+            },
+            "enable_first_swatch_image": {
+              "label": "Tampilkan gambar varian",
+              "info": "Tampilkan gambar varian untuk opsi contoh warna pertama"
+            },
+            "swatch_size": {
+              "label": "Ukuran pemilih",
+              "options__1": {
+                "label": "Kecil"
+              },
+              "options__2": {
+                "label": "Sedang"
+              },
+              "options__3": {
+                "label": "Besar"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Tombol beli",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Tampilkan pemilih kuantitas"
+            },
+            "is_selector_standalone": {
+              "label": "Tampilkan pemilih kuantitas di barisnya sendiri",
+              "info": "Akan otomatis membungkus jika layarnya sempit"
+            },
+            "show_dynamic_checkout": {
+              "label": "Tampilkan tombol pembayaran dinamis",
+              "info": "Menampilkan tombol pembayaran di samping tombol tambah ke keranjang"
+            },
+            "show_notify_form": {
+              "label": "Tampilkan pemberitahuan kembali tersedia",
+              "info": "Ditampilkan saat produk kehabisan stok dan tidak tersedia untuk pra-pemesanan"
+            },
+            "show_mini_checkout": {
+              "label": "Tampilkan pembayaran mini"
+            },
+            "mini_checkout_position": {
+              "label": "Posisi pembayaran mini",
+              "options__1": {
+                "label": "Atas"
+              },
+              "options__2": {
+                "label": "Bawah"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Tampilkan kolom penerima kartu hadiah",
+              "info": "Memungkinkan pembeli mengirim kartu hadiah langsung ke penerima"
+            }
+          }
+        },
+        "description": {
+          "name": "Deskripsi produk",
+          "settings": {
+            "enable_brief": {
+              "label": "Tampilkan deskripsi singkat"
+            },
+            "limit": {
+              "label": "Batas karakter untuk deskripsi singkat"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Tab yang dapat diciutkan",
+          "settings": {
+            "heading": {
+              "label": "Judul",
+              "info": "Judul baris yang dapat diciutkan."
+            },
+            "show_product_description": {
+              "label": "Tampilkan deskripsi produk"
+            },
+            "show_in_box_products": {
+              "label": "Tampilkan produk di dalam kotak",
+              "info": "Harap tambahkan produk di dalam kotak terlebih dahulu. Untuk detailnya, lihat [Apa di Dalam Kotak](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Konten"
+            },
+            "page": {
+              "label": "Halaman"
+            }
+          }
+        },
+        "popup": {
+          "name": "Popup",
+          "settings": {
+            "link_label": {
+              "label": "Label tautan pop-up"
+            },
+            "content": {
+              "label": "Konten"
+            },
+            "page": {
+              "label": "Halaman"
+            },
+            "image": {
+              "info": "600 x 600px .jpg direkomendasikan"
+            },
+            "bind_size_picker": {
+              "label": "Ikat pemilih ukuran"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Daftar ikon",
+          "settings": {
+            "header_icon_1": {
+              "content": "Ikon 1"
+            },
+            "header_icon_2": {
+              "content": "Ikon 2"
+            },
+            "header_icon_3": {
+              "content": "Ikon 3"
+            },
+            "header_icon_4": {
+              "content": "Ikon 4"
+            },
+            "header_icon_5": {
+              "content": "Ikon 5"
+            },
+            "image": {
+              "info": "50 x 50px .jpg direkomendasikan"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Ikon dengan teks"
+        },
+        "custom_attribute": {
+          "name": "Atribut khusus",
+          "settings": {
+            "title": {
+              "label": "Nama atribut"
+            },
+            "value": {
+              "label": "Nilai atribut"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Produk di dalam kotak",
+          "settings": {
+            "paragraph": {
+              "content": "Ini perlu ditempatkan di tab yang dapat diciutkan untuk ditampilkan. Untuk bantuan penggunaan terperinci, lihat [Produk di dalam kotak](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Judul produk"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Bilah indikator kinerja",
+          "settings": {
+            "value": {
+              "label": "Nilai indikator"
+            },
+            "header_levels": {
+              "label": "Pengaturan level"
+            },
+            "label_low": {
+              "label": "Label rendah"
+            },
+            "color_low": {
+              "label": "Warna rendah"
+            },
+            "label_medium": {
+              "label": "Label sedang"
+            },
+            "color_medium": {
+              "label": "Warna sedang"
+            },
+            "label_high": {
+              "label": "Label tinggi"
+            },
+            "color_high": {
+              "label": "Warna tinggi"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "ETA Pengiriman",
+          "settings": {
+            "processing_time": {
+              "label": "Waktu pemrosesan"
+            },
+            "time_variance": {
+              "label": "Variasi waktu"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Produk sejenis",
+          "settings": {
+            "paragraph": {
+              "content": "Produk sejenis dari seri yang sama dapat diikat bersama untuk ditampilkan. Untuk instruksi terperinci, lihat [Cara membuat produk sejenis](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Nama opsi",
+              "info": "Misalnya Merah, XXL"
+            },
+            "image": {
+              "info": "Standarnya adalah gambar produk yang dipilih, disarankan 300 x 300px .jpg"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Produk pelengkap",
+          "settings": {
+            "paragraph": {
+              "content": "Tampilkan produk yang cocok dengan produk saat ini."
+            },
+            "top_separator": {
+              "content": "Garis pemisah atas"
+            },
+            "show_separator_line": {
+              "label": "Tampilkan garis pemisah atas"
+            },
+            "header_title": {
+              "content": "Pengaturan judul"
+            },
+            "heading": {
+              "label": "Judul"
+            },
+            "display_settings": {
+              "content": "Pengaturan tampilan"
+            },
+            "product_list_limit": {
+              "label": "Batas daftar produk"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Pengaturan media",
+          "info": "Konfigurasikan tata letak dan tampilan media."
+        },
+        "enable_sticky_media": {
+          "label": "Aktifkan media tetap di desktop"
+        },
+        "media_layout": {
+          "label": "Tata letak media",
+          "options__1": {
+            "label": "Tumpuk"
+          },
+          "options__2": {
+            "label": "Carousel dengan thumbnail di bawah"
+          },
+          "options__3": {
+            "label": "Carousel dengan thumbnail di kiri"
+          },
+          "options__4": {
+            "label": "Carousel dengan thumbnail di kanan"
+          }
+        },
+        "media_size": {
+          "label": "Ukuran media",
+          "options__1": {
+            "label": "Kecil"
+          },
+          "options__2": {
+            "label": "Sedang"
+          },
+          "options__3": {
+            "label": "Besar"
+          }
+        },
+        "media_position": {
+          "label": "Posisi media",
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Kanan"
+          }
+        },
+        "hide_variants": {
+          "label": "Sembunyikan gambar varian lainnya",
+          "info": "Gunakan atribut alt untuk mengelompokkan gambar berdasarkan varian, memungkinkan Anda menampilkan gambar yang relevan untuk varian yang dipilih dan menyembunyikan yang lain. Untuk detail lebih lanjut, silakan merujuk ke [Halaman Produk](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Aktifkan putar otomatis video"
+        },
+        "enable_video_looping": {
+          "label": "Aktifkan pemutaran video berulang"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Sembunyikan thumbnail di seluler",
+          "info": "Efektif saat tata letak media diatur ke carousel."
+        },
+        "header_tabs": {
+          "content": "Pengaturan tab"
+        },
+        "show_description_tab": {
+          "label": "Tampilkan tab deskripsi produk"
+        },
+        "show_description_icon": {
+          "label": "Tampilkan ikon deskripsi"
+        },
+        "header_others": {
+          "content": "Pengaturan lainnya"
+        },
+        "enable_share": {
+          "label": "Aktifkan berbagi"
+        },
+        "show_category_metafields": {
+          "label": "Tampilkan tabel metafield kategori",
+          "info": "Anda dapat merujuk ke [Metafield Kategori Produk](https://help.shopify.com/manual/custom-data/metafields/category-metafields) untuk panduan tentang cara menambahkan metafield kategori ke produk"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Postingan blog",
+      "settings": {
+        "comments_per_page": {
+          "label": "Komentar per halaman",
+          "info": "Hanya efektif jika komentar diaktifkan"
+        },
+        "aside_position": {
+          "label": "Posisi konten terkait",
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Kanan"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Produk terkait",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Aktifkan rekomendasi otomatis",
+              "info": "Secara otomatis merekomendasikan produk terkait berdasarkan tag artikel"
+            },
+            "products": {
+              "info": "Pengaturan produk rekomendasi manual"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Artikel terkait",
+          "settings": {
+            "paragraph_content": {
+              "content": "Artikel terkait akan menampilkan artikel lain dengan tag yang sama"
+            },
+            "limit": {
+              "label": "Jumlah artikel yang ditampilkan"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Iklan",
+          "settings": {
+            "image": {
+              "info": "Disarankan 480 x 300px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Postingan blog",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Tampilkan filter tag"
+        },
+        "show_tag_count": {
+          "label": "Tampilkan jumlah artikel tag",
+          "info": "Termasuk artikel yang belum diterbitkan"
+        },
+        "header_featured": {
+          "content": "Pengaturan artikel unggulan"
+        },
+        "badge_background_color": {
+          "label": "Warna latar belakang lencana unggulan"
+        },
+        "badge_foreground_color": {
+          "label": "Warna depan lencana unggulan"
+        },
+        "featured_image_right": {
+          "label": "Gambar unggulan di sebelah kanan"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Artikel unggulan"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Keranjang utama"
+    },
+    "main-search": {
+      "name": "Hasil pencarian",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Pengaturan kartu produk"
+        },
+        "paragraph_card_article": {
+          "content": "+ Pengaturan kartu artikel"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Koleksi",
+      "settings": {
+        "show_collection_description": {
+          "label": "Tampilkan deskripsi koleksi"
+        },
+        "background_image": {
+          "label": "Gambar latar belakang khusus"
+        },
+        "header_filter": {
+          "content": "Filter dan pengurutan"
+        },
+        "enable_sorting": {
+          "label": "Aktifkan pengurutan"
+        },
+        "enable_filtering": {
+          "label": "Aktifkan pemfilteran",
+          "info": "Sesuaikan filter dengan aplikasi Pencarian dan Penemuan. [Pelajari lebih lanjut](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Jenis filter",
+          "options__1": {
+            "label": "Horizontal"
+          },
+          "options__2": {
+            "label": "Vertikal"
+          },
+          "options__3": {
+            "label": "Laci"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Pengaturan tata letak vertikal"
+        },
+        "enable_sticky_filter": {
+          "label": "Aktifkan filter tetap"
+        },
+        "vertical_side": {
+          "label": "Posisi filter",
+          "options__1": {
+            "label": "Kiri"
+          },
+          "options__2": {
+            "label": "Kanan"
+          },
+          "info": "Efektif saat jenis filter diatur ke Vertikal."
+        },
+        "default_expand_facets": {
+          "label": "Perluas opsi filter secara default",
+          "info": "Berlaku untuk tata letak filter vertikal",
+          "options__1": {
+            "label": "Tidak ada"
+          },
+          "options__2": {
+            "label": "Perluas yang pertama"
+          },
+          "options__3": {
+            "label": "Perluas semua"
+          }
+        },
+        "header_side_menu": {
+          "content": "Menu samping"
+        },
+        "paragraph_side_menu": {
+          "content": "Efektif di desktop dan selalu ditampilkan di samping"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Iklan",
+          "settings": {
+            "paragraph": {
+              "content": "Iklan akan muncul di akhir kisi produk, terbatas satu per halaman, ditampilkan sesuai urutan penambahan"
+            },
+            "image": {
+              "info": "Disarankan 300 x 400px .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Subkategori",
+          "settings": {
+            "heading": {
+              "info": "Kosongkan untuk menggunakan judul koleksi yang dipilih"
+            },
+            "image": {
+              "info": "Disarankan 100 x 100px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Halaman daftar koleksi",
+      "settings": {
+        "sort": {
+          "label": "Urutkan koleksi berdasarkan:",
+          "options__1": {
+            "label": "Menurut abjad, A-Z"
+          },
+          "options__2": {
+            "label": "Menurut abjad, Z-A"
+          },
+          "options__3": {
+            "label": "Tanggal, baru ke lama"
+          },
+          "options__4": {
+            "label": "Tanggal, lama ke baru"
+          },
+          "options__5": {
+            "label": "Jumlah produk, tinggi ke rendah"
+          },
+          "options__6": {
+            "label": "Jumlah produk, rendah ke tinggi"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Koleksi unggulan",
+          "settings": {
+            "paragraph": "Kategori unggulan tidak dapat diberi halaman"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Halaman"
+    },
+    "main-password": {
+      "name": "Kata sandi utama"
+    },
+    "main-login": {
+      "name": "Masuk",
+      "settings": {
+        "shop_login_button": {
+          "label": "Aktifkan Masuk dengan Shop"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Pesanan"
+    },
+    "main-account": {
+      "name": "Akun"
+    },
+    "main-activate-account": {
+      "name": "Aktivasi akun"
+    },
+    "main-addresses": {
+      "name": "Alamat"
+    },
+    "main-register": {
+      "name": "Pendaftaran"
+    },
+    "main-reset-password": {
+      "name": "Atur ulang kata sandi"
+    }
+  }
+}

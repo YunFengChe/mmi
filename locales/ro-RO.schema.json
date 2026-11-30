@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Aspect",
+      "settings": {
+        "enable_rtl": {
+          "label": "Activează RTL",
+          "info": "Schimbă direcția aspectului de la dreapta la stânga pentru limbi precum araba sau ebraica."
+        },
+        "rtl_languages": {
+          "label": "Limbile acceptă RTL",
+          "info": "Introduceți [codurile de limbă ISO](https://www.loc.gov/standards/iso639-2/php/code_list.php), separate prin virgule. Lăsați necompletat pentru a aplica tuturor limbilor."
+        },
+        "page_width": {
+          "label": "Lățimea paginii"
+        },
+        "enable_page_full_width": {
+          "label": "Activează lățimea completă a paginii",
+          "info": "Când lățimea completă este activată, setările de lățime a paginii nu se vor mai aplica"
+        },
+        "header_style": {
+          "content": "Stilizare"
+        },
+        "small_corner_radius": {
+          "label": "Rază mică a colțului",
+          "info": "Ajustează raza colțului pentru elementele cu colțuri rotunjite mici, fără a afecta elementele complet circulare.",
+          "options__1": {
+            "label": "Mică"
+          },
+          "options__2": {
+            "label": "Medie"
+          },
+          "options__3": {
+            "label": "Mare"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Culori",
+      "settings": {
+        "header_background": {
+          "content": "Fundal"
+        },
+        "background": {
+          "label": "Culoare de fundal"
+        },
+        "background_gradient": {
+          "label": "Culoare de fundal gradient",
+          "info": "Setează o culoare de fundal gradient pentru elemente vizuale mai dinamice."
+        },
+        "header_text": {
+          "content": "Text"
+        },
+        "text": {
+          "label": "Culoare text"
+        },
+        "sale_price": {
+          "label": "Culoare preț de vânzare"
+        },
+        "header_button": {
+          "content": "Buton"
+        },
+        "button": {
+          "label": "Culoare de fundal a butonului principal"
+        },
+        "button_label": {
+          "label": "Culoare etichetă buton principal"
+        },
+        "secondary_button_label": {
+          "label": "Culoare bordură și text buton secundar"
+        },
+        "header_page_scheme": {
+          "content": "Schema de culori a paginii"
+        },
+        "paragraph_page_scheme": {
+          "content": "Configurează schema globală de culori a paginilor site-ului web"
+        },
+        "header_other_colors": {
+          "content": "Alte definiții de culoare"
+        },
+        "color_success": {
+          "label": "Culoare de succes",
+          "info": "Indică o operațiune reușită sau o stare normală"
+        },
+        "color_error": {
+          "label": "Culoare de eroare",
+          "info": "Indică o operațiune eșuată sau un mesaj de eroare"
+        },
+        "color_warning": {
+          "label": "Culoare de avertizare",
+          "info": "Avertizează utilizatorul cu privire la ceva care necesită atenție sau acțiune"
+        }
+      }
+    },
+    "typography": {
+      "name": "Tipografie",
+      "settings": {
+        "font_spacing": {
+          "label": "Spațiere litere font",
+          "options__1": {
+            "label": "Strâns"
+          },
+          "options__2": {
+            "label": "Standard"
+          },
+          "options__3": {
+            "label": "Larg"
+          },
+          "options__4": {
+            "label": "Foarte larg"
+          }
+        },
+        "header_heading": {
+          "content": "Font titlu"
+        },
+        "type_header_font": {
+          "label": "Font",
+          "info": "Selectarea unui font diferit poate afecta viteza magazinului tău. [Află mai multe despre fonturile de sistem.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Font corp"
+        },
+        "type_body_font": {
+          "label": "Font",
+          "info": "Selectarea unui font diferit poate afecta viteza magazinului tău. [Află mai multe despre fonturile de sistem.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Font decorativ"
+        },
+        "type_decorative_font": {
+          "label": "Font",
+          "info": "Fonturile artistice sunt cel mai bine alese în stil script sau non-tradițional pentru a spori creativitatea și unicitatea în design."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Breadcrumb",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Activează breadcrumb"
+        }
+      }
+    },
+    "animations": {
+      "name": "Animații",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Dezvăluie secțiunile la derulare"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Activează încărcarea leneșă a imaginilor"
+        },
+        "lazy_loading_animation": {
+          "label": "Animație de încărcare leneșă",
+          "options__1": {
+            "label": "Pixel"
+          },
+          "options__2": {
+            "label": "Respirație"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Antet secțiune",
+      "settings": {
+        "section_alignment": {
+          "label": "Alinierea conținutului"
+        },
+        "section_title_size": {
+          "label": "Dimensiunea titlului",
+          "options__1": {
+            "label": "Mică"
+          },
+          "options__2": {
+            "label": "Medie"
+          },
+          "options__3": {
+            "label": "Mare"
+          },
+          "options__4": {
+            "label": "Foarte mare"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Titlu cu majuscule"
+        },
+        "section_title_decorative": {
+          "label": "Titlu decorativ"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Afișează linia de jos"
+        },
+        "section_button_arrow": {
+          "label": "Butonul afișează săgeată"
+        }
+      }
+    },
+    "cards": {
+      "name": "Carduri de produs",
+      "settings": {
+        "header_media": {
+          "content": "Setări imagine produs"
+        },
+        "card_media_padding": {
+          "label": "Spațiere imagine",
+          "info": "Potrivit pentru cardurile de produs care afișează conținut înfășurat"
+        },
+        "card_media_background_alpha": {
+          "label": "Opacitatea fundalului",
+          "info": "Setează nivelul de opacitate pentru fundalul imaginilor transparente"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Treci cu mouse-ul pentru a afișa a doua imagine"
+        },
+        "card_hover_effect": {
+          "label": "Animație de tranziție a imaginii",
+          "options__1": {
+            "label": "Estompare"
+          },
+          "options__2": {
+            "label": "Împinge"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Afișează vânzătorul"
+        },
+        "card_truncate_title": {
+          "label": "Limitează lungimea titlului"
+        },
+        "card_enable_quick_add": {
+          "label": "Activează butonul de adăugare rapidă"
+        },
+        "card_quick_add_icon": {
+          "label": "Pictogramă de adăugare rapidă",
+          "options__1": {
+            "label": "Ochi"
+          },
+          "options__2": {
+            "label": "Geantă"
+          },
+          "options__3": {
+            "label": "Coș"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Setări pentru mostră de culoare/imagine"
+        },
+        "card_enable_color_swatch": {
+          "label": "Activează mostra de culoare/imagine"
+        },
+        "card_color_swatch_type": {
+          "label": "Tipul de previzualizare a mostrei",
+          "options__1": {
+            "label": "Imagine variantă"
+          },
+          "options__2": {
+            "label": "Culoare"
+          }
+        },
+        "header_card_rating": {
+          "content": "Setări pentru evaluarea produsului"
+        },
+        "card_show_rating": {
+          "label": "Afișează evaluarea produsului"
+        },
+        "card_star_size": {
+          "label": "Dimensiunea stelei",
+          "options": {
+            "small": "Mică",
+            "medium": "Medie",
+            "large": "Mare"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Afișează scorul"
+        },
+        "enable_rating_preview": {
+          "label": "Activează modul de previzualizare",
+          "info": "Afișează date simulate de evaluare"
+        }
+      }
+    },
+    "badge": {
+      "name": "Insigne",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Setări pentru insigna de vânzare"
+        },
+        "enable_sale_badge": {
+          "label": "Activează insigna de vânzare"
+        },
+        "sale_badge_type": {
+          "label": "Tipul insignei de vânzare",
+          "options__1": {
+            "label": "Text"
+          },
+          "options__2": {
+            "label": "Sumă"
+          },
+          "options__3": {
+            "label": "Procentaj"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Setări pentru insigna de cadou"
+        },
+        "enable_gift_badge": {
+          "label": "Activează insigna de cadou"
+        },
+        "header_new_badge": {
+          "content": "Setări pentru insigna nou"
+        },
+        "enable_new_badge": {
+          "label": "Activează insigna nou"
+        },
+        "new_label_basis": {
+          "label": "Baza etichetei nou",
+          "options__1": {
+            "label": "Zile de publicare"
+          },
+          "options__2": {
+            "label": "Etichetă"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Etichetă insignă nou",
+          "info": "Efectiv atunci când baza etichetei nou este setată la „Etichetă”"
+        },
+        "new_product_days": {
+          "label": "Zile produs nou",
+          "info": "Setează numărul de zile după care un produs este considerat nou. Efectiv atunci când baza etichetei nou este setată la „Zile de publicare”. Produsele publicate în acest interval de timp vor fi marcate ca „Nou”",
+          "options__1": {
+            "label": "7 zile"
+          },
+          "options__2": {
+            "label": "14 zile"
+          },
+          "options__3": {
+            "label": "30 de zile"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Setări pentru insigna de precomandă"
+        },
+        "enable_preorder_badge": {
+          "label": "Activează insigna de precomandă",
+          "info": "Când insigna de precomandă este activată, pagina produsului va afișa și butonul de precomandă (dacă produsul îndeplinește condițiile de precomandă)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Setări pentru insigna ediție limitată"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Activează insigna ediție limitată"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Etichetă produs ediție limitată",
+          "info": "Specifică eticheta produsului pentru a afișa insigna ediției limitate"
+        },
+        "header_custom_badge": {
+          "content": "Setări insignă personalizată"
+        },
+        "paragraph_custom_badge": {
+          "content": "Adaugă etichete produselor în formatul _badge_name"
+        },
+        "enable_custom_badge": {
+          "label": "Activează insigna personalizată"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Rețele sociale",
+      "settings": {
+        "header_share": {
+          "content": "Setări de partajare socială"
+        },
+        "enable_share_facebook": {
+          "label": "Activează partajarea pe Facebook"
+        },
+        "enable_share_twitter": {
+          "label": "Activează partajarea pe Twitter"
+        },
+        "enable_share_pinterest": {
+          "label": "Activează partajarea pe Pinterest"
+        },
+        "enable_share_linkedin": {
+          "label": "Activează partajarea pe Linkedin"
+        },
+        "header_socials": {
+          "content": "Conturile mele de socializare"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Comportament căutare",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Activează sugestiile de căutare"
+        },
+        "search_popular_keywords": {
+          "label": "Cuvinte cheie populare de căutare",
+          "info": "Separați mai multe cuvinte cheie cu o virgulă"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Format valută",
+      "settings": {
+        "content": "Coduri valutare",
+        "paragraph": "Prețurile din coș și de la finalizarea comenzii afișează întotdeauna codurile valutare. Exemplu: 1,00 USD USD.",
+        "currency_code_enabled": {
+          "label": "Afișează codurile valutare"
+        }
+      }
+    },
+    "cart": {
+      "name": "Setări coș",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Stil balon",
+          "options__1": {
+            "label": "Coș"
+          },
+          "options__2": {
+            "label": "Cadru"
+          },
+          "options__3": {
+            "label": "Text"
+          },
+          "options__4": {
+            "label": "Geantă"
+          }
+        },
+        "cart_type": {
+          "label": "Tip coș",
+          "drawer": {
+            "label": "Sertar"
+          },
+          "page": {
+            "label": "Pagină"
+          }
+        },
+        "show_vendor": {
+          "label": "Afișează vânzătorul"
+        },
+        "show_cart_note": {
+          "label": "Activează nota de coș"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Produs pentru ambalare cadou",
+          "info": "Adăugați un produs pentru a oferi o opțiune de ambalare cadou pe pagina coșului"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Afișează estimarea de livrare"
+        },
+        "enable_cart_apply_code": {
+          "label": "Activează aplicarea codului de reducere"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Bara de progres pentru transport gratuit"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Activează bara de progres pentru transport gratuit"
+        },
+        "paragraph_no_free": {
+          "content": "+ Transport gratuit nu este atins"
+        },
+        "paragraph_free": {
+          "content": "+ Transport gratuit atins"
+        },
+        "shipping_text_color": {
+          "label": "Culoare text bară"
+        },
+        "shipping_bar_color": {
+          "label": "Culoare fundal bară"
+        },
+        "free_shipping_threshold": {
+          "label": "Prag transport gratuit",
+          "info": "Introduceți o sumă întreagă în moneda implicită a magazinului; se convertește automat pentru alte valute."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Activează efectul de sărbătoare cu confetti",
+          "info": "Efectul de sărbătoare cu confetti va fi declanșat când coșul atinge suma pentru transport gratuit"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Imagine favicon",
+          "info": "Va fi redimensionată la 32 x 32px"
+        }
+      }
+    },
+    "others": {
+      "name": "Altele",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Activează efectul de intermitență a titlului",
+          "info": "Comută titlul filei browserului când pagina este inactivă pentru a atrage atenția"
+        },
+        "enable_festival_effect": {
+          "label": "Activează efectul de festival"
+        },
+        "festival": {
+          "label": "Festival",
+          "options__1": {
+            "label": "Crăciun"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Activează suprapunerea antetului"
+        },
+        "header_overlay_position": {
+          "label": "Poziția suprapunerii antetului",
+          "options__1": {
+            "label": "Sus"
+          },
+          "options__2": {
+            "label": "Jos"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Activează suprapunerea logo-ului"
+        },
+        "enable_christmas_snow": {
+          "label": "Activează zăpada de Crăciun"
+        },
+        "christmas_snow_duration": {
+          "label": "Durata zăpezii"
+        },
+        "enable_footer_overlay": {
+          "label": "Activează suprapunerea subsolului"
+        },
+        "cursor_style": {
+          "label": "Stil cursor",
+          "options__1": {
+            "label": "Implicit"
+          },
+          "options__2": {
+            "label": "Ciorap de Crăciun"
+          },
+          "options__3": {
+            "label": "Căciulă de Moș Crăciun"
+          },
+          "options__4": {
+            "label": "Fulgi de zăpadă"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Afișare produs",
+        "media-layout": "Media și aspect",
+        "content-info": "Conținut și informații",
+        "forms-interaction": "Formulare și interacțiune",
+        "navigation-search": "Navigare și căutare",
+        "functional-widgets": "Widget-uri funcționale",
+        "team-social-proof": "Echipă și dovadă socială",
+        "custom-advanced": "Personalizare și avansat"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Activează lățimea completă"
+        },
+        "grid": {
+          "header_content": "Setări grilă",
+          "paragraph_content": "+ Setări grilă",
+          "label": "Grilă"
+        },
+        "list": {
+          "header_content": "Setări listă",
+          "paragraph_content": "+ Setări listă",
+          "label": "Listă"
+        },
+        "slider": {
+          "header_content": "Setări glisor",
+          "paragraph_content": "+ Setări glisor",
+          "label": "Glisor"
+        },
+        "scroll": {
+          "header_content": "Setări derulare",
+          "paragraph_content": "+ Setări derulare",
+          "label": "Derulare"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Efectiv pe desktop"
+        },
+        "show": {
+          "label": "Afișează pe desktop"
+        }
+      },
+      "mobile": {
+        "header_content": "Setări mobile",
+        "hide": {
+          "label": "Ascunde pe mobil"
+        },
+        "show": {
+          "label": "Afișează pe mobil"
+        },
+        "effect": {
+          "info": "Efectiv pe mobil"
+        },
+        "disable_animation_effect": {
+          "label": "Dezactivează animația pe mobil"
+        }
+      },
+      "animation": {
+        "content": "Animații",
+        "image_behavior": {
+          "label": "Comportament imagine",
+          "options__1": {
+            "label": "Niciunul"
+          },
+          "options__2": {
+            "label": "Mișcare ambientală"
+          },
+          "options__3": {
+            "label": "Poziție fundal fixă"
+          },
+          "options__4": {
+            "label": "Zoom la derulare"
+          },
+          "options__5": {
+            "label": "Derulare paralaxă"
+          },
+          "info": "Efectele de zoom și paralaxă sunt dezactivate pe mobil pentru a îmbunătăți performanța."
+        }
+      },
+      "padding": {
+        "header_content": "Spațiere secțiune",
+        "padding_top": {
+          "label": "Spațiere sus"
+        },
+        "padding_bottom": {
+          "label": "Spațiere jos"
+        }
+      },
+      "margin": {
+        "header_content": "Margine secțiune",
+        "margin_top": {
+          "label": "Margine sus"
+        },
+        "margin_bottom": {
+          "label": "Margine jos"
+        }
+      },
+      "spacing": "Spațiere",
+      "colors": {
+        "header_content": "Setări culoare",
+        "scheme": {
+          "label": "Schema de culori"
+        },
+        "foreground": {
+          "label": "Culoare prim-plan"
+        },
+        "background": {
+          "label": "Culoare fundal"
+        },
+        "enable_custom_color": {
+          "label": "Activează culoarea personalizată"
+        },
+        "custom_color": {
+          "label": "Culoare personalizată"
+        }
+      },
+      "position": {
+        "label": "Poziție",
+        "options__1": {
+          "label": "Stânga sus"
+        },
+        "options__2": {
+          "label": "Centru sus"
+        },
+        "options__3": {
+          "label": "Dreapta sus"
+        },
+        "options__4": {
+          "label": "Stânga mijloc"
+        },
+        "options__5": {
+          "label": "Centru mijloc"
+        },
+        "options__6": {
+          "label": "Dreapta mijloc"
+        },
+        "options__7": {
+          "label": "Stânga jos"
+        },
+        "options__8": {
+          "label": "Centru jos"
+        },
+        "options__9": {
+          "label": "Dreapta jos"
+        }
+      },
+      "text-alignment": {
+        "label": "Alinierea conținutului"
+      },
+      "text-content": {
+        "header_content": "Titlu și descriere",
+        "caption": {
+          "label": "Subtitlu"
+        },
+        "heading": {
+          "label": "Titlu",
+          "decorative": {
+            "label": "Titlu decorativ"
+          },
+          "hollow": {
+            "label": "Font conturat"
+          },
+          "size": {
+            "label": "Dimensiunea titlului",
+            "options__1": {
+              "label": "Mic"
+            },
+            "options__2": {
+              "label": "Mediu"
+            },
+            "options__3": {
+              "label": "Mare"
+            },
+            "options__4": {
+              "label": "Foarte mare"
+            }
+          },
+          "uppercase": {
+            "label": "Titlu cu majuscule"
+          },
+          "color": {
+            "label": "Culoarea titlului"
+          }
+        },
+        "description": {
+          "label": "Descriere"
+        },
+        "effect": {
+          "label": "Efect text",
+          "options__1": {
+            "label": "Niciunul"
+          },
+          "options__2": {
+            "label": "Umbră"
+          },
+          "options__3": {
+            "label": "Fundal"
+          }
+        },
+        "limit_description_height": {
+          "label": "Limitează înălțimea descrierii"
+        }
+      },
+      "content": {
+        "header_content": "Setări conținut",
+        "content_width": {
+          "label": "Lățimea conținutului",
+          "options__1": {
+            "label": "Îngust"
+          },
+          "options__2": {
+            "label": "Normal"
+          },
+          "options__3": {
+            "label": "Lat"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Setări card",
+        "card_size": {
+          "label": "Dimensiunea cardului",
+          "options_1": {
+            "label": "Mic"
+          },
+          "options_2": {
+            "label": "Mediu"
+          },
+          "options_3": {
+            "label": "Mare"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Afișează învelișul cardului"
+        },
+        "card_wrapper_scheme": {
+          "label": "Schema de culori a învelișului"
+        }
+      },
+      "columns": {
+        "label": "Număr de coloane",
+        "options__1": {
+          "label": "1 coloană"
+        },
+        "options__2": {
+          "label": "2 coloane"
+        },
+        "options__3": {
+          "label": "3 coloane"
+        },
+        "options__4": {
+          "label": "4 coloane"
+        }
+      },
+      "banner": {
+        "header_content": "Setări banner",
+        "top_content": "Setări banner superior",
+        "height": {
+          "label": "Înălțimea bannerului",
+          "options__1": {
+            "label": "Mic",
+            "info": "Se recomandă .jpg de 1800 x 600px"
+          },
+          "options__2": {
+            "label": "Mediu",
+            "info": "Se recomandă .jpg de 1800 x 800px"
+          },
+          "options__3": {
+            "label": "Mare",
+            "info": "Se recomandă .jpg de 1800 x 1000px"
+          },
+          "options__4": {
+            "label": "Adaptează"
+          },
+          "options__5": {
+            "label": "Îngust",
+            "info": "Se recomandă .jpg de 1800 x 300px"
+          }
+        },
+        "height_mobile": {
+          "info": "Se recomandă .jpg de 640 x 960px"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Afișează breadcrumb"
+        }
+      },
+      "icon": {
+        "label": "Pictogramă",
+        "groups": {
+          "shop": "Magazin",
+          "shipping": "Livrare",
+          "order": "Comandă",
+          "communication": "Comunicare",
+          "tech": "Tehnologie",
+          "food_drink": "Mâncare și băutură",
+          "clothing": "Îmbrăcăminte",
+          "sports": "Sporturi",
+          "others": "Altele"
+        },
+        "options__1": {
+          "label": "Niciuna"
+        },
+        "options__2": {
+          "label": "Coș"
+        },
+        "options__3": {
+          "label": "Dorințe"
+        },
+        "options__4": {
+          "label": "Reducere"
+        },
+        "options__5": {
+          "label": "Nou"
+        },
+        "options__6": {
+          "label": "Popular"
+        },
+        "options__7": {
+          "label": "Cadou"
+        },
+        "options__8": {
+          "label": "Camion"
+        },
+        "options__9": {
+          "label": "Avion"
+        },
+        "options__10": {
+          "label": "Vapor"
+        },
+        "options__11": {
+          "label": "Urmărire"
+        },
+        "options__12": {
+          "label": "Returnare"
+        },
+        "options__13": {
+          "label": "Rambursare"
+        },
+        "options__14": {
+          "label": "Securitate"
+        },
+        "options__15": {
+          "label": "Card"
+        },
+        "options__16": {
+          "label": "Bani"
+        },
+        "options__17": {
+          "label": "Telefon"
+        },
+        "options__18": {
+          "label": "E-mail"
+        },
+        "options__19": {
+          "label": "Chat"
+        },
+        "options__20": {
+          "label": "24H"
+        },
+        "options__21": {
+          "label": "Serviciu"
+        },
+        "options__22": {
+          "label": "Întrebare"
+        },
+        "options__23": {
+          "label": "Trimite"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Cameră"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Imprimare"
+        },
+        "options__30": {
+          "label": "Scanare"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Măr"
+        },
+        "options__33": {
+          "label": "Morcov"
+        },
+        "options__34": {
+          "label": "Lămâie"
+        },
+        "options__35": {
+          "label": "Burger"
+        },
+        "options__36": {
+          "label": "Tort"
+        },
+        "options__37": {
+          "label": "Cafea"
+        },
+        "options__38": {
+          "label": "Lapte"
+        },
+        "options__39": {
+          "label": "Bere"
+        },
+        "options__40": {
+          "label": "Înghețată"
+        },
+        "options__41": {
+          "label": "Furculiță și lingură"
+        },
+        "options__42": {
+          "label": "Diamant"
+        },
+        "options__43": {
+          "label": "Ceas"
+        },
+        "options__44": {
+          "label": "Rigla"
+        },
+        "options__45": {
+          "label": "Ochi"
+        },
+        "options__46": {
+          "label": "Clopot"
+        },
+        "options__47": {
+          "label": "Lumină"
+        },
+        "options__48": {
+          "label": "Baterie"
+        },
+        "options__49": {
+          "label": "Stea"
+        },
+        "options__50": {
+          "label": "Carte"
+        },
+        "options__51": {
+          "label": "Rochie"
+        },
+        "options__52": {
+          "label": "Pantaloni"
+        },
+        "options__53": {
+          "label": "Pantof"
+        },
+        "options__54": {
+          "label": "Pălărie"
+        },
+        "options__55": {
+          "label": "Fustă"
+        },
+        "options__56": {
+          "label": "Topuri"
+        },
+        "options__57": {
+          "label": "Pantaloni scurți"
+        },
+        "options__58": {
+          "label": "Șosete"
+        },
+        "options__59": {
+          "label": "Geantă"
+        },
+        "options__60": {
+          "label": "Alergare"
+        },
+        "options__61": {
+          "label": "Haltere"
+        },
+        "options__62": {
+          "label": "Înot"
+        },
+        "options__63": {
+          "label": "Ciclism"
+        },
+        "options__64": {
+          "label": "Yoga"
+        },
+        "options__65": {
+          "label": "Schi"
+        },
+        "options__66": {
+          "label": "Calendar"
+        }
+      },
+      "media": {
+        "header_content": "Setări media",
+        "media_fit": {
+          "label": "Potrivire media",
+          "options__1": {
+            "label": "Acoperire"
+          },
+          "options__2": {
+            "label": "Conține"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Setări imagine",
+        "image_picker": {
+          "label": "Selectează imaginea"
+        },
+        "show_image": {
+          "label": "Afișează imaginea"
+        },
+        "show_background_image": {
+          "label": "Afișează imaginea de fundal"
+        },
+        "background_image_picker": {
+          "label": "Imagine de fundal"
+        },
+        "image_fixed": {
+          "label": "Poziție fixă a imaginii"
+        },
+        "image_opacity": {
+          "label": "Opacitatea imaginii"
+        },
+        "image_blur": {
+          "label": "Estompare imagine"
+        },
+        "image_overlay_opacity": {
+          "label": "Opacitatea suprapunerii imaginii"
+        },
+        "image_width": {
+          "label": "Lățimea imaginii",
+          "options__1": {
+            "label": "Mică"
+          },
+          "options__2": {
+            "label": "Medie"
+          },
+          "options__3": {
+            "label": "Mare"
+          }
+        },
+        "image_height": {
+          "label": "Înălțimea imaginii",
+          "options__1": {
+            "label": "Mică"
+          },
+          "options__2": {
+            "label": "Medie"
+          },
+          "options__3": {
+            "label": "Mare"
+          },
+          "options__4": {
+            "label": "Adaptează"
+          }
+        },
+        "image_ratio": {
+          "label": "Raportul imaginii",
+          "options__1": {
+            "label": "Pătrat (1:1)"
+          },
+          "options__2": {
+            "label": "Portret (4:5)"
+          },
+          "options__3": {
+            "label": "Peisaj (8:5)"
+          },
+          "options__4": {
+            "label": "Panoramic (16:9)"
+          },
+          "options__5": {
+            "label": "Îngust (20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Setări video",
+        "video": {
+          "label": "Video",
+          "info": "Recomandăm încărcarea de videoclipuri scurte de 10-15 secunde pentru a optimiza viteza de încărcare și experiența."
+        },
+        "video_url": {
+          "label": "Încorporează adresa URL a videoclipului",
+          "info": "Utilizați o adresă URL YouTube sau Vimeo"
+        },
+        "enable_controls": {
+          "label": "Activează comenzile video"
+        },
+        "enable_autoload": {
+          "label": "Activează încărcarea automată a videoclipului",
+          "info": "Luați în considerare dezactivarea pentru a îmbunătăți SEO atunci când videoclipul se află în zona principală a primului ecran."
+        },
+        "enable_looping": {
+          "label": "Activează buclarea video"
+        },
+        "cover_image": {
+          "label": "Imagine de copertă"
+        },
+        "video_overlay_opacity": {
+          "label": "Opacitatea suprapunerii video"
+        },
+        "video_width": {
+          "label": "Lățimea video"
+        },
+        "video_height": {
+          "label": "Înălțimea video"
+        }
+      },
+      "seo": {
+        "header_content": "Optimizare SEO",
+        "seo_title": {
+          "label": "Titlul secțiunii",
+          "info": "Ajută dispozitivele să descrie această secțiune, îmbunătățind scorurile SEO"
+        },
+        "if_as_main_area": {
+          "label": "Ca zonă principală pe primul ecran",
+          "info": "Dacă este setată ca zonă principală deasupra liniei de pliere, va fi optimizată pentru a îmbunătăți scorul SEO. Aflați mai multe despre [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Selectați colecția de produse"
+      },
+      "url": {
+        "label": "Selectați linkul"
+      },
+      "link-list": {
+        "label": "Meniu"
+      },
+      "social-list": {
+        "header_content": "Setări sociale",
+        "show_social": {
+          "label": "Afișați rețelele sociale"
+        },
+        "social_style": {
+          "label": "Stil social",
+          "options__1": {
+            "label": "Pictogramă"
+          },
+          "options__2": {
+            "label": "Bordură"
+          },
+          "options__3": {
+            "label": "Înfășurare"
+          }
+        },
+        "social_type": {
+          "label": "Tip social"
+        }
+      },
+      "product-list": {
+        "label": "Selectați lista de produse"
+      },
+      "product": {
+        "label": "Selectați produsul"
+      },
+      "article": {
+        "label": "Selectați articolul"
+      },
+      "blog": {
+        "label": "Selectați blogul"
+      },
+      "slider": {
+        "header_content": "Setări glisor",
+        "paragraph_content": "+ Setări glisor",
+        "enable_desktop_slider": {
+          "label": "Activați glisorul pe desktop"
+        },
+        "enable_mobile_slider": {
+          "label": "Activați glisorul pe mobil"
+        },
+        "enable_slider_overlay": {
+          "label": "Activați suprapunerea glisorului"
+        },
+        "auto_rotate": {
+          "label": "Activați redarea automată"
+        },
+        "change_slides_speed": {
+          "label": "Interval redare automată"
+        },
+        "show_nav_buttons": {
+          "label": "Afișați butoanele de navigare"
+        },
+        "nav_button_style": {
+          "label": "Stil buton de navigare",
+          "options__1": {
+            "label": "Simplu"
+          },
+          "options__2": {
+            "label": "Bordură"
+          },
+          "options__3": {
+            "label": "Solid"
+          },
+          "options__4": {
+            "label": "Plutitor"
+          }
+        },
+        "show_page_dots": {
+          "label": "Afișați punctele de paginare"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Stil de paginare",
+          "options__1": {
+            "label": "Paginator"
+          },
+          "options__2": {
+            "label": "Încarcă mai multe"
+          },
+          "options__3": {
+            "label": "Încărcare infinită"
+          }
+        },
+        "items_per_page": {
+          "label": "Articole pe pagină"
+        }
+      },
+      "button": {
+        "header_content": "Setări buton",
+        "header_primary_content": "Buton principal",
+        "header_secondary_content": "Buton secundar",
+        "show_button": {
+          "label": "Afișați butonul"
+        },
+        "button_label": {
+          "label": "Etichetă buton",
+          "info": "Lăsați necompletat pentru a ascunde butonul"
+        },
+        "button_link": {
+          "label": "Link buton"
+        },
+        "button_style": {
+          "label": "Stil buton",
+          "options__1": {
+            "label": "Principal"
+          },
+          "options__2": {
+            "label": "Secundar"
+          }
+        },
+        "button_arrow": {
+          "label": "Butonul afișează săgeată"
+        }
+      },
+      "newsletter": {
+        "header_content": "Newsletter",
+        "show_newsletter": {
+          "label": "Afișați newsletterul",
+          "info": "Fiecare înscriere va crea un client în magazinul dvs."
+        },
+        "input_style": {
+          "label": "Stil de introducere",
+          "options__1": {
+            "label": "Normal"
+          },
+          "options__2": {
+            "label": "Linie"
+          },
+          "options__3": {
+            "label": "Separat"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Autor",
+        "name": {
+          "label": "Numele autorului"
+        },
+        "avatar": {
+          "label": "Avatarul autorului"
+        },
+        "show_verified": {
+          "label": "Afișați verificarea"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Cod de reducere"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Extindere implicită"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Afișați produsele recomandate"
+        },
+        "type": {
+          "label": "Metoda de recomandare",
+          "info": "Recomandările inteligente vor sugera automat produse conexe pe baza istoricului recent de navigare",
+          "options__1": {
+            "label": "Inteligent"
+          },
+          "options__2": {
+            "label": "Manual"
+          }
+        },
+        "header_auto": {
+          "content": "Setări de recomandare inteligentă"
+        },
+        "paragraph_auto": {
+          "content": "+ Setări de recomandare inteligentă"
+        },
+        "auto_limit": {
+          "label": "Numărul maxim de produse de afișat"
+        },
+        "header_manual": {
+          "content": "Setări de recomandare manuală"
+        },
+        "paragraph_manual": {
+          "content": "+ Setări de recomandare manuală"
+        }
+      }
+    },
+    "apps": {
+      "name": "Aplicații",
+      "settings": {
+        "include_margins": {
+          "label": "Faceți marginile secțiunii la fel ca tema"
+        }
+      },
+      "presets": {
+        "name": "Aplicații"
+      }
+    },
+    "breadcrumb": {
+      "name": "Breadcrumb"
+    },
+    "announcement-bar": {
+      "name": "Bară de anunțuri",
+      "settings": {
+        "social_media": {
+          "content": "Rețele sociale"
+        },
+        "show_social": {
+          "label": "Afișați rețelele sociale"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Anunț",
+          "settings": {
+            "content": {
+              "label": "Anunț"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        },
+        "link": {
+          "name": "Link rapid",
+          "settings": {
+            "text": {
+              "label": "Text"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Bară de anunțuri"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Derulare continuă",
+      "settings": {
+        "direction": {
+          "label": "Direcția de derulare",
+          "options__1": {
+            "label": "Spre stânga"
+          },
+          "options__2": {
+            "label": "Spre dreapta"
+          }
+        },
+        "gap": {
+          "label": "Spațierea celulelor"
+        },
+        "speed": {
+          "label": "Viteză",
+          "info": "Distanța parcursă pe secundă, în px"
+        },
+        "display_border_blur": {
+          "label": "Afișați estomparea bordurii"
+        },
+        "enable_scroll_synergy": {
+          "label": "Activați sinergia de derulare"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Text",
+          "settings": {
+            "content": {
+              "label": "Conținut"
+            },
+            "font_size": {
+              "label": "Dimensiunea fontului"
+            },
+            "font_weight": {
+              "label": "Grosimea fontului",
+              "options__1": {
+                "label": "Subțire"
+              },
+              "options__2": {
+                "label": "Ușor"
+              },
+              "options__3": {
+                "label": "Normal"
+              },
+              "options__4": {
+                "label": "Îngroșat"
+              },
+              "options__5": {
+                "label": "Negru"
+              },
+              "info": "Opțiunile de grosime a fontului depind de familia de fonturi aleasă; unele acceptă mai puține grosimi"
+            },
+            "header_custom_color": {
+              "content": "Setări de culoare personalizate"
+            }
+          }
+        },
+        "icon": {
+          "name": "Pictogramă",
+          "settings": {
+            "icon_size": {
+              "label": "Dimensiunea pictogramei"
+            },
+            "header_custom_color": {
+              "content": "Setări de culoare personalizate"
+            }
+          }
+        },
+        "image": {
+          "name": "Imagine",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 100 x 100px .jpg"
+            },
+            "image_size": {
+              "label": "Dimensiunea imaginii"
+            },
+            "image_rotate": {
+              "label": "Unghiul de rotație al imaginii"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Distanțier",
+          "settings": {
+            "width": {
+              "label": "Lățimea distanțierului"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Derulare continuă"
+      }
+    },
+    "countdown": {
+      "name": "Numărătoare inversă",
+      "settings": {
+        "show": {
+          "label": "Afișați numărătoarea inversă"
+        },
+        "simple_style": {
+          "label": "Activați stilul simplu"
+        },
+        "countdown_header": {
+          "content": "Setări numărătoare inversă"
+        },
+        "end_time": {
+          "label": "Ora de încheiere",
+          "info": "Formatul orei de încheiere: aaaa-ll-zz oo:mm, de ex., 2024-05-01 12:25, utilizează setările fusului orar al magazinului, [Modificați fusul orar al magazinului](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Mesaj după încheiere"
+        },
+        "hide_when_end": {
+          "label": "Ascundeți numărătoarea inversă după încheiere"
+        },
+        "timer_background_color": {
+          "label": "Culoarea de fundal a cronometrului"
+        },
+        "timer_foreground_color": {
+          "label": "Culoarea textului cronometrului"
+        }
+      },
+      "presets": {
+        "name": "Numărătoare inversă"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Miniaturi colecție",
+      "settings": {
+        "style": {
+          "label": "Stil aspect",
+          "options__1": {
+            "label": "Orizontal"
+          },
+          "options__2": {
+            "label": "Vertical"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Adaptează pentru imagine transparentă",
+          "info": "Dacă imaginea colecției are un fundal transparent, se recomandă activarea acestei opțiuni pentru o afișare optimă."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Colecție",
+          "settings": {
+            "heading": {
+              "info": "Lăsați necompletat pentru a utiliza titlul colecției selectate"
+            },
+            "image": {
+              "info": "200 x 200px .jpg recomandat"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Miniaturi colecție"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Imagine banner îngust",
+      "settings": {
+        "image_mobile": {
+          "info": "640 x 150px .jpg recomandat"
+        }
+      },
+      "presets": {
+        "name": "Imagine banner îngust"
+      }
+    },
+    "drawer": {
+      "name": "Sertar lateral"
+    },
+    "cart-drawer": {
+      "name": "Sertar coș de cumpărături",
+      "settings": {
+        "paragraph": {
+          "content": "Pentru a afișa sertarul coșului de cumpărături, vă rugăm să accesați [Setări șablon](/editor?context=theme&category=cart) și să selectați „Sertar” ca tip de coș în setările coșului."
+        },
+        "header_empty": {
+          "content": "Setări coș gol"
+        },
+        "header_not_empty": {
+          "content": "Setări coș nevid"
+        },
+        "show_complementary_products": {
+          "label": "Afișează produse complementare",
+          "info": "Afișează produse asociate cu cel mai recent articol adăugat în coș. Adăugați mai întâi produse complementare la articole"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Regional și limbă",
+      "settings": {
+        "show_filter": {
+          "label": "Afișează căutarea"
+        },
+        "show_regions": {
+          "label": "Afișează regiunile"
+        },
+        "show_languages": {
+          "label": "Afișează limbile"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Sertar căutare"
+    },
+    "quick-add-drawer": {
+      "name": "Sertar cumpărare rapidă",
+      "settings": {
+        "product": {
+          "label": "Previzualizare produs",
+          "info": "Vă rugăm să rețineți că previzualizarea produsului este doar pentru testarea aspectului și a stilului"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Tabel comparare produse",
+      "settings": {
+        "header_content": {
+          "content": "Setări tabel"
+        },
+        "show_variant_options": {
+          "label": "Afișează opțiunile de variantă",
+          "info": "Controlează dacă se afișează atributele variantei de produs (cum ar fi culoarea, dimensiunea etc.) în tabelul de comparație"
+        },
+        "show_weight": {
+          "label": "Afișează greutatea produsului"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Metafield categorie",
+          "settings": {
+            "key": {
+              "label": "Cheie atribut"
+            },
+            "label": {
+              "label": "Etichetă atribut",
+              "info": "Valoare etichetă personalizabilă"
+            },
+            "paragraph__1": {
+              "content": "Valoarea cheie a metafieldurilor poate fi setată și vizualizată prin zona „Setări” > „Metafielduri” din panoul de administrare Shopify. Pentru mai multe detalii, vă rugăm să consultați [Metafielduri personalizate](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Metafieldurile de categorie sunt metafielduri încorporate Shopify cu spațiul de nume „shopify”. Pentru mai multe detalii, vă rugăm să consultați [Metafielduri categorie](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Metafield personalizat",
+          "settings": {
+            "key": {
+              "label": "Cheie atribut"
+            },
+            "label": {
+              "label": "Etichetă atribut"
+            },
+            "paragraph": {
+              "content": "Valoarea cheie a meta-câmpurilor poate fi setată și vizualizată prin zona „Setări” > „Meta-câmpuri” din panoul de administrare Shopify. Pentru mai multe detalii, vă rugăm să consultați [Meta-câmpuri personalizate](https://help.shopify.com/en/manual/custom-data/metafields). Tipurile de valori acceptate includ Dată, Bani, Greutate, Dată și oră, Evaluare, Culoare, Text pe o singură linie, Număr întreg, Zecimal, Dimensiune și Volum. Lista de valori nu este acceptată."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tabel comparativ de produse"
+      }
+    },
+    "testimonial": {
+      "name": "Mărturii",
+      "settings": {
+        "paragraph": {
+          "content": "Adăugați suficiente blocuri pentru a activa derularea"
+        },
+        "direction": {
+          "label": "Direcția de derulare",
+          "options__1": {
+            "label": "La fel"
+          },
+          "options__2": {
+            "label": "Opusă"
+          }
+        },
+        "speed": {
+          "label": "Viteză",
+          "info": "Distanța parcursă pe secundă, în px"
+        },
+        "star_color": {
+          "label": "Culoarea stelei"
+        },
+        "enlarge_first_letter": {
+          "label": "Măriți prima literă"
+        },
+        "image": {
+          "info": "800 x 600px .jpg recomandat"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Recenzie client",
+          "settings": {
+            "rating": {
+              "label": "Evaluare"
+            },
+            "content": {
+              "label": "Conținutul recenziei"
+            },
+            "author_avatar": {
+              "info": "50 x 50px .jpg recomandat"
+            }
+          }
+        },
+        "image": {
+          "name": "Imagine",
+          "settings": {
+            "image": {
+              "info": "400 x 300px .jpg recomandat"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Mărturii"
+      }
+    },
+    "custom-section-header": {
+      "name": "Antet secțiune personalizat",
+      "settings": {
+        "header_header": {
+          "content": "Setări antet secțiune"
+        },
+        "show_section_header": {
+          "label": "Afișați antetul secțiunii"
+        },
+        "water_text": {
+          "label": "Text filigran de fundal"
+        },
+        "show_title_bottom_line": {
+          "label": "Afișați linia de jos"
+        }
+      },
+      "presets": {
+        "name": "Antet secțiune personalizat"
+      }
+    },
+    "custom-liquid": {
+      "name": "Liquid personalizat",
+      "settings": {
+        "custom_liquid": {
+          "label": "Cod Liquid",
+          "info": "Adăugați fragmente de aplicații sau alt cod pentru a crea personalizări avansate. [Aflați mai multe](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Liquid personalizat"
+      }
+    },
+    "contact-form": {
+      "name": "Formular de contact",
+      "settings": {
+        "heading": {
+          "label": "Titlul formularului"
+        },
+        "description": {
+          "label": "Descrierea formularului"
+        },
+        "show_form_phone": {
+          "label": "Afișați câmpul număr de telefon"
+        },
+        "form_first": {
+          "label": "Formularul este primul"
+        },
+        "header_more": {
+          "content": "Mai multe informații de contact"
+        },
+        "show_more_contact": {
+          "label": "Afișați mai multe informații de contact"
+        },
+        "more_address": {
+          "label": "Adresa de contact"
+        },
+        "more_phone": {
+          "label": "Numărul de telefon de contact"
+        },
+        "more_email": {
+          "label": "E-mail de contact"
+        },
+        "more_business_hours": {
+          "label": "Program de lucru"
+        }
+      },
+      "presets": {
+        "name": "Formular de contact"
+      }
+    },
+    "popup": {
+      "name": "Alertă pop-up"
+    },
+    "popup-newsletter": {
+      "name": "Pop-up eveniment",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Dezactivați pentru utilizatorii conectați",
+          "info": "Nu se aplică atunci când tema este în modul de editare."
+        },
+        "delay": {
+          "label": "Timp de întârziere",
+          "info": "Întârzierea nu se aplică atunci când tema este în modul de editare."
+        },
+        "frequency": {
+          "label": "Frecvența de afișare"
+        },
+        "image": {
+          "info": "360 x 480px .jpg recomandat. Nu apare pe mobil pentru a respecta regulile Google privind anunțurile interstițiale pentru un SEO îmbunătățit"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Titlu"
+        },
+        "text": {
+          "name": "Text"
+        },
+        "newsletter": {
+          "name": "Formular de abonare"
+        },
+        "buttons": {
+          "name": "Butoane"
+        },
+        "social_list": {
+          "name": "Listă socială"
+        },
+        "discount": {
+          "name": "Reducere"
+        },
+        "countdown": {
+          "name": "Numărătoare inversă"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Pop-up de verificare a vârstei",
+      "settings": {
+        "debug_mode": {
+          "label": "Activați modul de depanare",
+          "info": "Forțați afișarea pop-up-ului de verificare a vârstei la fiecare reîmprospătare numai în scopuri de editare. Asigurați-vă că dezactivați [modul de depanare] când lansați magazinul."
+        },
+        "header_background": {
+          "content": "Setări de fundal"
+        },
+        "paragraph_message": {
+          "content": "+ Mesaj pentru minori"
+        },
+        "declined_heading": {
+          "label": "Titlu refuzat"
+        },
+        "declined_description": {
+          "label": "Descriere refuzată"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Bară de instrumente",
+      "settings": {
+        "position": {
+          "label": "Poziția de afișare",
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Dreapta"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Căutare"
+        },
+        "global": {
+          "name": "Limbă și regiune"
+        },
+        "phone": {
+          "name": "Telefon",
+          "settings": {
+            "phone": {
+              "label": "Telefon"
+            }
+          }
+        },
+        "email": {
+          "name": "E-mail",
+          "settings": {
+            "email": {
+              "label": "E-mail"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Pop-up eveniment",
+          "settings": {
+            "icon": {
+              "label": "Pictogramă",
+              "options__1": {
+                "label": "E-mail"
+              },
+              "options__2": {
+                "label": "Cadou"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Listă de logo-uri",
+      "settings": {
+        "enable_gray": {
+          "label": "Activați scala de gri"
+        },
+        "enable_chaser_light": {
+          "label": "Activați efectul de lumină urmăritoare",
+          "info": "Efectul de lumină urmăritoare este disponibil doar când este activat modul alb-negru"
+        },
+        "interval": {
+          "label": "Interval de iluminare"
+        },
+        "new_tab_open": {
+          "label": "Deschide într-o filă nouă",
+          "info": "Deschide linkul într-o filă nouă, aplicabil pentru linkuri externe"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logo",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 300 x 300px .png"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Listă de logo-uri"
+      }
+    },
+    "text-with-icons": {
+      "name": "Text cu pictograme",
+      "settings": {
+        "icon_size": {
+          "label": "Dimensiune pictogramă",
+          "options__1": {
+            "label": "Mică"
+          },
+          "options__2": {
+            "label": "Medie"
+          },
+          "options__3": {
+            "label": "Mare"
+          }
+        },
+        "hide_description": {
+          "label": "Ascunde descrierea pe mobil",
+          "info": "Pentru a face aspectul mobil mai compact, puteți alege să ascundeți descrierea"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Text pictogramă",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 100 x 100px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Text cu pictograme"
+      }
+    },
+    "video-banner": {
+      "name": "Banner video",
+      "settings": {
+        "video_height": {
+          "label": "Înălțime video",
+          "options__1": {
+            "label": "Adaptează"
+          },
+          "options__2": {
+            "label": "Mică"
+          },
+          "options__3": {
+            "label": "Medie"
+          },
+          "options__4": {
+            "label": "Mare"
+          }
+        }
+      },
+      "presets": {
+        "name": "Banner video"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Banner de comparare a imaginilor",
+      "settings": {
+        "comparison_direction": {
+          "label": "Direcția de comparare",
+          "options__1": {
+            "label": "Comparare orizontală"
+          },
+          "options__2": {
+            "label": "Comparare verticală"
+          }
+        },
+        "header_before": {
+          "content": "Setări înainte"
+        },
+        "before_image": {
+          "label": "Imagine înainte"
+        },
+        "before_heading": {
+          "label": "Titlu înainte"
+        },
+        "before_heading_color": {
+          "label": "Culoare titlu înainte"
+        },
+        "header_after": {
+          "content": "Setări după"
+        },
+        "after_image": {
+          "label": "Imagine după"
+        },
+        "after_heading": {
+          "label": "Titlu după"
+        },
+        "after_heading_color": {
+          "label": "Culoare titlu după"
+        }
+      },
+      "presets": {
+        "name": "Banner de comparare a imaginilor"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Banner cu puncte de interes pe imagine",
+      "settings": {
+        "enable_open_first": {
+          "label": "Deschide implicit primul punct de interes"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Punct de interes",
+          "settings": {
+            "vertical_position": {
+              "label": "Poziție verticală"
+            },
+            "horizontal_position": {
+              "label": "Poziție orizontală"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Banner cu puncte de interes pe imagine"
+      }
+    },
+    "image-text-list": {
+      "name": "Listă imagine-text",
+      "blocks": {
+        "image_text": {
+          "name": "Imagine-text",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Listă imagine-text"
+      }
+    },
+    "map-banner": {
+      "name": "Hartă",
+      "settings": {
+        "map_image": {
+          "label": "Imagine hartă",
+          "info": "Dacă nu este adăugat niciun cod de hartă, va fi afișată această imagine. Se recomandă 1800 x 800px .jpg"
+        },
+        "map_iframe": {
+          "label": "Cod de încorporare Google Maps",
+          "info": "Utilizați formatul <iframe></iframe>. Pentru instrucțiuni detaliate, consultați [Cum se obține codul de încorporare a hărții](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Hartă"
+      }
+    },
+    "image-gallery": {
+      "name": "Galerie de imagini",
+      "blocks": {
+        "image": {
+          "name": "Imagine",
+          "settings": {
+            "columns": {
+              "label": "Lățime"
+            },
+            "rows": {
+              "label": "Înălțime"
+            },
+            "header_title": {
+              "content": "Setări titlu"
+            },
+            "mobile_columns": {
+              "label": "Lățime"
+            },
+            "mobile_rows": {
+              "label": "Înălțime"
+            },
+            "image": {
+              "info": "Dimensiunea minimă recomandată a unității este de 400 x 300px .jpg, [vezi detalii](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Dimensiunea minimă recomandată a unității este de 320 x 240px .jpg, [vezi detalii](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Poziția titlului"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Galerie de imagini"
+      }
+    },
+    "composite-display": {
+      "name": "Afișaj compozit",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Lățime coloană",
+            "options__1": {
+              "label": "Mică"
+            },
+            "options__2": {
+              "label": "Medie"
+            },
+            "options__3": {
+              "label": "Mare"
+            }
+          }
+        },
+        "image": {
+          "name": "Imagine",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 640 x 480px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        },
+        "content": {
+          "name": "Conținut"
+        },
+        "product": {
+          "name": "Produs"
+        }
+      },
+      "presets": {
+        "name": "Afișaj compozit"
+      }
+    },
+    "search-banner": {
+      "name": "Banner de căutare",
+      "presets": {
+        "name": "Banner de căutare"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Carduri imagine lipicioase",
+      "blocks": {
+        "image_card": {
+          "name": "Card imagine",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Carduri imagine lipicioase"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Zoom lentilă text",
+      "settings": {
+        "paragraph": {
+          "content": "Pentru a îmbunătăți fluiditatea pe mobil, efectul de zoom al textului nu este disponibil pe mobil"
+        },
+        "heading": {
+          "info": "Nu se recomandă conținut lung"
+        }
+      },
+      "presets": {
+        "name": "Zoom lentilă text"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Extindere imagine la derulare",
+      "settings": {
+        "image_original_size": {
+          "label": "Dimensiunea inițială a imaginii",
+          "options__1": {
+            "label": "Mică"
+          },
+          "options__2": {
+            "label": "Medie"
+          },
+          "options__3": {
+            "label": "Mare"
+          }
+        },
+        "heading": {
+          "label": "Titlu"
+        },
+        "description": {
+          "label": "Descriere"
+        }
+      },
+      "presets": {
+        "name": "Extindere imagine la derulare"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Declanșator confetti",
+      "settings": {
+        "trigger_position": {
+          "label": "Poziția de declanșare",
+          "info": "Selectați unde pe pagină ar trebui declanșat efectul de confetti.",
+          "options__1": {
+            "label": "În partea de sus a paginii"
+          },
+          "options__2": {
+            "label": "În centrul paginii"
+          },
+          "options__3": {
+            "label": "În partea de jos a paginii"
+          }
+        },
+        "effect": {
+          "label": "Efect",
+          "options__1": {
+            "label": "Tun"
+          },
+          "options__2": {
+            "label": "Artificii"
+          },
+          "options__3": {
+            "label": "Sărbătoare campus"
+          },
+          "options__4": {
+            "label": "Panglici care cad"
+          }
+        },
+        "trigger_once": {
+          "label": "Declanșează o singură dată"
+        }
+      },
+      "presets": {
+        "name": "Declanșator confetti"
+      }
+    },
+    "multicolumn": {
+      "name": "Coloane multiple",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Păstrează butonul aliniat",
+          "info": "Acest lucru va afecta raportul de aspect al imaginii"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Coloană",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Coloane multiple"
+      }
+    },
+    "collection-list": {
+      "name": "Listă de colecții",
+      "settings": {
+        "background_alpha": {
+          "label": "Opacitatea fundalului",
+          "info": "Niciun efect dacă fundalul este gradient"
+        },
+        "enable_background_blur": {
+          "label": "Activează estomparea fundalului"
+        },
+        "show_count": {
+          "label": "Afișează numărul de produse"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Colecție",
+          "settings": {
+            "heading": {
+              "info": "Lasă necompletat pentru a utiliza titlul colecției selectate"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Listă de colecții"
+      }
+    },
+    "featured-collection": {
+      "name": "Colecție recomandată",
+      "settings": {
+        "header_collection_image": {
+          "content": "Setări imagine colecție"
+        },
+        "show_collection_image": {
+          "label": "Afișează imaginea colecției"
+        },
+        "collection_image_position": {
+          "label": "Poziția imaginii",
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Dreapta"
+          }
+        },
+        "feature_image": {
+          "info": "Implicit este imaginea colecției, se recomandă 600 x 800px .jpg"
+        },
+        "feature_image_mobile": {
+          "info": "Se recomandă 640 x 640px .jpg"
+        },
+        "collection_title": {
+          "info": "Implicit este titlul colecției"
+        },
+        "products_to_show": {
+          "label": "Numărul de produse de afișat"
+        }
+      },
+      "presets": {
+        "name": "Colecție recomandată"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "File colecție recomandată",
+      "settings": {
+        "tab_style": {
+          "label": "Stil filă",
+          "options__1": {
+            "label": "Pastilă"
+          },
+          "options__2": {
+            "label": "Subliniere"
+          },
+          "options__3": {
+            "label": "Estompare"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Colecție",
+          "settings": {
+            "header_tab": {
+              "content": "Setări filă"
+            },
+            "heading": {
+              "info": "Lasă necompletat pentru a utiliza titlul colecției selectate"
+            },
+            "header_collection": {
+              "content": "Setări colecție"
+            },
+            "products_to_show": {
+              "label": "Produse de afișat"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "File colecție recomandată"
+      }
+    },
+    "featured-product": {
+      "name": "Produs recomandat",
+      "presets": {
+        "name": "Produs recomandat"
+      }
+    },
+    "featured-blog": {
+      "name": "Blog recomandat",
+      "settings": {
+        "blog": {
+          "label": "Selectează blog"
+        },
+        "articles_to_show": {
+          "label": "Numărul de articole de afișat"
+        },
+        "show_tags": {
+          "label": "Afișează etichetele"
+        },
+        "show_date": {
+          "label": "Afișează data"
+        },
+        "show_author": {
+          "label": "Afișează autorul"
+        },
+        "show_excerpt": {
+          "label": "Afișează fragmentul"
+        }
+      },
+      "presets": {
+        "name": "Blog recomandat"
+      }
+    },
+    "rich-text": {
+      "name": "Text îmbogățit",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Centru"
+          },
+          "options__3": {
+            "label": "Dreapta"
+          },
+          "label": "Poziția conținutului pe desktop",
+          "info": "Poziția este optimizată automat pentru mobil."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Centru"
+          },
+          "options__3": {
+            "label": "Dreapta"
+          },
+          "label": "Alinierea conținutului"
+        },
+        "full_width": {
+          "label": "Fă secțiunea pe toată lățimea"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Legendă"
+        },
+        "heading": {
+          "name": "Titlu"
+        },
+        "text": {
+          "name": "Conținut text"
+        },
+        "buttons": {
+          "name": "Butoane"
+        },
+        "highlight_stats": {
+          "name": "Evidențiază statisticile",
+          "settings": {
+            "header_stats_1": {
+              "content": "Statistica 1"
+            },
+            "stats": {
+              "label": "Valoarea statisticii",
+              "info": "Lasă necompletat pentru a ascunde"
+            },
+            "description": {
+              "label": "Descrierea statisticii"
+            },
+            "header_stats_2": {
+              "content": "Statistica 2"
+            },
+            "header_stats_3": {
+              "content": "Statistica 3"
+            },
+            "header_stats_4": {
+              "content": "Statistica 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Text îmbogățit"
+      }
+    },
+    "slideshow": {
+      "name": "Prezentare diapozitive",
+      "settings": {
+        "slide_height": {
+          "label": "Înălțimea diapozitivului",
+          "options__1": {
+            "label": "Adaptează"
+          },
+          "options__2": {
+            "label": "Mică"
+          },
+          "options__3": {
+            "label": "Medie"
+          },
+          "options__4": {
+            "label": "Mare"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Adaptează la antetul transparent",
+          "info": "Dacă antetul transparent este activat, adaptarea la acesta poate adăuga spațiere în partea de sus pentru a preveni suprapunerea conținutului."
+        },
+        "controller_color": {
+          "label": "Culoarea controlerului",
+          "info": "Culoare pentru săgețile de navigare și punctele de paginare"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Diapozitiv imagine"
+        },
+        "video_slide": {
+          "name": "Diapozitiv video"
+        }
+      },
+      "presets": {
+        "name": "Prezentare diapozitive"
+      }
+    },
+    "faq": {
+      "name": "Întrebări frecvente",
+      "settings": {
+        "image": {
+          "info": "Se recomandă 640 x 480px .jpg"
+        },
+        "open_first": {
+          "label": "Deschide primul element FAQ"
+        },
+        "show_order_number": {
+          "label": "Afișează numărul de ordine"
+        },
+        "enable_structured_data": {
+          "label": "Activează datele structurate",
+          "info": "Doar una poate fi activată pe aceeași pagină"
+        },
+        "button_link": {
+          "info": "Utilizați tel:(000)1244567 pentru linkuri telefonice și mailto:support@example.com pentru linkuri de e-mail."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Titlul categoriei"
+        },
+        "faq_item": {
+          "name": "Element FAQ",
+          "settings": {
+            "question": {
+              "label": "Întrebare"
+            },
+            "answer": {
+              "label": "Răspuns"
+            },
+            "page": {
+              "label": "Conținutul paginii",
+              "info": "Conținutul afișat va fi prioritizat"
+            },
+            "image": {
+              "info": "Se recomandă 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Întrebări frecvente"
+      }
+    },
+    "footer": {
+      "name": "Subsol",
+      "settings": {
+        "show_border_top": {
+          "label": "Afișează bordura de sus"
+        },
+        "heading_uppercase": {
+          "label": "Titlu cu majuscule"
+        },
+        "header_background": {
+          "content": "Setări fundal"
+        },
+        "background_image": {
+          "label": "Imagine de fundal"
+        },
+        "background_alpha": {
+          "label": "Opacitatea imaginii de fundal"
+        },
+        "enable_background_fixed": {
+          "label": "Fixează imaginea de fundal"
+        },
+        "header_follow_on_shop": {
+          "content": "Urmărește pe Shop",
+          "info": "Pentru a permite clienților să urmărească magazinul tău în aplicația Shop din interfața magazinului tău, Shop Pay trebuie să fie activat. [Află mai multe](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Afișează Urmărește pe Shop"
+        },
+        "header_trust_badge": {
+          "content": "Insigna de încredere Shopify"
+        },
+        "show_trust_badge": {
+          "label": "Afișează insigna de încredere"
+        },
+        "header_localization": {
+          "content": "Selector de limbă și țară",
+          "info": "Pentru a adăuga o limbă, accesează [setările de limbă.](/admin/settings/languages)"
+        },
+        "enable_localization_selector": {
+          "label": "Afișează selectorul de limbă și țară"
+        },
+        "header_payment": {
+          "content": "Metode de plată"
+        },
+        "payment_enable": {
+          "label": "Afișează pictogramele de plată"
+        },
+        "header_policy": {
+          "content": "Linkuri către politici",
+          "info": "Pentru a adăuga politici ale magazinului, accesează [setările de politici](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Afișează linkurile către politici"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Meniu",
+          "settings": {
+            "menu": {
+              "label": "Meniu",
+              "info": "Afișează doar elementele de meniu de nivel superior."
+            },
+            "padding_left": {
+              "label": "Spațiere în stânga"
+            }
+          }
+        },
+        "social": {
+          "name": "Rețele sociale",
+          "settings": {
+            "paragraph": {
+              "content": "Pentru a afișa conturile tale de rețele sociale, adaugă linkurile acestora în [Setările temei](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Informații despre marcă",
+          "settings": {
+            "email": {
+              "label": "E-mail"
+            },
+            "phone": {
+              "label": "Telefon"
+            },
+            "introduction": {
+              "label": "Introducere marcă"
+            },
+            "apple_download_link": {
+              "label": "Link de descărcare aplicație Apple"
+            },
+            "android_download_link": {
+              "label": "Link de descărcare aplicație Android"
+            }
+          }
+        },
+        "text": {
+          "name": "Text"
+        },
+        "image": {
+          "name": "Imagine",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 300 x 300px .jpg"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Newsletter"
+        },
+        "rating": {
+          "name": "Evaluare magazin",
+          "settings": {
+            "rating": {
+              "label": "Evaluare",
+              "info": "Evaluare din 5"
+            },
+            "total": {
+              "label": "Total recenzii"
+            },
+            "link": {
+              "label": "Link pagină recenzii"
+            },
+            "star_color": {
+              "label": "Culoare stea"
+            },
+            "bar_color": {
+              "label": "Culoare bară stea"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Antet",
+      "settings": {
+        "header_logo": {
+          "content": "Setări logo"
+        },
+        "logo": {
+          "label": "Logo"
+        },
+        "logo_width": {
+          "label": "Lățime logo"
+        },
+        "logo_position": {
+          "label": "Poziția logo-ului",
+          "info": "Alege unde este poziționat logo-ul față de meniu",
+          "options__1": {
+            "label": "Logo stânga, meniu stânga"
+          },
+          "options__2": {
+            "label": "Logo stânga, meniu centru"
+          },
+          "options__3": {
+            "label": "Logo stânga, meniu jos"
+          },
+          "options__4": {
+            "label": "Logo centru, meniu stânga"
+          },
+          "options__5": {
+            "label": "Logo centru, meniu jos"
+          }
+        },
+        "header_menu": {
+          "content": "Setări meniu"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Meniu de nivelul întâi cu majuscule"
+        },
+        "menu_type_desktop": {
+          "label": "Tip meniu",
+          "info": "Alege cum este afișat meniul pe desktop",
+          "options__1": {
+            "label": "Listă verticală"
+          },
+          "options__2": {
+            "label": "Panou"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Permite deschiderea meniului la trecerea cursorului"
+        },
+        "sticky_header_type": {
+          "label": "Tip antet fix",
+          "options__1": {
+            "label": "Niciunul"
+          },
+          "options__2": {
+            "label": "La defilare în sus"
+          },
+          "options__3": {
+            "label": "Întotdeauna"
+          },
+          "options__4": {
+            "label": "Redu dimensiunea logo-ului"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Setări antet transparent"
+        },
+        "paragraph_transparent_header": {
+          "content": "Antetul transparent este eficient doar pe pagina principală"
+        },
+        "enable_transparent_header": {
+          "label": "Activează antetul transparent"
+        },
+        "transparent_foreground_color": {
+          "label": "Culoare text"
+        },
+        "hide_transparent_border": {
+          "label": "Ascunde linia de jos"
+        },
+        "header_phone": {
+          "content": "Setări telefon de contact"
+        },
+        "show_phone_on_desktop": {
+          "label": "Efectiv când meniul este în partea de jos"
+        },
+        "header_account": {
+          "content": "Setări cont"
+        },
+        "login_method": {
+          "label": "Metodă de autentificare",
+          "info": "Modul pop-up utilizează componenta de cont Shopify și acceptă autentificarea fără parolă.",
+          "options": {
+            "page": "Link către pagina contului",
+            "popup": "Pop-up (cont Shopify)"
+          }
+        },
+        "account_menu": {
+          "label": "Meniu cont",
+          "info": "Afișat în fereastra pop-up a contului. Implicit, meniul principal al contului clientului."
+        },
+        "header_others": {
+          "content": "Alte setări"
+        },
+        "enable_localization_selector": {
+          "label": "Afișează selectorul de limbă și regiune"
+        },
+        "show_localization_flag": {
+          "label": "Afișează steagul regiunii curente"
+        },
+        "logo_width_mobile": {
+          "label": "lățime logo"
+        },
+        "logo_position_mobile": {
+          "label": "Poziția logo-ului",
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Centru"
+          },
+          "options__3": {
+            "label": "Dreapta"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Activează bara de căutare flotantă",
+          "info": "Efectiv doar pe pagina principală"
+        },
+        "phone": {
+          "label": "Număr de telefon"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Leagă de meniul principal",
+            "info": "Utilizați această setare pentru a specifica în ce poziție din meniul principal ar trebui să apară Mega Meniul. Numerotarea începe de la 1, reprezentând ordinea de la stânga la dreapta."
+          },
+          "heading": {
+            "label": "Titlu"
+          },
+          "column": {
+            "label": "Lățime",
+            "options__1": {
+              "label": "Coloană 1/5"
+            },
+            "options__2": {
+              "label": "Coloană 2/5"
+            },
+            "options__3": {
+              "label": "Coloană 3/5"
+            },
+            "options__4": {
+              "label": "Coloană 4/5"
+            },
+            "options__5": {
+              "label": "Coloană 5/5"
+            }
+          },
+          "paragraph_mega": {
+            "content": "Mega Meniul va fi afișat doar pe desktop, în timp ce meniurile mobile și cele tip sertar vor fi ajustate și optimizate automat."
+          }
+        },
+        "mega_image": {
+          "name": "Mega Meniu - imagine reprezentativă",
+          "settings": {
+            "header_image_title": {
+              "content": "Titlul imaginii"
+            },
+            "title": {
+              "label": "Textul titlului"
+            },
+            "title_size": {
+              "label": "Dimensiunea titlului",
+              "options__1": {
+                "label": "Mică"
+              },
+              "options__2": {
+                "label": "Medie"
+              },
+              "options__3": {
+                "label": "Mare"
+              }
+            },
+            "title_position": {
+              "label": "Poziția titlului"
+            },
+            "image": {
+              "info": "Recomandat 600 x 600px .jpg"
+            },
+            "image_mobile": {
+              "info": "Recomandat 460 x 320px .jpg"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Mega Meniu - imagine reprezentativă (text jos)"
+        },
+        "mega_links": {
+          "name": "Mega Meniu - meniu personalizat",
+          "settings": {
+            "heading": {
+              "info": "Lăsați gol pentru a utiliza titlul meniului selectat"
+            },
+            "image": {
+              "info": "Recomandat 320 x 200px .jpg"
+            },
+            "image_mobile": {
+              "info": "Recomandat 50 x 50px .jpg"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Mega Meniu - listă de produse",
+          "settings": {
+            "show_number": {
+              "label": "Afișează numărul de produse"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Mega Meniu - listă de articole",
+          "settings": {
+            "show_number": {
+              "label": "Afișează numărul de articole"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Buză",
+          "settings": {
+            "text": {
+              "label": "Textul bulei"
+            },
+            "icon": {
+              "label": "Pictograma bulei"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Banner imagine",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Adaptează-te la antetul transparent",
+          "info": "Activați această opțiune pentru a adăuga spațiere superioară pentru anteturile transparente."
+        },
+        "show_text_box": {
+          "label": "Afișează caseta de conținut"
+        },
+        "text_box_opacity": {
+          "label": "Opacitatea casetei de conținut"
+        },
+        "enabled_blur_effect": {
+          "label": "Activează efectul de estompare a fundalului",
+          "info": "Efectiv doar când este activată afișarea casetei de conținut"
+        },
+        "header_animation": {
+          "content": "Setări de animație"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Legendă"
+        },
+        "heading": {
+          "name": "Titlu"
+        },
+        "description": {
+          "name": "Descriere"
+        },
+        "button": {
+          "name": "Buton"
+        }
+      },
+      "presets": {
+        "name": "Banner imagine"
+      }
+    },
+    "image-with-text": {
+      "name": "Imagine cu text",
+      "settings": {
+        "paragraph_image": {
+          "content": "Recomandat: Utilizați fie o singură imagine .jpg de 800 × 600px, fie două imagini .jpg de 400 × 600px"
+        },
+        "image": {
+          "label": "Prima imagine"
+        },
+        "image_secondary": {
+          "label": "Imagine secundară"
+        },
+        "image_first": {
+          "label": "Imagine afișată în stânga"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Titlu"
+        },
+        "caption": {
+          "name": "Legendă"
+        },
+        "text": {
+          "name": "Text"
+        },
+        "button": {
+          "name": "Butoane"
+        },
+        "social_list": {
+          "name": "Listă socială"
+        }
+      },
+      "presets": {
+        "name": "Imagine cu text"
+      }
+    },
+    "video-with-text": {
+      "name": "Video cu text",
+      "settings": {
+        "video_first": {
+          "label": "Afișează video în stânga"
+        }
+      },
+      "presets": {
+        "name": "Video cu text"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Tab-uri imagine-text",
+      "settings": {
+        "switch_type": {
+          "label": "Tip de comutare",
+          "options__1": {
+            "label": "Trecere cu mouse-ul"
+          },
+          "options__2": {
+            "label": "Clic"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Imagine-text",
+          "settings": {
+            "image": {
+              "info": "Recomandat 900 x 600px .jpg"
+            },
+            "header_products": {
+              "content": "Produse similare"
+            },
+            "product_list": {
+              "info": "Puteți adăuga până la 5 produse."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tab-uri imagine-text"
+      }
+    },
+    "collage-with-text": {
+      "name": "Colaj cu text",
+      "setting": {
+        "angle_style": {
+          "label": "Stil unghiular",
+          "options_1": {
+            "label": "Curat"
+          },
+          "options_2": {
+            "label": "Împrăștiat"
+          },
+          "options_3": {
+            "label": "Înclinare spre stânga"
+          },
+          "options_4": {
+            "label": "Înclinare spre dreapta"
+          }
+        },
+        "show_image_frame": {
+          "label": "Afișează rama imaginii"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Imagine"
+        }
+      },
+      "presets": {
+        "name": "Colaj cu text"
+      }
+    },
+    "newsletter": {
+      "name": "Newsletter",
+      "blocks": {
+        "email_form": {
+          "name": "Formular de e-mail"
+        },
+        "social_list": {
+          "name": "Listă socială"
+        }
+      },
+      "presets": {
+        "name": "Newsletter"
+      }
+    },
+    "related-products": {
+      "name": "Produse similare",
+      "settings": {
+        "products_to_show": {
+          "label": "Numărul maxim de produse de afișat"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Produse vizualizate recent",
+      "presets": {
+        "name": "Produse vizualizate recent"
+      }
+    },
+    "quote": {
+      "name": "Citat",
+      "settings": {
+        "icon_color": {
+          "label": "Culoarea pictogramei"
+        },
+        "content": {
+          "label": "Conținutul citatului"
+        },
+        "author_name": {
+          "label": "Numele autorului"
+        },
+        "author_role": {
+          "label": "Rolul autorului"
+        },
+        "author_image": {
+          "label": "Imaginea autorului",
+          "info": "Recomandat 50 x 50px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Citat"
+      }
+    },
+    "team": {
+      "name": "Echipă",
+      "blocks": {
+        "member": {
+          "name": "Membru",
+          "settings": {
+            "member_image": {
+              "label": "Imaginea membrului",
+              "info": "Recomandat 200 x 200px .jpg"
+            },
+            "member_name": {
+              "label": "Numele membrului"
+            },
+            "member_role": {
+              "label": "Rolul membrului"
+            },
+            "header_social": {
+              "content": "Profiluri sociale"
+            },
+            "member_facebook": {
+              "label": "URL profil Facebook"
+            },
+            "member_instagram": {
+              "label": "URL profil Instagram"
+            },
+            "member_linkedin": {
+              "label": "URL profil LinkedIn"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Echipă"
+      }
+    },
+    "milestones": {
+      "name": "Etape importante",
+      "settings": {
+        "spot_color": {
+          "label": "Culoare spot"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Pas",
+          "settings": {
+            "year": {
+              "label": "An"
+            },
+            "content": {
+              "label": "Descriere"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Repere"
+      }
+    },
+    "highlight-features": {
+      "name": "Evidențierea caracteristicilor",
+      "settings": {
+        "image": {
+          "info": "600 x 600px .jpg recomandat"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Evidențiere",
+          "settings": {
+            "vertical_position": {
+              "label": "Poziție verticală"
+            },
+            "horizontal_position": {
+              "label": "Poziție orizontală"
+            },
+            "position": {
+              "label": "Poziție",
+              "options__1": {
+                "label": "Stânga"
+              },
+              "options__2": {
+                "label": "Dreapta"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Evidențierea caracteristicilor"
+      }
+    },
+    "steps": {
+      "name": "Pași",
+      "blocks": {
+        "step": {
+          "name": "Pas",
+          "settings": {
+            "image": {
+              "info": "200 x 200px .jpg recomandat"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Pași"
+      }
+    },
+    "media-wall": {
+      "name": "Perete media",
+      "blocks": {
+        "image": {
+          "name": "Imagine",
+          "settings": {
+            "image": {
+              "info": "480 x 640px .jpg recomandat"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        }
+      },
+      "presets": {
+        "name": "Perete media"
+      }
+    },
+    "download-list": {
+      "name": "Listă de descărcări",
+      "blocks": {
+        "file": {
+          "name": "Fișier",
+          "settings": {
+            "image": {
+              "info": "100 x 100px .jpg recomandat"
+            },
+            "name": {
+              "label": "Nume fișier"
+            },
+            "link": {
+              "info": "Introduceți adresa link-ului fișierului"
+            },
+            "size": {
+              "label": "Dimensiune fișier",
+              "info": "Unitate: MB"
+            },
+            "update": {
+              "label": "Data actualizării",
+              "info": "De exemplu, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Listă de descărcări"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Titlu imagine încorporată",
+      "presets": {
+        "name": "Titlu imagine încorporată"
+      }
+    },
+    "flexible-images": {
+      "name": "Imagini flexibile",
+      "blocks": {
+        "image": {
+          "name": "Imagine"
+        }
+      },
+      "presets": {
+        "name": "Imagini flexibile"
+      }
+    },
+    "reading-text": {
+      "name": "Text de citit",
+      "settings": {
+        "heading": {
+          "info": "Acest conținut va fi folosit pentru animație"
+        },
+        "header_animation": {
+          "content": "Setări efect de animație"
+        },
+        "animation": {
+          "label": "Efect de animație",
+          "options__1": {
+            "label": "Apare treptat"
+          },
+          "options__2": {
+            "label": "Aprofundare"
+          },
+          "options__3": {
+            "label": "Schimbare de culoare"
+          },
+          "options__4": {
+            "label": "Decupare"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Setări efect schimbare de culoare"
+        },
+        "color_before": {
+          "label": "Culoare originală"
+        },
+        "color_after": {
+          "label": "Culoare efect"
+        }
+      },
+      "presets": {
+        "name": "Text de citit"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Cumpără din flux",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Activează fereastra flotantă"
+        },
+        "floating_window_position": {
+          "label": "Poziția ferestrei flotante",
+          "options__1": {
+            "label": "Stânga jos"
+          },
+          "options__2": {
+            "label": "Dreapta jos"
+          }
+        },
+        "header_social_info": {
+          "content": "Informații sociale"
+        },
+        "show_social_info": {
+          "label": "Afișează informațiile sociale"
+        },
+        "social_avatar": {
+          "label": "Avatar social"
+        },
+        "social_nickname": {
+          "label": "Pseudonim"
+        },
+        "social_username": {
+          "label": "Nume de utilizator"
+        },
+        "header_follow_button": {
+          "content": "Setări buton de urmărire"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Flux",
+          "settings": {
+            "product": {
+              "info": "Efectiv când fereastra flotantă este activată"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Cumpără din flux"
+      }
+    },
+    "main-product": {
+      "name": "Informații despre produs",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Disponibilitate ridicare"
+        },
+        "gift": {
+          "name": "Cadou",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Cum să adaugi un cadou"
+            },
+            "paragraph_how_to_add": {
+              "content": "Poți adăuga cadouri la produse sau variante de produse. Se pot adăuga maximum 6 cadouri la fiecare produs sau variantă. Cadourile trebuie adăugate prin metafields. Pentru mai multe detalii, consultă [documentația](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Linie de separare superioară"
+            },
+            "show_separator_line": {
+              "label": "Afișează linia de separare superioară"
+            },
+            "header_title_settings": {
+              "content": "Setări titlu"
+            },
+            "block_heading": {
+              "label": "Titlu"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Numărătoare inversă"
+        },
+        "payment-security": {
+          "name": "Plată și securitate",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Afișează insigna de încredere Shopify"
+            },
+            "show_payment_icons": {
+              "label": "Afișează pictogramele de plată"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Categorii conexe",
+          "settings": {
+            "paragraph": {
+              "content": "Afișează toate categoriile legate de acest produs"
+            },
+            "max_to_show": {
+              "label": "Numărul maxim de afișat"
+            }
+          }
+        },
+        "image": {
+          "name": "Imagine",
+          "settings": {
+            "paragraph": {
+              "content": "Comercianții pot afișa insigne de încredere comune sau imagini promoționale pentru a spori încrederea clienților și a evidenția ofertele speciale"
+            },
+            "image": {
+              "info": "600 x 300px .jpg recomandat"
+            }
+          }
+        },
+        "separator": {
+          "name": "Separator",
+          "settings": {
+            "margin_top": {
+              "label": "Margine superioară"
+            },
+            "margin_bottom": {
+              "label": "Margine inferioară"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Filă personalizată",
+          "settings": {
+            "tab_title": {
+              "label": "Titlu filă"
+            },
+            "content": {
+              "label": "Conținut personalizat"
+            },
+            "page": {
+              "label": "Pagină",
+              "info": "Are prioritate față de descrierea produsului"
+            },
+            "html": {
+              "label": "Script HTML",
+              "info": "Are cea mai mare prioritate"
+            }
+          }
+        },
+        "text": {
+          "name": "Text",
+          "settings": {
+            "text": {
+              "label": "Descriere text"
+            }
+          }
+        },
+        "title": {
+          "name": "Titlu",
+          "settings": {
+            "size": {
+              "label": "Dimensiune font",
+              "options__1": {
+                "label": "Mică"
+              },
+              "options__2": {
+                "label": "Medie"
+              },
+              "options__3": {
+                "label": "Mare"
+              }
+            },
+            "header_rating": {
+              "content": "Evaluare produs"
+            },
+            "show_rating": {
+              "label": "Afișează evaluarea produsului"
+            },
+            "star_size": {
+              "label": "Dimensiune stea",
+              "options__1": {
+                "label": "Mică"
+              },
+              "options__2": {
+                "label": "Medie"
+              },
+              "options__3": {
+                "label": "Mare"
+              }
+            },
+            "star_color": {
+              "label": "Culoare stea"
+            },
+            "enable_rating_preview": {
+              "label": "Activează modul de previzualizare",
+              "info": "Afișează date simulate de evaluare"
+            },
+            "show_total_count": {
+              "label": "Afișează numărul total de recenzii"
+            },
+            "rating_target": {
+              "label": "ID ancoră țintă",
+              "info": "Introduceți ID-ul ancorei țintă, de exemplu, #review-details"
+            },
+            "header_vendor": {
+              "content": "Furnizor produs"
+            },
+            "show_vendor": {
+              "label": "Afișează furnizorul"
+            }
+          }
+        },
+        "price": {
+          "name": "Preț",
+          "settings": {
+            "show_tax": {
+              "label": "Afișează taxa și notificarea de livrare"
+            },
+            "show_sale_badge": {
+              "label": "Afișează insigna de vânzare/lipsă stoc"
+            },
+            "sale_badge_type": {
+              "label": "Tip insignă de vânzare",
+              "info": "Suprascrie setarea globală a tipului de insignă de vânzare",
+              "options__1": {
+                "label": "Sumă"
+              },
+              "options__2": {
+                "label": "Procentaj"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "SKU"
+        },
+        "inventory": {
+          "name": "Notificare stoc",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Prag stoc",
+              "info": "Setează pragul pentru a declanșa alerta de stoc scăzut"
+            },
+            "low_stock_alert": {
+              "label": "Alertă stoc scăzut",
+              "info": "Utilizează [stock] pentru a afișa cantitatea curentă din stoc"
+            },
+            "full_stock_alert": {
+              "label": "Alertă stoc complet",
+              "info": "Utilizează [stock] pentru a afișa cantitatea curentă din stoc"
+            },
+            "show_percentage_bar": {
+              "label": "Afișează bara de procentaj"
+            },
+            "low_stock_bar_color": {
+              "label": "Culoare bară stoc scăzut"
+            },
+            "full_stock_bar_color": {
+              "label": "Culoare bară stoc complet"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Selector variantă",
+          "settings": {
+            "header_default_picker": {
+              "content": "Selector de bază"
+            },
+            "picker_type": {
+              "label": "Tip selector",
+              "options__1": {
+                "label": "Listă derulantă"
+              },
+              "options__2": {
+                "label": "Buton"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Ascunde variantele indisponibile"
+            },
+            "auto_dropdown": {
+              "label": "Comutare automată stil",
+              "info": "Comută automat la un selector de tip listă derulantă atunci când numărul de opțiuni depășește pragul de mai jos, menținând pagina mai curată"
+            },
+            "dropdown_threshold": {
+              "label": "Prag listă derulantă"
+            },
+            "header_swatch_picker": {
+              "content": "Selector mostră"
+            },
+            "enable_first_swatch_image": {
+              "label": "Afișează imaginea variantei",
+              "info": "Afișează imaginea variantei pentru prima opțiune de mostră"
+            },
+            "swatch_size": {
+              "label": "Dimensiune selector",
+              "options__1": {
+                "label": "Mic"
+              },
+              "options__2": {
+                "label": "Mediu"
+              },
+              "options__3": {
+                "label": "Mare"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Butoane de cumpărare",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Afișează selectorul de cantitate"
+            },
+            "is_selector_standalone": {
+              "label": "Afișează selectorul de cantitate pe propria linie",
+              "info": "Se va încadra automat dacă ecranul este îngust"
+            },
+            "show_dynamic_checkout": {
+              "label": "Afișează butonul de finalizare dinamică a comenzii",
+              "info": "Afișează butonul de finalizare a comenzii alături de butonul de adăugare în coș"
+            },
+            "show_notify_form": {
+              "label": "Afișează notificarea de reaprovizionare",
+              "info": "Se afișează când produsul este epuizat și nu este disponibil pentru precomandă"
+            },
+            "show_mini_checkout": {
+              "label": "Afișează mini finalizare comandă"
+            },
+            "mini_checkout_position": {
+              "label": "Poziția mini finalizare comandă",
+              "options__1": {
+                "label": "Sus"
+              },
+              "options__2": {
+                "label": "Jos"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Afișează câmpul destinatarului cardului cadou",
+              "info": "Permite cumpărătorului să trimită cardul cadou direct unui destinatar"
+            }
+          }
+        },
+        "description": {
+          "name": "Descrierea produsului",
+          "settings": {
+            "enable_brief": {
+              "label": "Afișează o scurtă descriere"
+            },
+            "limit": {
+              "label": "Limită de caractere pentru scurtă descriere"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Filă retractabilă",
+          "settings": {
+            "heading": {
+              "label": "Titlu",
+              "info": "Titlul rândului retractabil."
+            },
+            "show_product_description": {
+              "label": "Afișează descrierea produsului"
+            },
+            "show_in_box_products": {
+              "label": "Afișează produsele din cutie",
+              "info": "Vă rugăm să adăugați mai întâi produsele în cutie. Pentru detalii, consultați [Ce este în cutie](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Conținut"
+            },
+            "page": {
+              "label": "Pagină"
+            }
+          }
+        },
+        "popup": {
+          "name": "Pop-up",
+          "settings": {
+            "link_label": {
+              "label": "Etichetă link pop-up"
+            },
+            "content": {
+              "label": "Conținut"
+            },
+            "page": {
+              "label": "Pagină"
+            },
+            "image": {
+              "info": "Se recomandă 600 x 600px .jpg"
+            },
+            "bind_size_picker": {
+              "label": "Asociază selectorul de dimensiune"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Listă de pictograme",
+          "settings": {
+            "header_icon_1": {
+              "content": "Pictogramă 1"
+            },
+            "header_icon_2": {
+              "content": "Pictogramă 2"
+            },
+            "header_icon_3": {
+              "content": "Pictogramă 3"
+            },
+            "header_icon_4": {
+              "content": "Pictogramă 4"
+            },
+            "header_icon_5": {
+              "content": "Pictogramă 5"
+            },
+            "image": {
+              "info": "Se recomandă 50 x 50px .jpg"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Pictogramă cu text"
+        },
+        "custom_attribute": {
+          "name": "Atribut personalizat",
+          "settings": {
+            "title": {
+              "label": "Nume atribut"
+            },
+            "value": {
+              "label": "Valoare atribut"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Produs în cutie",
+          "settings": {
+            "paragraph": {
+              "content": "Acesta trebuie plasat într-o filă retractabilă pentru afișare. Pentru ajutor detaliat privind utilizarea, consultați [Produs în cutie](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Titlul produsului"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Bară indicator de performanță",
+          "settings": {
+            "value": {
+              "label": "Valoare indicator"
+            },
+            "header_levels": {
+              "label": "Setare niveluri"
+            },
+            "label_low": {
+              "label": "Etichetă scăzută"
+            },
+            "color_low": {
+              "label": "Culoare scăzută"
+            },
+            "label_medium": {
+              "label": "Etichetă medie"
+            },
+            "color_medium": {
+              "label": "Culoare medie"
+            },
+            "label_high": {
+              "label": "Etichetă înaltă"
+            },
+            "color_high": {
+              "label": "Culoare înaltă"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "ETA Livrare",
+          "settings": {
+            "processing_time": {
+              "label": "Timp de procesare"
+            },
+            "time_variance": {
+              "label": "Varianță de timp"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Produs înrudit",
+          "settings": {
+            "paragraph": {
+              "content": "Produsele înrudite din aceeași serie pot fi legate împreună pentru afișare. Pentru instrucțiuni detaliate, consultați [Cum să creați produse înrudite](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Numele opțiunii",
+              "info": "Cum ar fi Roșu, XXL"
+            },
+            "image": {
+              "info": "Implicit este imaginea produsului selectat, se recomandă 300 x 300px .jpg"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Produse complementare",
+          "settings": {
+            "paragraph": {
+              "content": "Afișează produse care se potrivesc bine cu produsul curent."
+            },
+            "top_separator": {
+              "content": "Linie de separator de sus"
+            },
+            "show_separator_line": {
+              "label": "Afișează linia de separator de sus"
+            },
+            "header_title": {
+              "content": "Setări titlu"
+            },
+            "heading": {
+              "label": "Titlu"
+            },
+            "display_settings": {
+              "content": "Setări de afișare"
+            },
+            "product_list_limit": {
+              "label": "Limită listă de produse"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Setări media",
+          "info": "Configurați aspectul și prezentarea media."
+        },
+        "enable_sticky_media": {
+          "label": "Activează media fixă pe desktop"
+        },
+        "media_layout": {
+          "label": "Aspect media",
+          "options__1": {
+            "label": "Stivă"
+          },
+          "options__2": {
+            "label": "Carusel cu miniaturi dedesubt"
+          },
+          "options__3": {
+            "label": "Carusel cu miniaturi în stânga"
+          },
+          "options__4": {
+            "label": "Carusel cu miniaturi în dreapta"
+          }
+        },
+        "media_size": {
+          "label": "Dimensiune media",
+          "options__1": {
+            "label": "Mică"
+          },
+          "options__2": {
+            "label": "Medie"
+          },
+          "options__3": {
+            "label": "Mare"
+          }
+        },
+        "media_position": {
+          "label": "Poziția media",
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Dreapta"
+          }
+        },
+        "hide_variants": {
+          "label": "Ascunde alte imagini ale variantei",
+          "info": "Utilizați atributul alt pentru a grupa imaginile după variante, permițându-vă să afișați imagini relevante pentru varianta selectată și să le ascundeți pe celelalte. Pentru mai multe detalii, vă rugăm să consultați [Pagina produsului](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Activează redarea automată a videoclipurilor"
+        },
+        "enable_video_looping": {
+          "label": "Activează buclarea videoclipurilor"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Ascunde miniaturi pe mobil",
+          "info": "Efectiv atunci când aspectul media este setat la carusel."
+        },
+        "header_tabs": {
+          "content": "Setări filă"
+        },
+        "show_description_tab": {
+          "label": "Afișează fila de descriere a produsului"
+        },
+        "show_description_icon": {
+          "label": "Afișează pictograma de descriere"
+        },
+        "header_others": {
+          "content": "Alte setări"
+        },
+        "enable_share": {
+          "label": "Activează partajarea"
+        },
+        "show_category_metafields": {
+          "label": "Afișează tabelul cu metafielduri de categorie",
+          "info": "Puteți consulta [Metafielduri categorie produs](https://help.shopify.com/manual/custom-data/metafields/category-metafields) pentru îndrumări despre cum să adăugați metafielduri de categorie unui produs"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Postare de blog",
+      "settings": {
+        "comments_per_page": {
+          "label": "Comentarii per pagină",
+          "info": "Efectiv numai când comentariile sunt activate"
+        },
+        "aside_position": {
+          "label": "Poziția conținutului asociat",
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Dreapta"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Produse similare",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Activează recomandarea automată",
+              "info": "Recomandă automat produse similare pe baza etichetelor articolului"
+            },
+            "products": {
+              "info": "Setări manuale pentru recomandarea produselor"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Articole similare",
+          "settings": {
+            "paragraph_content": {
+              "content": "Articolele similare vor afișa alte articole cu aceleași etichete"
+            },
+            "limit": {
+              "label": "Numărul de articole afișate"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Reclamă",
+          "settings": {
+            "image": {
+              "info": "Se recomandă 480 x 300px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Postări de blog",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Afișează filtrul de etichete"
+        },
+        "show_tag_count": {
+          "label": "Afișează numărul de articole cu etichete",
+          "info": "Include articole nepublicate"
+        },
+        "header_featured": {
+          "content": "Setări articol recomandat"
+        },
+        "badge_background_color": {
+          "label": "Culoare fundal insignă recomandată"
+        },
+        "badge_foreground_color": {
+          "label": "Culoare prim-plan insignă recomandată"
+        },
+        "featured_image_right": {
+          "label": "Imagine recomandată în dreapta"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Articol recomandat"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Coș principal"
+    },
+    "main-search": {
+      "name": "Rezultatele căutării",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Setări card produs"
+        },
+        "paragraph_card_article": {
+          "content": "+ Setări card articol"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Colecție",
+      "settings": {
+        "show_collection_description": {
+          "label": "Afișează descrierea colecției"
+        },
+        "background_image": {
+          "label": "Imagine de fundal personalizată"
+        },
+        "header_filter": {
+          "content": "Filtrare și sortare"
+        },
+        "enable_sorting": {
+          "label": "Activează sortarea"
+        },
+        "enable_filtering": {
+          "label": "Activează filtrarea",
+          "info": "Personalizați filtrele cu aplicația Search and Discovery. [Learn more](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Tip filtru",
+          "options__1": {
+            "label": "Orizontal"
+          },
+          "options__2": {
+            "label": "Vertical"
+          },
+          "options__3": {
+            "label": "Sertar"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Setări aspect vertical"
+        },
+        "enable_sticky_filter": {
+          "label": "Activează filtrul fix"
+        },
+        "vertical_side": {
+          "label": "Poziția filtrului",
+          "options__1": {
+            "label": "Stânga"
+          },
+          "options__2": {
+            "label": "Dreapta"
+          },
+          "info": "Efectiv atunci când tipul de filtru este setat la Vertical."
+        },
+        "default_expand_facets": {
+          "label": "Extinde implicit opțiunile de filtrare",
+          "info": "Aplicabil pentru aspectul vertical al filtrului",
+          "options__1": {
+            "label": "Niciuna"
+          },
+          "options__2": {
+            "label": "Extinde prima"
+          },
+          "options__3": {
+            "label": "Extinde toate"
+          }
+        },
+        "header_side_menu": {
+          "content": "Meniu lateral"
+        },
+        "paragraph_side_menu": {
+          "content": "Efectiv pe desktop și se afișează întotdeauna lateral"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Reclamă",
+          "settings": {
+            "paragraph": {
+              "content": "Reclama va apărea la sfârșitul grilei de produse, limitată la una per pagină, afișată în ordinea adăugării"
+            },
+            "image": {
+              "info": "Se recomandă 300 x 400px .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Subcategorie",
+          "settings": {
+            "heading": {
+              "info": "Lăsați necompletat pentru a utiliza titlul colecției selectate"
+            },
+            "image": {
+              "info": "Se recomandă 100 x 100px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Pagina listă colecții",
+      "settings": {
+        "sort": {
+          "label": "Sortați colecțiile după:",
+          "options__1": {
+            "label": "Alfabetic, A-Z"
+          },
+          "options__2": {
+            "label": "Alfabetic, Z-A"
+          },
+          "options__3": {
+            "label": "Data, de la nou la vechi"
+          },
+          "options__4": {
+            "label": "Data, de la vechi la nou"
+          },
+          "options__5": {
+            "label": "Număr de produse, de la mare la mic"
+          },
+          "options__6": {
+            "label": "Număr de produse, de la mic la mare"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Colecție recomandată",
+          "settings": {
+            "paragraph": "Categoriile recomandate nu pot fi paginate"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Pagină"
+    },
+    "main-password": {
+      "name": "Parolă principală"
+    },
+    "main-login": {
+      "name": "Autentificare",
+      "settings": {
+        "shop_login_button": {
+          "label": "Activează conectarea cu Shop"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Comandă"
+    },
+    "main-account": {
+      "name": "Cont"
+    },
+    "main-activate-account": {
+      "name": "Activarea contului"
+    },
+    "main-addresses": {
+      "name": "Adrese"
+    },
+    "main-register": {
+      "name": "Înregistrare"
+    },
+    "main-reset-password": {
+      "name": "Resetare parolă"
+    }
+  }
+}

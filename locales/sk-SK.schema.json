@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Rozloženie",
+      "settings": {
+        "enable_rtl": {
+          "label": "Povoliť RTL",
+          "info": "Prepne smer rozloženia zľava doprava pre jazyky ako arabčina alebo hebrejčina."
+        },
+        "rtl_languages": {
+          "label": "Jazyky podporujúce RTL",
+          "info": "Zadajte [ISO kódy jazykov](https://www.loc.gov/standards/iso639-2/php/code_list.php) oddelené čiarkami. Ak chcete použiť pre všetky jazyky, nechajte prázdne."
+        },
+        "page_width": {
+          "label": "Šírka stránky"
+        },
+        "enable_page_full_width": {
+          "label": "Povoliť plnú šírku stránky",
+          "info": "Keď je povolená plná šírka, nastavenia šírky stránky sa už nebudú uplatňovať"
+        },
+        "header_style": {
+          "content": "Štýl"
+        },
+        "small_corner_radius": {
+          "label": "Malý polomer rohu",
+          "info": "Upravuje polomer rohu pre prvky s malými zaoblenými rohmi bez ovplyvnenia úplne kruhových prvkov.",
+          "options__1": {
+            "label": "Malý"
+          },
+          "options__2": {
+            "label": "Stredný"
+          },
+          "options__3": {
+            "label": "Veľký"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Farby",
+      "settings": {
+        "header_background": {
+          "content": "Pozadie"
+        },
+        "background": {
+          "label": "Farba pozadia"
+        },
+        "background_gradient": {
+          "label": "Farba prechodu pozadia",
+          "info": "Nastavte farbu prechodu pozadia pre dynamickejšie vizuály."
+        },
+        "header_text": {
+          "content": "Text"
+        },
+        "text": {
+          "label": "Farba textu"
+        },
+        "sale_price": {
+          "label": "Farba akciovej ceny"
+        },
+        "header_button": {
+          "content": "Tlačidlo"
+        },
+        "button": {
+          "label": "Farba pozadia primárneho tlačidla"
+        },
+        "button_label": {
+          "label": "Farba štítku primárneho tlačidla"
+        },
+        "secondary_button_label": {
+          "label": "Farba orámovania a textu sekundárneho tlačidla"
+        },
+        "header_page_scheme": {
+          "content": "Farebná schéma stránky"
+        },
+        "paragraph_page_scheme": {
+          "content": "Konfigurujte globálnu farebnú schému webových stránok"
+        },
+        "header_other_colors": {
+          "content": "Ostatné definície farieb"
+        },
+        "color_success": {
+          "label": "Farba úspechu",
+          "info": "Označuje úspešnú operáciu alebo normálny stav"
+        },
+        "color_error": {
+          "label": "Farba chyby",
+          "info": "Označuje neúspešnú operáciu alebo chybové hlásenie"
+        },
+        "color_warning": {
+          "label": "Farba upozornenia",
+          "info": "Upozorňuje používateľa na niečo, čo si vyžaduje pozornosť alebo akciu"
+        }
+      }
+    },
+    "typography": {
+      "name": "Typografia",
+      "settings": {
+        "font_spacing": {
+          "label": "Medzery medzi písmenami",
+          "options__1": {
+            "label": "Tesné"
+          },
+          "options__2": {
+            "label": "Štandardné"
+          },
+          "options__3": {
+            "label": "Voľné"
+          },
+          "options__4": {
+            "label": "Široké"
+          }
+        },
+        "header_heading": {
+          "content": "Písmo nadpisu"
+        },
+        "type_header_font": {
+          "label": "Písmo",
+          "info": "Výber iného písma môže ovplyvniť rýchlosť vášho obchodu. [Zistite viac o systémových písmach.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Písmo textu"
+        },
+        "type_body_font": {
+          "label": "Písmo",
+          "info": "Výber iného písma môže ovplyvniť rýchlosť vášho obchodu. [Zistite viac o systémových písmach.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Dekoratívne písmo"
+        },
+        "type_decorative_font": {
+          "label": "Písmo",
+          "info": "Umelecké písma sa najlepšie vyberajú v skriptových alebo netradičných štýloch na zvýšenie kreativity a jedinečnosti v dizajne."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Navigácia",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Povoliť navigáciu"
+        }
+      }
+    },
+    "animations": {
+      "name": "Animácie",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Zobraziť sekcie pri posúvaní"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Povoliť postupné načítavanie obrázkov"
+        },
+        "lazy_loading_animation": {
+          "label": "Animácia postupného načítavania",
+          "options__1": {
+            "label": "Pixel"
+          },
+          "options__2": {
+            "label": "Dýchanie"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Hlavička sekcie",
+      "settings": {
+        "section_alignment": {
+          "label": "Zarovnanie obsahu"
+        },
+        "section_title_size": {
+          "label": "Veľkosť nadpisu",
+          "options__1": {
+            "label": "Malý"
+          },
+          "options__2": {
+            "label": "Stredný"
+          },
+          "options__3": {
+            "label": "Veľký"
+          },
+          "options__4": {
+            "label": "Extra veľký"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Nadpis veľkými písmenami"
+        },
+        "section_title_decorative": {
+          "label": "Dekoratívny nadpis"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Zobraziť spodnú čiaru"
+        },
+        "section_button_arrow": {
+          "label": "Tlačidlo zobrazuje šípku"
+        }
+      }
+    },
+    "cards": {
+      "name": "Karty produktov",
+      "settings": {
+        "header_media": {
+          "content": "Nastavenia obrázka produktu"
+        },
+        "card_media_padding": {
+          "label": "Odsadenie obrázka",
+          "info": "Vhodné pre karty produktov zobrazujúce obsah so zalamovaním"
+        },
+        "card_media_background_alpha": {
+          "label": "Priehľadnosť pozadia",
+          "info": "Nastavte úroveň nepriehľadnosti pre pozadie priehľadných obrázkov"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Prejdením kurzorom zobrazíte druhý obrázok"
+        },
+        "card_hover_effect": {
+          "label": "Animácia prechodu obrázka",
+          "options__1": {
+            "label": "Prelínanie"
+          },
+          "options__2": {
+            "label": "Posun"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Zobraziť predajcu"
+        },
+        "card_truncate_title": {
+          "label": "Obmedziť dĺžku názvu"
+        },
+        "card_enable_quick_add": {
+          "label": "Povoliť tlačidlo rýchleho pridania"
+        },
+        "card_quick_add_icon": {
+          "label": "Ikona rýchleho pridania",
+          "options__1": {
+            "label": "Oko"
+          },
+          "options__2": {
+            "label": "Taška"
+          },
+          "options__3": {
+            "label": "Košík"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Nastavenia vzorkovníka farieb/obrázkov"
+        },
+        "card_enable_color_swatch": {
+          "label": "Povoliť vzorkovník farieb/obrázkov"
+        },
+        "card_color_swatch_type": {
+          "label": "Typ náhľadu vzorkovníka",
+          "options__1": {
+            "label": "Obrázok variantu"
+          },
+          "options__2": {
+            "label": "Farba"
+          }
+        },
+        "header_card_rating": {
+          "content": "Nastavenia hodnotenia produktu"
+        },
+        "card_show_rating": {
+          "label": "Zobraziť hodnotenie produktu"
+        },
+        "card_star_size": {
+          "label": "Veľkosť hviezdy",
+          "options": {
+            "small": "Malá",
+            "medium": "Stredná",
+            "large": "Veľká"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Zobraziť skóre"
+        },
+        "enable_rating_preview": {
+          "label": "Povoliť režim náhľadu",
+          "info": "Zobraziť simulované údaje o hodnotení"
+        }
+      }
+    },
+    "badge": {
+      "name": "Odznaky",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Nastavenia odznaku výpredaja"
+        },
+        "enable_sale_badge": {
+          "label": "Povoliť odznak výpredaja"
+        },
+        "sale_badge_type": {
+          "label": "Typ odznaku výpredaja",
+          "options__1": {
+            "label": "Text"
+          },
+          "options__2": {
+            "label": "Suma"
+          },
+          "options__3": {
+            "label": "Percento"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Nastavenia odznaku darčeka"
+        },
+        "enable_gift_badge": {
+          "label": "Povoliť odznak darčeka"
+        },
+        "header_new_badge": {
+          "content": "Nastavenia nového odznaku"
+        },
+        "enable_new_badge": {
+          "label": "Povoliť nový odznak"
+        },
+        "new_label_basis": {
+          "label": "Základ nového štítku",
+          "options__1": {
+            "label": "Dni od zverejnenia"
+          },
+          "options__2": {
+            "label": "Značka"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Značka nového odznaku",
+          "info": "Účinné, keď je základ nového štítku nastavený na „Značka“"
+        },
+        "new_product_days": {
+          "label": "Dni nového produktu",
+          "info": "Nastavte počet dní, po ktorých sa produkt považuje za nový. Účinné, keď je základ nového štítku nastavený na „Dni od zverejnenia“. Produkty zverejnené v tomto časovom rámci budú označené ako „Nové“",
+          "options__1": {
+            "label": "7 dní"
+          },
+          "options__2": {
+            "label": "14 dní"
+          },
+          "options__3": {
+            "label": "30 dní"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Nastavenia odznaku predobjednávky"
+        },
+        "enable_preorder_badge": {
+          "label": "Povoliť odznak predobjednávky",
+          "info": "Keď je povolený odznak predobjednávky, na stránke produktu sa zobrazí aj tlačidlo predobjednávky (ak produkt spĺňa podmienky predobjednávky)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Nastavenia odznaku limitovanej edície"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Povoliť odznak limitovanej edície"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Značka produktu limitovanej edície",
+          "info": "Zadajte značku produktu, ktorá sa má zobraziť na odznaku limitovanej edície"
+        },
+        "header_custom_badge": {
+          "content": "Vlastné nastavenia odznaku"
+        },
+        "paragraph_custom_badge": {
+          "content": "Pridajte značky k produktom vo formáte _badge_name"
+        },
+        "enable_custom_badge": {
+          "label": "Povoliť vlastný odznak"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Sociálne médiá",
+      "settings": {
+        "header_share": {
+          "content": "Nastavenia zdieľania na sociálnych sieťach"
+        },
+        "enable_share_facebook": {
+          "label": "Povoliť zdieľanie na Facebooku"
+        },
+        "enable_share_twitter": {
+          "label": "Povoliť zdieľanie na Twitteri"
+        },
+        "enable_share_pinterest": {
+          "label": "Povoliť zdieľanie na Pintereste"
+        },
+        "enable_share_linkedin": {
+          "label": "Povoliť zdieľanie na Linkedine"
+        },
+        "header_socials": {
+          "content": "Moje sociálne účty"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Správanie vyhľadávania",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Povoliť návrhy vyhľadávania"
+        },
+        "search_popular_keywords": {
+          "label": "Obľúbené kľúčové slová vyhľadávania",
+          "info": "Jednotlivé kľúčové slová oddeľte čiarkou"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Formát meny",
+      "settings": {
+        "content": "Kódy mien",
+        "paragraph": "Ceny v košíku a pri pokladni vždy zobrazujú kódy mien. Príklad: 1,00 $ USD.",
+        "currency_code_enabled": {
+          "label": "Zobraziť kódy mien"
+        }
+      }
+    },
+    "cart": {
+      "name": "Nastavenia košíka",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Štýl bubliny",
+          "options__1": {
+            "label": "Košík"
+          },
+          "options__2": {
+            "label": "Rám"
+          },
+          "options__3": {
+            "label": "Text"
+          },
+          "options__4": {
+            "label": "Taška"
+          }
+        },
+        "cart_type": {
+          "label": "Typ košíka",
+          "drawer": {
+            "label": "Zásuvka"
+          },
+          "page": {
+            "label": "Stránka"
+          }
+        },
+        "show_vendor": {
+          "label": "Zobraziť predajcu"
+        },
+        "show_cart_note": {
+          "label": "Povoliť poznámku ku košíku"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Produkt na darčekové balenie",
+          "info": "Pridajte produkt, ktorý poskytne možnosť darčekového balenia na stránke košíka"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Zobraziť odhad dopravy"
+        },
+        "enable_cart_apply_code": {
+          "label": "Povoliť použitie zľavového kódu"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Indikátor priebehu dopravy zdarma"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Povoliť indikátor priebehu dopravy zdarma"
+        },
+        "paragraph_no_free": {
+          "content": "+ Doprava zdarma nie je splnená"
+        },
+        "paragraph_free": {
+          "content": "+ Doprava zdarma je splnená"
+        },
+        "shipping_text_color": {
+          "label": "Farba textu panela"
+        },
+        "shipping_bar_color": {
+          "label": "Farba pozadia panela"
+        },
+        "free_shipping_threshold": {
+          "label": "Hranica dopravy zdarma",
+          "info": "Zadajte celočíselnú sumu v predvolenej mene obchodu; automaticky sa prepočítava pre iné meny."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Povoliť efekt oslavy konfetami",
+          "info": "Efekt oslavy konfetami sa spustí, keď košík dosiahne sumu dopravy zdarma"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Obrázok favicon",
+          "info": "Bude zmenšený na 32 x 32 px"
+        }
+      }
+    },
+    "others": {
+      "name": "Ostatné",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Povoliť efekt blikania názvu karty prehliadača",
+          "info": "Prepnutím názvu karty prehliadača, keď je stránka neaktívna, upútate pozornosť"
+        },
+        "enable_festival_effect": {
+          "label": "Povoliť festivalový efekt"
+        },
+        "festival": {
+          "label": "Festival",
+          "options__1": {
+            "label": "Vianoce"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Povoliť prekrytie hlavičky"
+        },
+        "header_overlay_position": {
+          "label": "Pozícia prekrytia hlavičky",
+          "options__1": {
+            "label": "Hore"
+          },
+          "options__2": {
+            "label": "Dole"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Povoliť prekrytie loga"
+        },
+        "enable_christmas_snow": {
+          "label": "Povoliť vianočný sneh"
+        },
+        "christmas_snow_duration": {
+          "label": "Trvanie sneženia"
+        },
+        "enable_footer_overlay": {
+          "label": "Povoliť prekrytie päty"
+        },
+        "cursor_style": {
+          "label": "Štýl kurzora",
+          "options__1": {
+            "label": "Predvolený"
+          },
+          "options__2": {
+            "label": "Vianočná pančucha"
+          },
+          "options__3": {
+            "label": "Mikulášska čiapka"
+          },
+          "options__4": {
+            "label": "Snehová vločka"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Zobrazenie produktu",
+        "media-layout": "Médiá a rozloženie",
+        "content-info": "Obsah a informácie",
+        "forms-interaction": "Formuláre a interakcia",
+        "navigation-search": "Navigácia a vyhľadávanie",
+        "functional-widgets": "Funkčné miniaplikácie",
+        "team-social-proof": "Tím a sociálny dôkaz",
+        "custom-advanced": "Vlastné a rozšírené"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Povoliť plnú šírku"
+        },
+        "grid": {
+          "header_content": "Nastavenia mriežky",
+          "paragraph_content": "+ Nastavenia mriežky",
+          "label": "Mriežka"
+        },
+        "list": {
+          "header_content": "Nastavenia zoznamu",
+          "paragraph_content": "+ Nastavenia zoznamu",
+          "label": "Zoznam"
+        },
+        "slider": {
+          "header_content": "Nastavenia posúvača",
+          "paragraph_content": "+ Nastavenia posúvača",
+          "label": "Posúvač"
+        },
+        "scroll": {
+          "header_content": "Nastavenia posúvania",
+          "paragraph_content": "+ Nastavenia posúvania",
+          "label": "Posúvanie"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Účinné na počítači"
+        },
+        "show": {
+          "label": "Zobraziť na počítači"
+        }
+      },
+      "mobile": {
+        "header_content": "Nastavenia pre mobilné zariadenia",
+        "hide": {
+          "label": "Skryť na mobilných zariadeniach"
+        },
+        "show": {
+          "label": "Zobraziť na mobilných zariadeniach"
+        },
+        "effect": {
+          "info": "Účinné na mobilných zariadeniach"
+        },
+        "disable_animation_effect": {
+          "label": "Vypnúť animáciu na mobilných zariadeniach"
+        }
+      },
+      "animation": {
+        "content": "Animácie",
+        "image_behavior": {
+          "label": "Správanie obrázka",
+          "options__1": {
+            "label": "Žiadne"
+          },
+          "options__2": {
+            "label": "Ambientný pohyb"
+          },
+          "options__3": {
+            "label": "Pevná pozícia pozadia"
+          },
+          "options__4": {
+            "label": "Priblíženie pri posúvaní"
+          },
+          "options__5": {
+            "label": "Paralaxné posúvanie"
+          },
+          "info": "Efekty priblíženia a paralaxy sú na mobilných zariadeniach vypnuté, aby sa zlepšil výkon."
+        }
+      },
+      "padding": {
+        "header_content": "Odsadenie sekcie",
+        "padding_top": {
+          "label": "Horné odsadenie"
+        },
+        "padding_bottom": {
+          "label": "Spodné odsadenie"
+        }
+      },
+      "margin": {
+        "header_content": "Okraj sekcie",
+        "margin_top": {
+          "label": "Horný okraj"
+        },
+        "margin_bottom": {
+          "label": "Spodný okraj"
+        }
+      },
+      "spacing": "Medzery",
+      "colors": {
+        "header_content": "Nastavenia farieb",
+        "scheme": {
+          "label": "Farebná schéma"
+        },
+        "foreground": {
+          "label": "Farba popredia"
+        },
+        "background": {
+          "label": "Farba pozadia"
+        },
+        "enable_custom_color": {
+          "label": "Povoliť vlastnú farbu"
+        },
+        "custom_color": {
+          "label": "Vlastná farba"
+        }
+      },
+      "position": {
+        "label": "Pozícia",
+        "options__1": {
+          "label": "Hore vľavo"
+        },
+        "options__2": {
+          "label": "Hore v strede"
+        },
+        "options__3": {
+          "label": "Hore vpravo"
+        },
+        "options__4": {
+          "label": "V strede vľavo"
+        },
+        "options__5": {
+          "label": "V strede v strede"
+        },
+        "options__6": {
+          "label": "Vpravo v strede"
+        },
+        "options__7": {
+          "label": "Vľavo dole"
+        },
+        "options__8": {
+          "label": "V strede dole"
+        },
+        "options__9": {
+          "label": "Vpravo dole"
+        }
+      },
+      "text-alignment": {
+        "label": "Zarovnanie obsahu"
+      },
+      "text-content": {
+        "header_content": "Nadpis a popis",
+        "caption": {
+          "label": "Popis"
+        },
+        "heading": {
+          "label": "Nadpis",
+          "decorative": {
+            "label": "Dekoratívny nadpis"
+          },
+          "hollow": {
+            "label": "Duté písmo"
+          },
+          "size": {
+            "label": "Veľkosť nadpisu",
+            "options__1": {
+              "label": "Malý"
+            },
+            "options__2": {
+              "label": "Stredný"
+            },
+            "options__3": {
+              "label": "Veľký"
+            },
+            "options__4": {
+              "label": "Extra veľký"
+            }
+          },
+          "uppercase": {
+            "label": "Nadpis veľkými písmenami"
+          },
+          "color": {
+            "label": "Farba nadpisu"
+          }
+        },
+        "description": {
+          "label": "Popis"
+        },
+        "effect": {
+          "label": "Efekt textu",
+          "options__1": {
+            "label": "Žiadny"
+          },
+          "options__2": {
+            "label": "Tieň"
+          },
+          "options__3": {
+            "label": "Pozadie"
+          }
+        },
+        "limit_description_height": {
+          "label": "Obmedziť výšku popisu"
+        }
+      },
+      "content": {
+        "header_content": "Nastavenia obsahu",
+        "content_width": {
+          "label": "Šírka obsahu",
+          "options__1": {
+            "label": "Úzka"
+          },
+          "options__2": {
+            "label": "Normálna"
+          },
+          "options__3": {
+            "label": "Široká"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Nastavenia karty",
+        "card_size": {
+          "label": "Veľkosť karty",
+          "options_1": {
+            "label": "Malá"
+          },
+          "options_2": {
+            "label": "Stredná"
+          },
+          "options_3": {
+            "label": "Veľká"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Zobraziť obal karty"
+        },
+        "card_wrapper_scheme": {
+          "label": "Farebná schéma obalu"
+        }
+      },
+      "columns": {
+        "label": "Počet stĺpcov",
+        "options__1": {
+          "label": "1 stĺpec"
+        },
+        "options__2": {
+          "label": "2 stĺpce"
+        },
+        "options__3": {
+          "label": "3 stĺpce"
+        },
+        "options__4": {
+          "label": "4 stĺpce"
+        }
+      },
+      "banner": {
+        "header_content": "Nastavenia bannera",
+        "top_content": "Nastavenia horného bannera",
+        "height": {
+          "label": "Výška bannera",
+          "options__1": {
+            "label": "Malá",
+            "info": "Odporúča sa 1800 x 600px .jpg"
+          },
+          "options__2": {
+            "label": "Stredná",
+            "info": "Odporúča sa 1800 x 800px .jpg"
+          },
+          "options__3": {
+            "label": "Veľká",
+            "info": "Odporúča sa 1800 x 1000px .jpg"
+          },
+          "options__4": {
+            "label": "Prispôsobiť"
+          },
+          "options__5": {
+            "label": "Úzka",
+            "info": "Odporúča sa 1800 x 300px .jpg"
+          }
+        },
+        "height_mobile": {
+          "info": "Odporúča sa 640 x 960px .jpg"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Zobraziť navigačnú lištu"
+        }
+      },
+      "icon": {
+        "label": "Ikona",
+        "groups": {
+          "shop": "Obchod",
+          "shipping": "Preprava",
+          "order": "Objednávka",
+          "communication": "Komunikácia",
+          "tech": "Technológie",
+          "food_drink": "Jedlo a pitie",
+          "clothing": "Oblečenie",
+          "sports": "Športy",
+          "others": "Ostatné"
+        },
+        "options__1": {
+          "label": "Žiadna"
+        },
+        "options__2": {
+          "label": "Košík"
+        },
+        "options__3": {
+          "label": "Želanie"
+        },
+        "options__4": {
+          "label": "Výpredaj"
+        },
+        "options__5": {
+          "label": "Nové"
+        },
+        "options__6": {
+          "label": "Horúce"
+        },
+        "options__7": {
+          "label": "Darček"
+        },
+        "options__8": {
+          "label": "Nákladné auto"
+        },
+        "options__9": {
+          "label": "Lietadlo"
+        },
+        "options__10": {
+          "label": "Parník"
+        },
+        "options__11": {
+          "label": "Sledovanie"
+        },
+        "options__12": {
+          "label": "Vrátenie"
+        },
+        "options__13": {
+          "label": "Vrátenie peňazí"
+        },
+        "options__14": {
+          "label": "Bezpečnosť"
+        },
+        "options__15": {
+          "label": "Karta"
+        },
+        "options__16": {
+          "label": "Peniaze"
+        },
+        "options__17": {
+          "label": "Telefón"
+        },
+        "options__18": {
+          "label": "E-mail"
+        },
+        "options__19": {
+          "label": "Chat"
+        },
+        "options__20": {
+          "label": "24H"
+        },
+        "options__21": {
+          "label": "Servis"
+        },
+        "options__22": {
+          "label": "Otázka"
+        },
+        "options__23": {
+          "label": "Odoslať"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Fotoaparát"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Tlač"
+        },
+        "options__30": {
+          "label": "Skenovať"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Jablko"
+        },
+        "options__33": {
+          "label": "Mrkva"
+        },
+        "options__34": {
+          "label": "Citrón"
+        },
+        "options__35": {
+          "label": "Burger"
+        },
+        "options__36": {
+          "label": "Torta"
+        },
+        "options__37": {
+          "label": "Káva"
+        },
+        "options__38": {
+          "label": "Mlieko"
+        },
+        "options__39": {
+          "label": "Pivo"
+        },
+        "options__40": {
+          "label": "Zmrzlina"
+        },
+        "options__41": {
+          "label": "Vidlička a lyžica"
+        },
+        "options__42": {
+          "label": "Diamant"
+        },
+        "options__43": {
+          "label": "Hodiny"
+        },
+        "options__44": {
+          "label": "Pravítko"
+        },
+        "options__45": {
+          "label": "Oko"
+        },
+        "options__46": {
+          "label": "Zvonček"
+        },
+        "options__47": {
+          "label": "Svetlo"
+        },
+        "options__48": {
+          "label": "Batéria"
+        },
+        "options__49": {
+          "label": "Hviezda"
+        },
+        "options__50": {
+          "label": "Kniha"
+        },
+        "options__51": {
+          "label": "Šaty"
+        },
+        "options__52": {
+          "label": "Nohavice"
+        },
+        "options__53": {
+          "label": "Topánka"
+        },
+        "options__54": {
+          "label": "Klobúk"
+        },
+        "options__55": {
+          "label": "Sukňa"
+        },
+        "options__56": {
+          "label": "Topy"
+        },
+        "options__57": {
+          "label": "Šortky"
+        },
+        "options__58": {
+          "label": "Ponožky"
+        },
+        "options__59": {
+          "label": "Taška"
+        },
+        "options__60": {
+          "label": "Beh"
+        },
+        "options__61": {
+          "label": "Vzpieranie"
+        },
+        "options__62": {
+          "label": "Plávanie"
+        },
+        "options__63": {
+          "label": "Cyklistika"
+        },
+        "options__64": {
+          "label": "Joga"
+        },
+        "options__65": {
+          "label": "Lyžovanie"
+        },
+        "options__66": {
+          "label": "Kalendár"
+        }
+      },
+      "media": {
+        "header_content": "Nastavenia médií",
+        "media_fit": {
+          "label": "Prispôsobenie médií",
+          "options__1": {
+            "label": "Prekryť"
+          },
+          "options__2": {
+            "label": "Obsiahnuť"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Nastavenia obrázka",
+        "image_picker": {
+          "label": "Vybrať obrázok"
+        },
+        "show_image": {
+          "label": "Zobraziť obrázok"
+        },
+        "show_background_image": {
+          "label": "Zobraziť obrázok na pozadí"
+        },
+        "background_image_picker": {
+          "label": "Obrázok na pozadí"
+        },
+        "image_fixed": {
+          "label": "Pevná pozícia obrázka"
+        },
+        "image_opacity": {
+          "label": "Priehľadnosť obrázka"
+        },
+        "image_blur": {
+          "label": "Rozmazanie obrázka"
+        },
+        "image_overlay_opacity": {
+          "label": "Priehľadnosť prekrytia obrázka"
+        },
+        "image_width": {
+          "label": "Šírka obrázka",
+          "options__1": {
+            "label": "Malá"
+          },
+          "options__2": {
+            "label": "Stredná"
+          },
+          "options__3": {
+            "label": "Veľká"
+          }
+        },
+        "image_height": {
+          "label": "Výška obrázka",
+          "options__1": {
+            "label": "Malá"
+          },
+          "options__2": {
+            "label": "Stredná"
+          },
+          "options__3": {
+            "label": "Veľká"
+          },
+          "options__4": {
+            "label": "Prispôsobiť"
+          }
+        },
+        "image_ratio": {
+          "label": "Pomer strán obrázka",
+          "options__1": {
+            "label": "Štvorec (1:1)"
+          },
+          "options__2": {
+            "label": "Na výšku (4:5)"
+          },
+          "options__3": {
+            "label": "Na šírku (8:5)"
+          },
+          "options__4": {
+            "label": "Panoramatický (16:9)"
+          },
+          "options__5": {
+            "label": "Úzky (20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Nastavenia videa",
+        "video": {
+          "label": "Video",
+          "info": "Odporúčame nahrávať krátke videá s dĺžkou 10 – 15 sekúnd, aby ste optimalizovali rýchlosť načítania a zážitok."
+        },
+        "video_url": {
+          "label": "Vložiť URL adresu videa",
+          "info": "Použite URL adresu YouTube alebo Vimeo"
+        },
+        "enable_controls": {
+          "label": "Povoliť ovládacie prvky videa"
+        },
+        "enable_autoload": {
+          "label": "Povoliť automatické načítanie videa",
+          "info": "Zvážte vypnutie, aby ste zlepšili SEO, keď je video v hlavnej oblasti prvej obrazovky."
+        },
+        "enable_looping": {
+          "label": "Povoliť opakovanie videa"
+        },
+        "cover_image": {
+          "label": "Titulný obrázok"
+        },
+        "video_overlay_opacity": {
+          "label": "Priehľadnosť prekrytia videa"
+        },
+        "video_width": {
+          "label": "Šírka videa"
+        },
+        "video_height": {
+          "label": "Výška videa"
+        }
+      },
+      "seo": {
+        "header_content": "Optimalizácia SEO",
+        "seo_title": {
+          "label": "Názov sekcie",
+          "info": "Pomáha zariadeniam opísať túto sekciu, čím sa zlepšuje skóre SEO"
+        },
+        "if_as_main_area": {
+          "label": "Ako hlavná oblasť na prvej obrazovke",
+          "info": "Ak je nastavená ako hlavná oblasť v hornej časti stránky, bude optimalizovaná na zlepšenie skóre SEO. Zistite viac o [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Vyberte kolekciu produktov"
+      },
+      "url": {
+        "label": "Vyberte odkaz"
+      },
+      "link-list": {
+        "label": "Ponuka"
+      },
+      "social-list": {
+        "header_content": "Nastavenia sociálnych sietí",
+        "show_social": {
+          "label": "Zobraziť sociálne siete"
+        },
+        "social_style": {
+          "label": "Štýl sociálnych sietí",
+          "options__1": {
+            "label": "Ikona"
+          },
+          "options__2": {
+            "label": "Okraj"
+          },
+          "options__3": {
+            "label": "Obálka"
+          }
+        },
+        "social_type": {
+          "label": "Typ sociálnej siete"
+        }
+      },
+      "product-list": {
+        "label": "Vyberte zoznam produktov"
+      },
+      "product": {
+        "label": "Vyberte produkt"
+      },
+      "article": {
+        "label": "Vyberte článok"
+      },
+      "blog": {
+        "label": "Vyberte blog"
+      },
+      "slider": {
+        "header_content": "Nastavenia posúvača",
+        "paragraph_content": "+ Nastavenia posúvača",
+        "enable_desktop_slider": {
+          "label": "Povoliť posúvač na počítači"
+        },
+        "enable_mobile_slider": {
+          "label": "Povoliť posúvač na mobile"
+        },
+        "enable_slider_overlay": {
+          "label": "Povoliť prekrytie posúvača"
+        },
+        "auto_rotate": {
+          "label": "Povoliť automatické prehrávanie"
+        },
+        "change_slides_speed": {
+          "label": "Interval automatického prehrávania"
+        },
+        "show_nav_buttons": {
+          "label": "Zobraziť navigačné tlačidlá"
+        },
+        "nav_button_style": {
+          "label": "Štýl navigačných tlačidiel",
+          "options__1": {
+            "label": "Jednoduchý"
+          },
+          "options__2": {
+            "label": "Okraj"
+          },
+          "options__3": {
+            "label": "Plný"
+          },
+          "options__4": {
+            "label": "Pohyblivý"
+          }
+        },
+        "show_page_dots": {
+          "label": "Zobraziť bodky stránkovania"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Štýl stránkovania",
+          "options__1": {
+            "label": "Stránkovač"
+          },
+          "options__2": {
+            "label": "Načítať viac"
+          },
+          "options__3": {
+            "label": "Nekonečné načítavanie"
+          }
+        },
+        "items_per_page": {
+          "label": "Položiek na stránku"
+        }
+      },
+      "button": {
+        "header_content": "Nastavenia tlačidla",
+        "header_primary_content": "Primárne tlačidlo",
+        "header_secondary_content": "Sekundárne tlačidlo",
+        "show_button": {
+          "label": "Zobraziť tlačidlo"
+        },
+        "button_label": {
+          "label": "Označenie tlačidla",
+          "info": "Ak chcete tlačidlo skryť, nechajte prázdne"
+        },
+        "button_link": {
+          "label": "Odkaz tlačidla"
+        },
+        "button_style": {
+          "label": "Štýl tlačidla",
+          "options__1": {
+            "label": "Primárny"
+          },
+          "options__2": {
+            "label": "Sekundárny"
+          }
+        },
+        "button_arrow": {
+          "label": "Tlačidlo zobrazuje šípku"
+        }
+      },
+      "newsletter": {
+        "header_content": "Newsletter",
+        "show_newsletter": {
+          "label": "Zobraziť newsletter",
+          "info": "Každá registrácia vytvorí zákazníka vo vašom obchode."
+        },
+        "input_style": {
+          "label": "Štýl vstupu",
+          "options__1": {
+            "label": "Normálny"
+          },
+          "options__2": {
+            "label": "Čiara"
+          },
+          "options__3": {
+            "label": "Oddelené"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Autor",
+        "name": {
+          "label": "Meno autora"
+        },
+        "avatar": {
+          "label": "Avatar autora"
+        },
+        "show_verified": {
+          "label": "Zobraziť overené"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Zľavový kód"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Predvolené rozbalenie"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Zobraziť odporúčané produkty"
+        },
+        "type": {
+          "label": "Metóda odporúčania",
+          "info": "Inteligentné odporúčania automaticky navrhnú súvisiace produkty na základe nedávnej histórie prehliadania",
+          "options__1": {
+            "label": "Inteligentné"
+          },
+          "options__2": {
+            "label": "Manuálne"
+          }
+        },
+        "header_auto": {
+          "content": "Nastavenia inteligentných odporúčaní"
+        },
+        "paragraph_auto": {
+          "content": "+ Nastavenia inteligentných odporúčaní"
+        },
+        "auto_limit": {
+          "label": "Maximálny počet zobrazovaných produktov"
+        },
+        "header_manual": {
+          "content": "Nastavenia manuálnych odporúčaní"
+        },
+        "paragraph_manual": {
+          "content": "+ Nastavenia manuálnych odporúčaní"
+        }
+      }
+    },
+    "apps": {
+      "name": "Aplikácie",
+      "settings": {
+        "include_margins": {
+          "label": "Okraje sekcie budú rovnaké ako v téme"
+        }
+      },
+      "presets": {
+        "name": "Aplikácie"
+      }
+    },
+    "breadcrumb": {
+      "name": "Navigácia"
+    },
+    "announcement-bar": {
+      "name": "Panel s oznamom",
+      "settings": {
+        "social_media": {
+          "content": "Sociálne médiá"
+        },
+        "show_social": {
+          "label": "Zobraziť sociálne médiá"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Oznam",
+          "settings": {
+            "content": {
+              "label": "Oznam"
+            },
+            "link": {
+              "label": "Odkaz"
+            }
+          }
+        },
+        "link": {
+          "name": "Rýchly odkaz",
+          "settings": {
+            "text": {
+              "label": "Text"
+            },
+            "link": {
+              "label": "Odkaz"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Panel s oznamom"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Plynulé posúvanie",
+      "settings": {
+        "direction": {
+          "label": "Smer posúvania",
+          "options__1": {
+            "label": "Doľava"
+          },
+          "options__2": {
+            "label": "Doprava"
+          }
+        },
+        "gap": {
+          "label": "Rozostup buniek"
+        },
+        "speed": {
+          "label": "Rýchlosť",
+          "info": "Vzdialenosť posunu za sekundu, v px"
+        },
+        "display_border_blur": {
+          "label": "Zobraziť rozmazanie okraja"
+        },
+        "enable_scroll_synergy": {
+          "label": "Povoliť synergiu posúvania"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Text",
+          "settings": {
+            "content": {
+              "label": "Obsah"
+            },
+            "font_size": {
+              "label": "Veľkosť písma"
+            },
+            "font_weight": {
+              "label": "Hrúbka písma",
+              "options__1": {
+                "label": "Tenké"
+              },
+              "options__2": {
+                "label": "Svetlé"
+              },
+              "options__3": {
+                "label": "Normálne"
+              },
+              "options__4": {
+                "label": "Tučné"
+              },
+              "options__5": {
+                "label": "Čierne"
+              },
+              "info": "Možnosti hrúbky písma závisia od zvoleného typu písma; niektoré podporujú menej hrúbok"
+            },
+            "header_custom_color": {
+              "content": "Vlastné nastavenia farieb"
+            }
+          }
+        },
+        "icon": {
+          "name": "Ikona",
+          "settings": {
+            "icon_size": {
+              "label": "Veľkosť ikony"
+            },
+            "header_custom_color": {
+              "content": "Vlastné nastavenia farieb"
+            }
+          }
+        },
+        "image": {
+          "name": "Obrázok",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 100 x 100px .jpg"
+            },
+            "image_size": {
+              "label": "Veľkosť obrázka"
+            },
+            "image_rotate": {
+              "label": "Uhol otočenia obrázka"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Oddeľovač",
+          "settings": {
+            "width": {
+              "label": "Šírka oddeľovača"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Plynulé posúvanie"
+      }
+    },
+    "countdown": {
+      "name": "Odpočítavanie",
+      "settings": {
+        "show": {
+          "label": "Zobraziť odpočítavanie"
+        },
+        "simple_style": {
+          "label": "Povoliť jednoduchý štýl"
+        },
+        "countdown_header": {
+          "content": "Nastavenia odpočítavania"
+        },
+        "end_time": {
+          "label": "Čas ukončenia",
+          "info": "Formát času ukončenia: rrrr-mm-dd hh:mm, napr. 2024-05-01 12:25, používa nastavenia časového pásma obchodu, [Upraviť časové pásmo obchodu](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Správa po ukončení"
+        },
+        "hide_when_end": {
+          "label": "Skryť odpočítavanie po ukončení"
+        },
+        "timer_background_color": {
+          "label": "Farba pozadia časovača"
+        },
+        "timer_foreground_color": {
+          "label": "Farba textu časovača"
+        }
+      },
+      "presets": {
+        "name": "Odpočítavanie"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Miniatúry kolekcie",
+      "settings": {
+        "style": {
+          "label": "Štýl rozloženia",
+          "options__1": {
+            "label": "Horizontálne"
+          },
+          "options__2": {
+            "label": "Vertikálne"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Prispôsobiť pre priehľadný obrázok",
+          "info": "Ak má obrázok kolekcie priehľadné pozadie, odporúča sa povoliť túto možnosť pre optimálne zobrazenie."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kolekcia",
+          "settings": {
+            "heading": {
+              "info": "Ak chcete použiť názov vybranej kolekcie, nechajte prázdne"
+            },
+            "image": {
+              "info": "Odporúča sa 200 x 200px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Miniatúry kolekcie"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Úzky bannerový obrázok",
+      "settings": {
+        "image_mobile": {
+          "info": "Odporúča sa 640 x 150px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Úzky bannerový obrázok"
+      }
+    },
+    "drawer": {
+      "name": "Bočný panel"
+    },
+    "cart-drawer": {
+      "name": "Panel košíka",
+      "settings": {
+        "paragraph": {
+          "content": "Ak chcete zobraziť panel košíka, prejdite do časti [Nastavenia šablóny](/editor?context=theme&category=cart) a v nastaveniach košíka vyberte možnosť „Panel“ ako typ košíka."
+        },
+        "header_empty": {
+          "content": "Nastavenia prázdneho košíka"
+        },
+        "header_not_empty": {
+          "content": "Nastavenia neprázdneho košíka"
+        },
+        "show_complementary_products": {
+          "label": "Zobraziť doplnkové produkty",
+          "info": "Zobrazte produkty súvisiace s naposledy pridanou položkou v košíku. Najprv pridajte doplnkové produkty k položkám"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Región a jazyk",
+      "settings": {
+        "show_filter": {
+          "label": "Zobraziť vyhľadávanie"
+        },
+        "show_regions": {
+          "label": "Zobraziť regióny"
+        },
+        "show_languages": {
+          "label": "Zobraziť jazyky"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Panel vyhľadávania"
+    },
+    "quick-add-drawer": {
+      "name": "Panel rýchleho nákupu",
+      "settings": {
+        "product": {
+          "label": "Ukážkový produkt",
+          "info": "Upozorňujeme, že ukážkový produkt slúži len na testovanie rozloženia a štýlu"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Tabuľka porovnania produktov",
+      "settings": {
+        "header_content": {
+          "content": "Nastavenia tabuľky"
+        },
+        "show_variant_options": {
+          "label": "Zobraziť možnosti variantu",
+          "info": "Určuje, či sa majú v porovnávacej tabuľke zobraziť atribúty variantu produktu (napríklad farba, veľkosť atď.)"
+        },
+        "show_weight": {
+          "label": "Zobraziť hmotnosť produktu"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Metafield kategórie",
+          "settings": {
+            "key": {
+              "label": "Kľúč atribútu"
+            },
+            "label": {
+              "label": "Označenie atribútu",
+              "info": "Prispôsobiteľná hodnota označenia"
+            },
+            "paragraph__1": {
+              "content": "Hodnotu kľúča metafieldov je možné nastaviť a zobraziť v oblasti „Nastavenia“ > „Metafieldy“ v administrácii Shopify. Viac informácií nájdete v časti [Vlastné metafieldy](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Metafieldy kategórií sú vstavané metafieldy Shopify s priestorom názvov „shopify“. Viac informácií nájdete v časti [Metafieldy kategórií](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Vlastný metafield",
+          "settings": {
+            "key": {
+              "label": "Kľúč atribútu"
+            },
+            "label": {
+              "label": "Označenie atribútu"
+            },
+            "paragraph": {
+              "content": "Kľúčovú hodnotu meta polí je možné nastaviť a zobraziť v oblasti „Nastavenia“ > „Meta polia“ v administrátorskom rozhraní Shopify. Viac informácií nájdete v časti [Vlastné meta polia](https://help.shopify.com/en/manual/custom-data/metafields). Medzi podporované typy hodnôt patria Dátum, Peniaze, Hmotnosť, Dátum a čas, Hodnotenie, Farba, Jednoriadkový text, Celé číslo, Desatinné číslo, Rozmer a Objem. Zoznam hodnôt nie je podporovaný."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tabuľka na porovnanie produktov"
+      }
+    },
+    "testimonial": {
+      "name": "Referencie",
+      "settings": {
+        "paragraph": {
+          "content": "Pridajte dostatok blokov na povolenie posúvania"
+        },
+        "direction": {
+          "label": "Smer posúvania",
+          "options__1": {
+            "label": "Rovnaký"
+          },
+          "options__2": {
+            "label": "Opačný"
+          }
+        },
+        "speed": {
+          "label": "Rýchlosť",
+          "info": "Vzdialenosť posunu za sekundu, v px"
+        },
+        "star_color": {
+          "label": "Farba hviezdy"
+        },
+        "enlarge_first_letter": {
+          "label": "Zväčšiť prvé písmeno"
+        },
+        "image": {
+          "info": "Odporúčaná veľkosť 800 x 600 px .jpg"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Zákaznícka recenzia",
+          "settings": {
+            "rating": {
+              "label": "Hodnotenie"
+            },
+            "content": {
+              "label": "Obsah recenzie"
+            },
+            "author_avatar": {
+              "info": "Odporúčaná veľkosť 50 x 50 px .jpg"
+            }
+          }
+        },
+        "image": {
+          "name": "Obrázok",
+          "settings": {
+            "image": {
+              "info": "Odporúčaná veľkosť 400 x 300 px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Referencie"
+      }
+    },
+    "custom-section-header": {
+      "name": "Vlastná hlavička sekcie",
+      "settings": {
+        "header_header": {
+          "content": "Nastavenia hlavičky sekcie"
+        },
+        "show_section_header": {
+          "label": "Zobraziť hlavičku sekcie"
+        },
+        "water_text": {
+          "label": "Text vodoznaku na pozadí"
+        },
+        "show_title_bottom_line": {
+          "label": "Zobraziť spodnú čiaru"
+        }
+      },
+      "presets": {
+        "name": "Vlastná hlavička sekcie"
+      }
+    },
+    "custom-liquid": {
+      "name": "Vlastný liquid",
+      "settings": {
+        "custom_liquid": {
+          "label": "Kód Liquid",
+          "info": "Pridajte úryvky aplikácií alebo iný kód na vytvorenie pokročilých úprav. [Ďalšie informácie](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Vlastný liquid"
+      }
+    },
+    "contact-form": {
+      "name": "Kontaktný formulár",
+      "settings": {
+        "heading": {
+          "label": "Nadpis formulára"
+        },
+        "description": {
+          "label": "Popis formulára"
+        },
+        "show_form_phone": {
+          "label": "Zobraziť pole telefónneho čísla"
+        },
+        "form_first": {
+          "label": "Formulár je prvý"
+        },
+        "header_more": {
+          "content": "Ďalšie kontaktné informácie"
+        },
+        "show_more_contact": {
+          "label": "Zobraziť ďalšie kontaktné informácie"
+        },
+        "more_address": {
+          "label": "Kontaktná adresa"
+        },
+        "more_phone": {
+          "label": "Kontaktné telefónne číslo"
+        },
+        "more_email": {
+          "label": "Kontaktný e-mail"
+        },
+        "more_business_hours": {
+          "label": "Otváracie hodiny"
+        }
+      },
+      "presets": {
+        "name": "Kontaktný formulár"
+      }
+    },
+    "popup": {
+      "name": "Vyskakovacie upozornenie"
+    },
+    "popup-newsletter": {
+      "name": "Vyskakovacie okno udalosti",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Zakázať pre prihlásených používateľov",
+          "info": "Neplatí, keď je téma v režime úprav."
+        },
+        "delay": {
+          "label": "Čas oneskorenia",
+          "info": "Oneskorenie neplatí, keď je téma v režime úprav."
+        },
+        "frequency": {
+          "label": "Frekvencia zobrazovania"
+        },
+        "image": {
+          "info": "Odporúčaná veľkosť 360 x 480 px .jpg. Nezobrazuje sa na mobilných zariadeniach, aby boli splnené pokyny spoločnosti Google pre vsunuté reklamy pre lepšie SEO"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Nadpis"
+        },
+        "text": {
+          "name": "Text"
+        },
+        "newsletter": {
+          "name": "Registračný formulár"
+        },
+        "buttons": {
+          "name": "Tlačidlá"
+        },
+        "social_list": {
+          "name": "Zoznam sociálnych sietí"
+        },
+        "discount": {
+          "name": "Zľava"
+        },
+        "countdown": {
+          "name": "Odpočítavanie"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Vyskakovacie okno na overenie veku",
+      "settings": {
+        "debug_mode": {
+          "label": "Povoliť režim ladenia",
+          "info": "Vynúti zobrazenie vyskakovacieho okna na overenie veku pri každom obnovení len na účely úprav. Nezabudnite zakázať [režim ladenia] pri spustení svojho obchodu."
+        },
+        "header_background": {
+          "content": "Nastavenia pozadia"
+        },
+        "paragraph_message": {
+          "content": "+ Správa pre maloletých"
+        },
+        "declined_heading": {
+          "label": "Zamietnutý nadpis"
+        },
+        "declined_description": {
+          "label": "Zamietnutý popis"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Panel nástrojov",
+      "settings": {
+        "position": {
+          "label": "Pozícia zobrazenia",
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "Vpravo"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Hľadať"
+        },
+        "global": {
+          "name": "Jazyk a oblasť"
+        },
+        "phone": {
+          "name": "Telefón",
+          "settings": {
+            "phone": {
+              "label": "Telefón"
+            }
+          }
+        },
+        "email": {
+          "name": "E-mail",
+          "settings": {
+            "email": {
+              "label": "E-mail"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Vyskakovacie okno udalosti",
+          "settings": {
+            "icon": {
+              "label": "Ikona",
+              "options__1": {
+                "label": "E-mail"
+              },
+              "options__2": {
+                "label": "Darček"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Zoznam log",
+      "settings": {
+        "enable_gray": {
+          "label": "Povoliť odtiene sivej"
+        },
+        "enable_chaser_light": {
+          "label": "Povoliť efekt svetla prenasledovateľa",
+          "info": "Efekt svetla je dostupný len vtedy, keď je povolené zobrazenie v odtieňoch sivej"
+        },
+        "interval": {
+          "label": "Interval osvetlenia"
+        },
+        "new_tab_open": {
+          "label": "Otvoriť v novej karte",
+          "info": "Otvorte odkaz v novej karte, platí pre externé odkazy"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logo",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 300 x 300px .png"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zoznam log"
+      }
+    },
+    "text-with-icons": {
+      "name": "Text s ikonami",
+      "settings": {
+        "icon_size": {
+          "label": "Veľkosť ikony",
+          "options__1": {
+            "label": "Malá"
+          },
+          "options__2": {
+            "label": "Stredná"
+          },
+          "options__3": {
+            "label": "Veľká"
+          }
+        },
+        "hide_description": {
+          "label": "Skryť popis na mobile",
+          "info": "Ak chcete, aby bolo mobilné rozloženie kompaktnejšie, môžete skryť popis"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Text ikony",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 100 x 100px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Text s ikonami"
+      }
+    },
+    "video-banner": {
+      "name": "Video banner",
+      "settings": {
+        "video_height": {
+          "label": "Výška videa",
+          "options__1": {
+            "label": "Prispôsobiť"
+          },
+          "options__2": {
+            "label": "Malá"
+          },
+          "options__3": {
+            "label": "Stredná"
+          },
+          "options__4": {
+            "label": "Veľká"
+          }
+        }
+      },
+      "presets": {
+        "name": "Video banner"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Banner na porovnanie obrázkov",
+      "settings": {
+        "comparison_direction": {
+          "label": "Smer porovnania",
+          "options__1": {
+            "label": "Horizontálne porovnanie"
+          },
+          "options__2": {
+            "label": "Vertikálne porovnanie"
+          }
+        },
+        "header_before": {
+          "content": "Nastavenia pred"
+        },
+        "before_image": {
+          "label": "Obrázok pred"
+        },
+        "before_heading": {
+          "label": "Nadpis pred"
+        },
+        "before_heading_color": {
+          "label": "Farba nadpisu pred"
+        },
+        "header_after": {
+          "content": "Nastavenia po"
+        },
+        "after_image": {
+          "label": "Obrázok po"
+        },
+        "after_heading": {
+          "label": "Nadpis po"
+        },
+        "after_heading_color": {
+          "label": "Farba nadpisu po"
+        }
+      },
+      "presets": {
+        "name": "Banner na porovnanie obrázkov"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Banner s aktívnymi bodmi obrázka",
+      "settings": {
+        "enable_open_first": {
+          "label": "Predvolene otvoriť prvý aktívny bod"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Aktívny bod",
+          "settings": {
+            "vertical_position": {
+              "label": "Vertikálna poloha"
+            },
+            "horizontal_position": {
+              "label": "Horizontálna poloha"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Banner s aktívnymi bodmi obrázka"
+      }
+    },
+    "image-text-list": {
+      "name": "Zoznam obrázkov a textu",
+      "blocks": {
+        "image_text": {
+          "name": "Obrázok a text",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zoznam obrázkov a textu"
+      }
+    },
+    "map-banner": {
+      "name": "Mapa",
+      "settings": {
+        "map_image": {
+          "label": "Obrázok mapy",
+          "info": "Ak nie je pridaný žiadny kód mapy, zobrazí sa tento obrázok. Odporúča sa 1800 x 800px .jpg"
+        },
+        "map_iframe": {
+          "label": "Kód na vloženie Máp Google",
+          "info": "Použite formát <iframe></iframe>. Podrobné pokyny nájdete v časti [Ako získať kód na vloženie mapy](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Mapa"
+      }
+    },
+    "image-gallery": {
+      "name": "Galéria obrázkov",
+      "blocks": {
+        "image": {
+          "name": "Obrázok",
+          "settings": {
+            "columns": {
+              "label": "Šírka"
+            },
+            "rows": {
+              "label": "Výška"
+            },
+            "header_title": {
+              "content": "Nastavenia nadpisu"
+            },
+            "mobile_columns": {
+              "label": "Šírka"
+            },
+            "mobile_rows": {
+              "label": "Výška"
+            },
+            "image": {
+              "info": "Odporúčaná minimálna veľkosť jednotky je 400 x 300px .jpg, [pozrite si podrobnosti](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Odporúčaná minimálna veľkosť jednotky je 320 x 240px .jpg, [pozrite si podrobnosti](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Poloha nadpisu"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Galéria obrázkov"
+      }
+    },
+    "composite-display": {
+      "name": "Zložený displej",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Šírka stĺpca",
+            "options__1": {
+              "label": "Malá"
+            },
+            "options__2": {
+              "label": "Stredná"
+            },
+            "options__3": {
+              "label": "Veľká"
+            }
+          }
+        },
+        "image": {
+          "name": "Obrázok",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 640 x 480px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        },
+        "content": {
+          "name": "Obsah"
+        },
+        "product": {
+          "name": "Produkt"
+        }
+      },
+      "presets": {
+        "name": "Zložený displej"
+      }
+    },
+    "search-banner": {
+      "name": "Banner vyhľadávania",
+      "presets": {
+        "name": "Banner vyhľadávania"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Prilepené karty obrázkov",
+      "blocks": {
+        "image_card": {
+          "name": "Karta obrázka",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Prilepené karty obrázkov"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Zväčšenie textu pomocou lupy",
+      "settings": {
+        "paragraph": {
+          "content": "Na zlepšenie plynulosti na mobilných zariadeniach nie je efekt priblíženia textu na mobilných zariadeniach k dispozícii"
+        },
+        "heading": {
+          "info": "Neodporúča sa dlhý obsah"
+        }
+      },
+      "presets": {
+        "name": "Zväčšenie textu pomocou lupy"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Rozšírenie obrázka pri posúvaní",
+      "settings": {
+        "image_original_size": {
+          "label": "Počiatočná veľkosť obrázka",
+          "options__1": {
+            "label": "Malá"
+          },
+          "options__2": {
+            "label": "Stredná"
+          },
+          "options__3": {
+            "label": "Veľká"
+          }
+        },
+        "heading": {
+          "label": "Nadpis"
+        },
+        "description": {
+          "label": "Popis"
+        }
+      },
+      "presets": {
+        "name": "Rozšírenie obrázka pri posúvaní"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Spúšťač konfiet",
+      "settings": {
+        "trigger_position": {
+          "label": "Pozícia spúšťača",
+          "info": "Vyberte, kde na stránke sa má spustiť efekt konfiet.",
+          "options__1": {
+            "label": "Navrchu stránky"
+          },
+          "options__2": {
+            "label": "V strede stránky"
+          },
+          "options__3": {
+            "label": "Nas podu stránky"
+          }
+        },
+        "effect": {
+          "label": "Efekt",
+          "options__1": {
+            "label": "Delo"
+          },
+          "options__2": {
+            "label": "Ohňostroj"
+          },
+          "options__3": {
+            "label": "Oslava v areáli"
+          },
+          "options__4": {
+            "label": "Padajúce stuhy"
+          }
+        },
+        "trigger_once": {
+          "label": "Spustiť iba raz"
+        }
+      },
+      "presets": {
+        "name": "Spúšťač konfiet"
+      }
+    },
+    "multicolumn": {
+      "name": "Viac stĺpcov",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Zarovnanie tlačidla",
+          "info": "Toto ovplyvní pomer strán obrázka"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Stĺpec",
+          "settings": {
+            "image": {
+              "info": "Odporúčaný formát .jpg, 500 x 500 px"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Viac stĺpcov"
+      }
+    },
+    "collection-list": {
+      "name": "Zoznam kolekcií",
+      "settings": {
+        "background_alpha": {
+          "label": "Priehľadnosť pozadia",
+          "info": "Ak je pozadie gradient, nemá to žiadny vplyv"
+        },
+        "enable_background_blur": {
+          "label": "Povoliť rozmazanie pozadia"
+        },
+        "show_count": {
+          "label": "Zobraziť počet produktov"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Kolekcia",
+          "settings": {
+            "heading": {
+              "info": "Ak chcete použiť názov vybranej kolekcie, nechajte prázdne"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zoznam kolekcií"
+      }
+    },
+    "featured-collection": {
+      "name": "Odporúčaná kolekcia",
+      "settings": {
+        "header_collection_image": {
+          "content": "Nastavenia obrázka kolekcie"
+        },
+        "show_collection_image": {
+          "label": "Zobraziť obrázok kolekcie"
+        },
+        "collection_image_position": {
+          "label": "Pozícia obrázka",
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "Vpravo"
+          }
+        },
+        "feature_image": {
+          "info": "Predvolene sa používa obrázok kolekcie, odporúčaný formát .jpg, 600 x 800 px"
+        },
+        "feature_image_mobile": {
+          "info": "Odporúčaný formát .jpg, 640 x 640 px"
+        },
+        "collection_title": {
+          "info": "Predvolene sa používa názov kolekcie"
+        },
+        "products_to_show": {
+          "label": "Počet zobrazených produktov"
+        }
+      },
+      "presets": {
+        "name": "Odporúčaná kolekcia"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Karty odporúčaných kolekcií",
+      "settings": {
+        "tab_style": {
+          "label": "Štýl karty",
+          "options__1": {
+            "label": "Pilulka"
+          },
+          "options__2": {
+            "label": "Podčiarknutie"
+          },
+          "options__3": {
+            "label": "Prelínanie"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kolekcia",
+          "settings": {
+            "header_tab": {
+              "content": "Nastavenia karty"
+            },
+            "heading": {
+              "info": "Ak chcete použiť názov vybranej kolekcie, nechajte prázdne"
+            },
+            "header_collection": {
+              "content": "Nastavenia kolekcie"
+            },
+            "products_to_show": {
+              "label": "Počet zobrazených produktov"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Karty odporúčaných kolekcií"
+      }
+    },
+    "featured-product": {
+      "name": "Odporúčaný produkt",
+      "presets": {
+        "name": "Odporúčaný produkt"
+      }
+    },
+    "featured-blog": {
+      "name": "Odporúčaný blog",
+      "settings": {
+        "blog": {
+          "label": "Vyberte blog"
+        },
+        "articles_to_show": {
+          "label": "Počet zobrazených článkov"
+        },
+        "show_tags": {
+          "label": "Zobraziť štítky"
+        },
+        "show_date": {
+          "label": "Zobraziť dátum"
+        },
+        "show_author": {
+          "label": "Zobraziť autora"
+        },
+        "show_excerpt": {
+          "label": "Zobraziť úryvok"
+        }
+      },
+      "presets": {
+        "name": "Odporúčaný blog"
+      }
+    },
+    "rich-text": {
+      "name": "Bohatý text",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "Na stred"
+          },
+          "options__3": {
+            "label": "Vpravo"
+          },
+          "label": "Pozícia obsahu na počítači",
+          "info": "Pozícia je automaticky optimalizovaná pre mobilné zariadenia."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "Na stred"
+          },
+          "options__3": {
+            "label": "Vpravo"
+          },
+          "label": "Zarovnanie obsahu"
+        },
+        "full_width": {
+          "label": "Rozšíriť sekciu na celú šírku"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Popis"
+        },
+        "heading": {
+          "name": "Nadpis"
+        },
+        "text": {
+          "name": "Textový obsah"
+        },
+        "buttons": {
+          "name": "Tlačidlá"
+        },
+        "highlight_stats": {
+          "name": "Zvýraznené štatistiky",
+          "settings": {
+            "header_stats_1": {
+              "content": "Štatistika 1"
+            },
+            "stats": {
+              "label": "Hodnota štatistiky",
+              "info": "Ak chcete skryť, nechajte prázdne"
+            },
+            "description": {
+              "label": "Popis štatistiky"
+            },
+            "header_stats_2": {
+              "content": "Štatistika 2"
+            },
+            "header_stats_3": {
+              "content": "Štatistika 3"
+            },
+            "header_stats_4": {
+              "content": "Štatistika 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Bohatý text"
+      }
+    },
+    "slideshow": {
+      "name": "Prezentácia",
+      "settings": {
+        "slide_height": {
+          "label": "Výška snímky",
+          "options__1": {
+            "label": "Prispôsobiť"
+          },
+          "options__2": {
+            "label": "Malá"
+          },
+          "options__3": {
+            "label": "Stredná"
+          },
+          "options__4": {
+            "label": "Veľká"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Prispôsobiť priehľadnej hlavičke",
+          "info": "Ak je povolená priehľadná hlavička, prispôsobenie môže pridať horné odsadenie, aby sa zabránilo prekrývaniu obsahu."
+        },
+        "controller_color": {
+          "label": "Farba ovládača",
+          "info": "Farba navigačných šípok a bodiek stránkovania"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Snímka obrázka"
+        },
+        "video_slide": {
+          "name": "Snímka videa"
+        }
+      },
+      "presets": {
+        "name": "Prezentácia"
+      }
+    },
+    "faq": {
+      "name": "Časté otázky",
+      "settings": {
+        "image": {
+          "info": "Odporúčaný formát .jpg, 640 x 480 px"
+        },
+        "open_first": {
+          "label": "Otvoriť prvú položku FAQ"
+        },
+        "show_order_number": {
+          "label": "Zobraziť poradové číslo"
+        },
+        "enable_structured_data": {
+          "label": "Povoliť štruktúrované údaje",
+          "info": "Na rovnakej stránke môže byť povolené iba jedno"
+        },
+        "button_link": {
+          "info": "Použite tel:(000)1244567 pre telefónne odkazy a mailto:support@example.com pre e-mailové odkazy."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Názov kategórie"
+        },
+        "faq_item": {
+          "name": "Položka FAQ",
+          "settings": {
+            "question": {
+              "label": "Otázka"
+            },
+            "answer": {
+              "label": "Odpoveď"
+            },
+            "page": {
+              "label": "Obsah stránky",
+              "info": "Zobrazený obsah bude mať prioritu"
+            },
+            "image": {
+              "info": "Odporúčaný formát .jpg, 800 x 600 px"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Časté otázky"
+      }
+    },
+    "footer": {
+      "name": "Päta",
+      "settings": {
+        "show_border_top": {
+          "label": "Zobraziť horný okraj"
+        },
+        "heading_uppercase": {
+          "label": "Veľké písmená v nadpise"
+        },
+        "header_background": {
+          "content": "Nastavenia pozadia"
+        },
+        "background_image": {
+          "label": "Obrázok pozadia"
+        },
+        "background_alpha": {
+          "label": "Priehľadnosť obrázka pozadia"
+        },
+        "enable_background_fixed": {
+          "label": "Fixovať obrázok pozadia"
+        },
+        "header_follow_on_shop": {
+          "content": "Sledovať na Shop",
+          "info": "Ak chcete zákazníkom umožniť sledovať váš obchod v aplikácii Shop z vášho obchodu, musí byť povolená služba Shop Pay. [Ďalšie informácie](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Zobraziť sledovanie na Shop"
+        },
+        "header_trust_badge": {
+          "content": "Odznak dôvery Shopify"
+        },
+        "show_trust_badge": {
+          "label": "Zobraziť odznak dôvery"
+        },
+        "header_localization": {
+          "content": "Výber jazyka a krajiny",
+          "info": "Ak chcete pridať jazyk, prejdite do [nastavení jazyka.](/admin/settings/languages)"
+        },
+        "enable_localization_selector": {
+          "label": "Zobraziť výber jazyka a krajiny"
+        },
+        "header_payment": {
+          "content": "Spôsoby platby"
+        },
+        "payment_enable": {
+          "label": "Zobraziť ikony platieb"
+        },
+        "header_policy": {
+          "content": "Odkazy na pravidlá",
+          "info": "Ak chcete pridať pravidlá obchodu, prejdite do [nastavení pravidiel](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Zobraziť odkazy na pravidlá"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Ponuka",
+          "settings": {
+            "menu": {
+              "label": "Ponuka",
+              "info": "Zobrazuje iba položky ponuky najvyššej úrovne."
+            },
+            "padding_left": {
+              "label": "Odsadenie vľavo"
+            }
+          }
+        },
+        "social": {
+          "name": "Sociálne médiá",
+          "settings": {
+            "paragraph": {
+              "content": "Ak chcete zobraziť svoje účty na sociálnych médiách, pridajte ich odkazy v [Nastaveniach témy](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Informácie o značke",
+          "settings": {
+            "email": {
+              "label": "E-mail"
+            },
+            "phone": {
+              "label": "Telefón"
+            },
+            "introduction": {
+              "label": "Predstavenie značky"
+            },
+            "apple_download_link": {
+              "label": "Odkaz na stiahnutie aplikácie Apple"
+            },
+            "android_download_link": {
+              "label": "Odkaz na stiahnutie aplikácie Android"
+            }
+          }
+        },
+        "text": {
+          "name": "Text"
+        },
+        "image": {
+          "name": "Obrázok",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 300 x 300 px .jpg"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Newsletter"
+        },
+        "rating": {
+          "name": "Hodnotenie obchodu",
+          "settings": {
+            "rating": {
+              "label": "Hodnotenie",
+              "info": "Hodnotenie z 5"
+            },
+            "total": {
+              "label": "Celkový počet recenzií"
+            },
+            "link": {
+              "label": "Odkaz na stránku s recenziami"
+            },
+            "star_color": {
+              "label": "Farba hviezdy"
+            },
+            "bar_color": {
+              "label": "Farba pruhu hviezdy"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Hlavička",
+      "settings": {
+        "header_logo": {
+          "content": "Nastavenia loga"
+        },
+        "logo": {
+          "label": "Logo"
+        },
+        "logo_width": {
+          "label": "Šírka loga"
+        },
+        "logo_position": {
+          "label": "Pozícia loga",
+          "info": "Vyberte, kde sa má logo umiestniť vzhľadom na ponuku",
+          "options__1": {
+            "label": "Logo vľavo, ponuka vľavo"
+          },
+          "options__2": {
+            "label": "Logo vľavo, ponuka v strede"
+          },
+          "options__3": {
+            "label": "Logo vľavo, ponuka dole"
+          },
+          "options__4": {
+            "label": "Logo v strede, ponuka vľavo"
+          },
+          "options__5": {
+            "label": "Logo v strede, ponuka dole"
+          }
+        },
+        "header_menu": {
+          "content": "Nastavenia ponuky"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Prvá úroveň ponuky veľkými písmenami"
+        },
+        "menu_type_desktop": {
+          "label": "Typ ponuky",
+          "info": "Vyberte, ako sa má ponuka zobrazovať na počítači",
+          "options__1": {
+            "label": "Rozbaľovacia ponuka"
+          },
+          "options__2": {
+            "label": "Zásuvka"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Povoliť otvorenie ponuky podržaním kurzora"
+        },
+        "sticky_header_type": {
+          "label": "Typ fixnej hlavičky",
+          "options__1": {
+            "label": "Žiadny"
+          },
+          "options__2": {
+            "label": "Pri posúvaní nahor"
+          },
+          "options__3": {
+            "label": "Vždy"
+          },
+          "options__4": {
+            "label": "Zmenšiť veľkosť loga"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Nastavenia priehľadnej hlavičky"
+        },
+        "paragraph_transparent_header": {
+          "content": "Priehľadná hlavička je účinná iba na domovskej stránke"
+        },
+        "enable_transparent_header": {
+          "label": "Povoliť priehľadnú hlavičku"
+        },
+        "transparent_foreground_color": {
+          "label": "Farba textu"
+        },
+        "hide_transparent_border": {
+          "label": "Skryť spodnú čiaru"
+        },
+        "header_phone": {
+          "content": "Nastavenia kontaktného telefónu"
+        },
+        "show_phone_on_desktop": {
+          "label": "Účinné, keď je ponuka v spodnej časti"
+        },
+        "header_account": {
+          "content": "Nastavenia účtu"
+        },
+        "login_method": {
+          "label": "Spôsob prihlásenia",
+          "info": "Režim kontextového okna používa komponent účtu Shopify a podporuje prihlásenie bez hesla.",
+          "options": {
+            "page": "Odkaz na stránku účtu",
+            "popup": "Kontextové okno (účet Shopify)"
+          }
+        },
+        "account_menu": {
+          "label": "Ponuka účtu",
+          "info": "Zobrazuje sa v kontextovom okne účtu. Predvolene sa používa hlavná ponuka zákazníckeho účtu."
+        },
+        "header_others": {
+          "content": "Ostatné nastavenia"
+        },
+        "enable_localization_selector": {
+          "label": "Zobraziť výber lokality a jazyka"
+        },
+        "show_localization_flag": {
+          "label": "Zobraziť aktuálnu vlajku regiónu"
+        },
+        "logo_width_mobile": {
+          "label": "šírka loga"
+        },
+        "logo_position_mobile": {
+          "label": "Pozícia loga",
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "V strede"
+          },
+          "options__3": {
+            "label": "Vpravo"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Povoliť plávajúci vyhľadávací panel",
+          "info": "Účinné iba na domovskej stránke"
+        },
+        "phone": {
+          "label": "Telefónne číslo"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Prepojiť s hlavným menu",
+            "info": "Použite toto nastavenie na určenie, v ktorej pozícii v hlavnom menu sa má zobraziť Mega Menu. Číslovanie začína od 1, čo predstavuje poradie zľava doprava."
+          },
+          "heading": {
+            "label": "Nadpis"
+          },
+          "column": {
+            "label": "Šírka",
+            "options__1": {
+              "label": "1/5 stĺpca"
+            },
+            "options__2": {
+              "label": "2/5 stĺpca"
+            },
+            "options__3": {
+              "label": "3/5 stĺpca"
+            },
+            "options__4": {
+              "label": "4/5 stĺpca"
+            },
+            "options__5": {
+              "label": "5/5 stĺpca"
+            }
+          },
+          "paragraph_mega": {
+            "content": "Mega Menu sa zobrazí iba na počítači, zatiaľ čo mobilné menu a menu zásuvky sa automaticky upravia a optimalizujú."
+          }
+        },
+        "mega_image": {
+          "name": "Mega Menu – odporúčaný obrázok",
+          "settings": {
+            "header_image_title": {
+              "content": "Názov obrázka"
+            },
+            "title": {
+              "label": "Text názvu"
+            },
+            "title_size": {
+              "label": "Veľkosť názvu",
+              "options__1": {
+                "label": "Malá"
+              },
+              "options__2": {
+                "label": "Stredná"
+              },
+              "options__3": {
+                "label": "Veľká"
+              }
+            },
+            "title_position": {
+              "label": "Pozícia názvu"
+            },
+            "image": {
+              "info": "Odporúča sa 600 x 600px .jpg"
+            },
+            "image_mobile": {
+              "info": "Odporúča sa 460 x 320px .jpg"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Mega Menu – odporúčaný obrázok (text dole)"
+        },
+        "mega_links": {
+          "name": "Mega Menu – vlastné menu",
+          "settings": {
+            "heading": {
+              "info": "Ak chcete použiť názov vybraného menu, nechajte prázdne"
+            },
+            "image": {
+              "info": "Odporúča sa 320 x 200px .jpg"
+            },
+            "image_mobile": {
+              "info": "Odporúča sa 50 x 50px .jpg"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Mega Menu – zoznam produktov",
+          "settings": {
+            "show_number": {
+              "label": "Zobraziť počet produktov"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Mega Menu – zoznam článkov",
+          "settings": {
+            "show_number": {
+              "label": "Zobraziť počet článkov"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Bublina",
+          "settings": {
+            "text": {
+              "label": "Text bubliny"
+            },
+            "icon": {
+              "label": "Ikona bubliny"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Obrázkový banner",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Prispôsobiť priehľadnej hlavičke",
+          "info": "Ak chcete pridať horné odsadenie pre priehľadné hlavičky, povoľte túto možnosť."
+        },
+        "show_text_box": {
+          "label": "Zobraziť pole s obsahom"
+        },
+        "text_box_opacity": {
+          "label": "Nepriehľadnosť poľa s obsahom"
+        },
+        "enabled_blur_effect": {
+          "label": "Povoliť efekt rozmazania pozadia",
+          "info": "Účinné iba vtedy, keď je povolené zobrazenie poľa s obsahom"
+        },
+        "header_animation": {
+          "content": "Nastavenia animácie"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Popis"
+        },
+        "heading": {
+          "name": "Nadpis"
+        },
+        "description": {
+          "name": "Popis"
+        },
+        "button": {
+          "name": "Tlačidlo"
+        }
+      },
+      "presets": {
+        "name": "Obrázkový banner"
+      }
+    },
+    "image-with-text": {
+      "name": "Obrázok s textom",
+      "settings": {
+        "paragraph_image": {
+          "content": "Odporúčané: Použite buď jeden obrázok 800 × 600px .jpg alebo dva obrázky 400 × 600px .jpg"
+        },
+        "image": {
+          "label": "Prvý obrázok"
+        },
+        "image_secondary": {
+          "label": "Sekundárny obrázok"
+        },
+        "image_first": {
+          "label": "Obrázok zobrazený vľavo"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Nadpis"
+        },
+        "caption": {
+          "name": "Popis"
+        },
+        "text": {
+          "name": "Text"
+        },
+        "button": {
+          "name": "Tlačidlá"
+        },
+        "social_list": {
+          "name": "Zoznam sociálnych sietí"
+        }
+      },
+      "presets": {
+        "name": "Obrázok s textom"
+      }
+    },
+    "video-with-text": {
+      "name": "Video s textom",
+      "settings": {
+        "video_first": {
+          "label": "Zobraziť video vľavo"
+        }
+      },
+      "presets": {
+        "name": "Video s textom"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Karty s obrázkom a textom",
+      "settings": {
+        "switch_type": {
+          "label": "Typ prepínača",
+          "options__1": {
+            "label": "Prejdenie kurzorom"
+          },
+          "options__2": {
+            "label": "Kliknutie"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Obrázok a text",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 900 x 600px .jpg"
+            },
+            "header_products": {
+              "content": "Súvisiace produkty"
+            },
+            "product_list": {
+              "info": "Môžete pridať až 5 produktov."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Karty s obrázkom a textom"
+      }
+    },
+    "collage-with-text": {
+      "name": "Koláž s textom",
+      "setting": {
+        "angle_style": {
+          "label": "Štýl uhla",
+          "options_1": {
+            "label": "Čistý"
+          },
+          "options_2": {
+            "label": "Roztrúsený"
+          },
+          "options_3": {
+            "label": "Nakloniť doľava"
+          },
+          "options_4": {
+            "label": "Nakloniť doprava"
+          }
+        },
+        "show_image_frame": {
+          "label": "Zobraziť rám obrázka"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Obrázok"
+        }
+      },
+      "presets": {
+        "name": "Koláž s textom"
+      }
+    },
+    "newsletter": {
+      "name": "Newsletter",
+      "blocks": {
+        "email_form": {
+          "name": "E-mailový formulár"
+        },
+        "social_list": {
+          "name": "Zoznam sociálnych sietí"
+        }
+      },
+      "presets": {
+        "name": "Newsletter"
+      }
+    },
+    "related-products": {
+      "name": "Súvisiace produkty",
+      "settings": {
+        "products_to_show": {
+          "label": "Maximálny počet zobrazených produktov"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Nedávno zobrazené produkty",
+      "presets": {
+        "name": "Nedávno zobrazené produkty"
+      }
+    },
+    "quote": {
+      "name": "Citát",
+      "settings": {
+        "icon_color": {
+          "label": "Farba ikony"
+        },
+        "content": {
+          "label": "Obsah citátu"
+        },
+        "author_name": {
+          "label": "Meno autora"
+        },
+        "author_role": {
+          "label": "Úloha autora"
+        },
+        "author_image": {
+          "label": "Obrázok autora",
+          "info": "Odporúča sa 50 x 50px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Citát"
+      }
+    },
+    "team": {
+      "name": "Tím",
+      "blocks": {
+        "member": {
+          "name": "Člen",
+          "settings": {
+            "member_image": {
+              "label": "Obrázok člena",
+              "info": "Odporúča sa 200 x 200px .jpg"
+            },
+            "member_name": {
+              "label": "Meno člena"
+            },
+            "member_role": {
+              "label": "Úloha člena"
+            },
+            "header_social": {
+              "content": "Sociálne profily"
+            },
+            "member_facebook": {
+              "label": "URL profilu na Facebooku"
+            },
+            "member_instagram": {
+              "label": "URL profilu na Instagrame"
+            },
+            "member_linkedin": {
+              "label": "URL profilu na LinkedIn"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tím"
+      }
+    },
+    "milestones": {
+      "name": "Medzníky",
+      "settings": {
+        "spot_color": {
+          "label": "Bodová farba"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Krok",
+          "settings": {
+            "year": {
+              "label": "Rok"
+            },
+            "content": {
+              "label": "Popis"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Dôležité míľniky"
+      }
+    },
+    "highlight-features": {
+      "name": "Zvýraznené funkcie",
+      "settings": {
+        "image": {
+          "info": "Odporúčaný formát .jpg s rozmermi 600 x 600 px"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Zvýraznenie",
+          "settings": {
+            "vertical_position": {
+              "label": "Vertikálna pozícia"
+            },
+            "horizontal_position": {
+              "label": "Horizontálna pozícia"
+            },
+            "position": {
+              "label": "Pozícia",
+              "options__1": {
+                "label": "Vľavo"
+              },
+              "options__2": {
+                "label": "Vpravo"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zvýraznené funkcie"
+      }
+    },
+    "steps": {
+      "name": "Kroky",
+      "blocks": {
+        "step": {
+          "name": "Krok",
+          "settings": {
+            "image": {
+              "info": "Odporúčaný formát .jpg s rozmermi 200 x 200 px"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kroky"
+      }
+    },
+    "media-wall": {
+      "name": "Stena médií",
+      "blocks": {
+        "image": {
+          "name": "Obrázok",
+          "settings": {
+            "image": {
+              "info": "Odporúčaný formát .jpg s rozmermi 480 x 640 px"
+            }
+          }
+        },
+        "video": {
+          "name": "Video"
+        }
+      },
+      "presets": {
+        "name": "Stena médií"
+      }
+    },
+    "download-list": {
+      "name": "Zoznam na stiahnutie",
+      "blocks": {
+        "file": {
+          "name": "Súbor",
+          "settings": {
+            "image": {
+              "info": "Odporúčaný formát .jpg s rozmermi 100 x 100 px"
+            },
+            "name": {
+              "label": "Názov súboru"
+            },
+            "link": {
+              "info": "Zadajte adresu odkazu na súbor"
+            },
+            "size": {
+              "label": "Veľkosť súboru",
+              "info": "Jednotka: MB"
+            },
+            "update": {
+              "label": "Dátum aktualizácie",
+              "info": "Napríklad, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zoznam na stiahnutie"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Vložený obrázok s nadpisom",
+      "presets": {
+        "name": "Vložený obrázok s nadpisom"
+      }
+    },
+    "flexible-images": {
+      "name": "Flexibilné obrázky",
+      "blocks": {
+        "image": {
+          "name": "Obrázok"
+        }
+      },
+      "presets": {
+        "name": "Flexibilné obrázky"
+      }
+    },
+    "reading-text": {
+      "name": "Čítanie textu",
+      "settings": {
+        "heading": {
+          "info": "Tento obsah bude použitý pre animáciu"
+        },
+        "header_animation": {
+          "content": "Nastavenia efektu animácie"
+        },
+        "animation": {
+          "label": "Efekt animácie",
+          "options__1": {
+            "label": "Vznášanie sa"
+          },
+          "options__2": {
+            "label": "Prehĺbenie"
+          },
+          "options__3": {
+            "label": "Zmena farby"
+          },
+          "options__4": {
+            "label": "Výrez"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Nastavenia efektu zmeny farby"
+        },
+        "color_before": {
+          "label": "Pôvodná farba"
+        },
+        "color_after": {
+          "label": "Farba efektu"
+        }
+      },
+      "presets": {
+        "name": "Čítanie textu"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Nakupujte z kanála",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Povoliť plávajúce okno"
+        },
+        "floating_window_position": {
+          "label": "Pozícia plávajúceho okna",
+          "options__1": {
+            "label": "Vľavo dole"
+          },
+          "options__2": {
+            "label": "Vpravo dole"
+          }
+        },
+        "header_social_info": {
+          "content": "Sociálne informácie"
+        },
+        "show_social_info": {
+          "label": "Zobraziť sociálne informácie"
+        },
+        "social_avatar": {
+          "label": "Sociálny avatar"
+        },
+        "social_nickname": {
+          "label": "Prezývka"
+        },
+        "social_username": {
+          "label": "Používateľské meno"
+        },
+        "header_follow_button": {
+          "content": "Nastavenia tlačidla sledovania"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Kanál",
+          "settings": {
+            "product": {
+              "info": "Účinné, keď je povolené plávajúce okno"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Nakupujte z kanála"
+      }
+    },
+    "main-product": {
+      "name": "Informácie o produkte",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Dostupnosť vyzdvihnutia"
+        },
+        "gift": {
+          "name": "Darček",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Ako pridať darček"
+            },
+            "paragraph_how_to_add": {
+              "content": "Darčeky môžete pridať k produktom alebo variantom produktov. K každému produktu alebo variantu je možné pridať maximálne 6 darčekov. Darčeky je potrebné pridať prostredníctvom metafieldov. Viac podrobností nájdete v [dokumentácii](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Horná oddeľovacia čiara"
+            },
+            "show_separator_line": {
+              "label": "Zobraziť hornú oddeľovaciu čiaru"
+            },
+            "header_title_settings": {
+              "content": "Nastavenia názvu"
+            },
+            "block_heading": {
+              "label": "Nadpis"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Odpočítavanie"
+        },
+        "payment-security": {
+          "name": "Platba a bezpečnosť",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Zobraziť odznak dôvery Shopify"
+            },
+            "show_payment_icons": {
+              "label": "Zobraziť ikony platby"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Súvisiace kategórie",
+          "settings": {
+            "paragraph": {
+              "content": "Zobraziť všetky kategórie súvisiace s týmto produktom"
+            },
+            "max_to_show": {
+              "label": "Maximálny počet na zobrazenie"
+            }
+          }
+        },
+        "image": {
+          "name": "Obrázok",
+          "settings": {
+            "paragraph": {
+              "content": "Obchodníci môžu zobrazovať bežné odznaky dôvery alebo propagačné obrázky na zvýšenie dôvery zákazníkov a zvýraznenie špeciálnych ponúk"
+            },
+            "image": {
+              "info": "Odporúčaný formát .jpg s rozmermi 600 x 300 px"
+            }
+          }
+        },
+        "separator": {
+          "name": "Oddeľovač",
+          "settings": {
+            "margin_top": {
+              "label": "Horný okraj"
+            },
+            "margin_bottom": {
+              "label": "Dolný okraj"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Vlastná karta",
+          "settings": {
+            "tab_title": {
+              "label": "Názov karty"
+            },
+            "content": {
+              "label": "Vlastný obsah"
+            },
+            "page": {
+              "label": "Stránka",
+              "info": "Má prednosť pred popisom produktu"
+            },
+            "html": {
+              "label": "HTML skript",
+              "info": "Má najvyššiu prioritu"
+            }
+          }
+        },
+        "text": {
+          "name": "Text",
+          "settings": {
+            "text": {
+              "label": "Textový popis"
+            }
+          }
+        },
+        "title": {
+          "name": "Názov",
+          "settings": {
+            "size": {
+              "label": "Veľkosť písma",
+              "options__1": {
+                "label": "Malé"
+              },
+              "options__2": {
+                "label": "Stredné"
+              },
+              "options__3": {
+                "label": "Veľké"
+              }
+            },
+            "header_rating": {
+              "content": "Hodnotenie produktu"
+            },
+            "show_rating": {
+              "label": "Zobraziť hodnotenie produktu"
+            },
+            "star_size": {
+              "label": "Veľkosť hviezdy",
+              "options__1": {
+                "label": "Malé"
+              },
+              "options__2": {
+                "label": "Stredné"
+              },
+              "options__3": {
+                "label": "Veľké"
+              }
+            },
+            "star_color": {
+              "label": "Farba hviezdy"
+            },
+            "enable_rating_preview": {
+              "label": "Povoliť režim náhľadu",
+              "info": "Zobraziť simulované údaje o hodnotení"
+            },
+            "show_total_count": {
+              "label": "Zobraziť celkový počet recenzií"
+            },
+            "rating_target": {
+              "label": "Cieľové ID kotvy",
+              "info": "Zadajte cieľové ID kotvy, napr. #review-details"
+            },
+            "header_vendor": {
+              "content": "Predajca produktu"
+            },
+            "show_vendor": {
+              "label": "Zobraziť predajcu"
+            }
+          }
+        },
+        "price": {
+          "name": "Cena",
+          "settings": {
+            "show_tax": {
+              "label": "Zobraziť upozornenie o dani a doprave"
+            },
+            "show_sale_badge": {
+              "label": "Zobraziť odznak výpredaja/nedostupnosti"
+            },
+            "sale_badge_type": {
+              "label": "Typ odznaku výpredaja",
+              "info": "Prepíše globálne nastavenie typu odznaku výpredaja",
+              "options__1": {
+                "label": "Suma"
+              },
+              "options__2": {
+                "label": "Percento"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "SKU"
+        },
+        "inventory": {
+          "name": "Upozornenie o inventári",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Prah inventára",
+              "info": "Nastavte prah pre spustenie upozornenia na nízky stav zásob"
+            },
+            "low_stock_alert": {
+              "label": "Upozornenie na nízky stav zásob",
+              "info": "Použite [stock] na zobrazenie aktuálneho množstva na sklade"
+            },
+            "full_stock_alert": {
+              "label": "Upozornenie na plný stav zásob",
+              "info": "Použite [stock] na zobrazenie aktuálneho množstva na sklade"
+            },
+            "show_percentage_bar": {
+              "label": "Zobraziť percentuálny panel"
+            },
+            "low_stock_bar_color": {
+              "label": "Farba panela nízkeho stavu zásob"
+            },
+            "full_stock_bar_color": {
+              "label": "Farba panela plného stavu zásob"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Výber variantu",
+          "settings": {
+            "header_default_picker": {
+              "content": "Základný výber"
+            },
+            "picker_type": {
+              "label": "Typ výberu",
+              "options__1": {
+                "label": "Rozbaľovací zoznam"
+              },
+              "options__2": {
+                "label": "Tlačidlo"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Skryť nedostupné varianty"
+            },
+            "auto_dropdown": {
+              "label": "Automatický prepínač štýlu",
+              "info": "Automaticky prepne na rozbaľovací výber, keď počet možností prekročí prah uvedený nižšie, čím sa stránka udrží prehľadnejšia"
+            },
+            "dropdown_threshold": {
+              "label": "Prah rozbaľovacieho zoznamu"
+            },
+            "header_swatch_picker": {
+              "content": "Výber vzorky"
+            },
+            "enable_first_swatch_image": {
+              "label": "Zobraziť obrázok variantu",
+              "info": "Zobraziť obrázok variantu pre prvú možnosť vzorky"
+            },
+            "swatch_size": {
+              "label": "Veľkosť výberu",
+              "options__1": {
+                "label": "Malá"
+              },
+              "options__2": {
+                "label": "Stredná"
+              },
+              "options__3": {
+                "label": "Veľká"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Tlačidlá kúpy",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Zobraziť výber množstva"
+            },
+            "is_selector_standalone": {
+              "label": "Zobraziť výber množstva na samostatnom riadku",
+              "info": "Automaticky sa zalamuje, ak je obrazovka úzka"
+            },
+            "show_dynamic_checkout": {
+              "label": "Zobraziť tlačidlo dynamickej platby",
+              "info": "Zobrazí tlačidlo platby vedľa tlačidla pridať do košíka"
+            },
+            "show_notify_form": {
+              "label": "Zobraziť upozornenie o dostupnosti",
+              "info": "Zobrazí sa, keď je produkt vypredaný a nie je k dispozícii na predobjednávku"
+            },
+            "show_mini_checkout": {
+              "label": "Zobraziť mini platbu"
+            },
+            "mini_checkout_position": {
+              "label": "Pozícia mini platby",
+              "options__1": {
+                "label": "Hore"
+              },
+              "options__2": {
+                "label": "Dole"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Zobraziť pole príjemcu darčekovej karty",
+              "info": "Umožňuje kupujúcemu poslať darčekovú kartu priamo príjemcovi"
+            }
+          }
+        },
+        "description": {
+          "name": "Popis produktu",
+          "settings": {
+            "enable_brief": {
+              "label": "Zobraziť stručný popis"
+            },
+            "limit": {
+              "label": "Limit znakov pre stručný popis"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Rozbaľovacia karta",
+          "settings": {
+            "heading": {
+              "label": "Nadpis",
+              "info": "Názov rozbaľovacieho riadku."
+            },
+            "show_product_description": {
+              "label": "Zobraziť popis produktu"
+            },
+            "show_in_box_products": {
+              "label": "Zobraziť produkty v balení",
+              "info": "Najprv pridajte produkty do balenia. Podrobnosti nájdete v časti [Čo je v balení](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Obsah"
+            },
+            "page": {
+              "label": "Stránka"
+            }
+          }
+        },
+        "popup": {
+          "name": "Vyskakovacie okno",
+          "settings": {
+            "link_label": {
+              "label": "Označenie odkazu vyskakovacieho okna"
+            },
+            "content": {
+              "label": "Obsah"
+            },
+            "page": {
+              "label": "Stránka"
+            },
+            "image": {
+              "info": "Odporúča sa 600 x 600px .jpg"
+            },
+            "bind_size_picker": {
+              "label": "Prepojiť výber veľkosti"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Zoznam ikon",
+          "settings": {
+            "header_icon_1": {
+              "content": "Ikona 1"
+            },
+            "header_icon_2": {
+              "content": "Ikona 2"
+            },
+            "header_icon_3": {
+              "content": "Ikona 3"
+            },
+            "header_icon_4": {
+              "content": "Ikona 4"
+            },
+            "header_icon_5": {
+              "content": "Ikona 5"
+            },
+            "image": {
+              "info": "Odporúča sa 50 x 50px .jpg"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Ikona s textom"
+        },
+        "custom_attribute": {
+          "name": "Vlastný atribút",
+          "settings": {
+            "title": {
+              "label": "Názov atribútu"
+            },
+            "value": {
+              "label": "Hodnota atribútu"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Produkt v balení",
+          "settings": {
+            "paragraph": {
+              "content": "Toto je potrebné umiestniť do rozbaľovacej karty na zobrazenie. Podrobnú pomoc s používaním nájdete v časti [Produkt v balení](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Názov produktu"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Panel indikátora výkonu",
+          "settings": {
+            "value": {
+              "label": "Hodnota indikátora"
+            },
+            "header_levels": {
+              "label": "Nastavenie úrovní"
+            },
+            "label_low": {
+              "label": "Označenie nízkej úrovne"
+            },
+            "color_low": {
+              "label": "Farba nízkej úrovne"
+            },
+            "label_medium": {
+              "label": "Stredný štítok"
+            },
+            "color_medium": {
+              "label": "Stredná farba"
+            },
+            "label_high": {
+              "label": "Vysoký štítok"
+            },
+            "color_high": {
+              "label": "Vysoká farba"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "ETA doručenia",
+          "settings": {
+            "processing_time": {
+              "label": "Čas spracovania"
+            },
+            "time_variance": {
+              "label": "Časová odchýlka"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Súvisiaci produkt",
+          "settings": {
+            "paragraph": {
+              "content": "Súvisiace produkty z rovnakej série môžu byť spojené pre zobrazenie. Podrobné pokyny nájdete v časti [Ako vytvoriť súvisiace produkty](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Názov možnosti",
+              "info": "Napríklad Červená, XXL"
+            },
+            "image": {
+              "info": "Predvolene sa používa vybraný obrázok produktu, odporúča sa 300 x 300px .jpg"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Doplnkové produkty",
+          "settings": {
+            "paragraph": {
+              "content": "Zobrazte produkty, ktoré sa dobre kombinujú s aktuálnym produktom."
+            },
+            "top_separator": {
+              "content": "Horná oddeľovacia čiara"
+            },
+            "show_separator_line": {
+              "label": "Zobraziť hornú oddeľovaciu čiaru"
+            },
+            "header_title": {
+              "content": "Nastavenia nadpisu"
+            },
+            "heading": {
+              "label": "Nadpis"
+            },
+            "display_settings": {
+              "content": "Nastavenia zobrazenia"
+            },
+            "product_list_limit": {
+              "label": "Limit zoznamu produktov"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Nastavenia médií",
+          "info": "Konfigurujte rozloženie a vzhľad médií."
+        },
+        "enable_sticky_media": {
+          "label": "Povoliť fixné médiá na počítači"
+        },
+        "media_layout": {
+          "label": "Rozloženie médií",
+          "options__1": {
+            "label": "Zoskupenie"
+          },
+          "options__2": {
+            "label": "Kolotoč s miniatúrami pod"
+          },
+          "options__3": {
+            "label": "Kolotoč s miniatúrami vľavo"
+          },
+          "options__4": {
+            "label": "Kolotoč s miniatúrami vpravo"
+          }
+        },
+        "media_size": {
+          "label": "Veľkosť médií",
+          "options__1": {
+            "label": "Malé"
+          },
+          "options__2": {
+            "label": "Stredné"
+          },
+          "options__3": {
+            "label": "Veľké"
+          }
+        },
+        "media_position": {
+          "label": "Pozícia médií",
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "Vpravo"
+          }
+        },
+        "hide_variants": {
+          "label": "Skryť ostatné obrázky variantov",
+          "info": "Použite atribút alt na zoskupenie obrázkov podľa variantov, čo vám umožní zobraziť relevantné obrázky pre vybraný variant a skryť ostatné. Viac informácií nájdete na stránke [Stránka produktu](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Povoliť automatické prehrávanie videa"
+        },
+        "enable_video_looping": {
+          "label": "Povoliť opakovanie videa"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Skryť miniatúry na mobile",
+          "info": "Účinné, keď je rozloženie médií nastavené na kolotoč."
+        },
+        "header_tabs": {
+          "content": "Nastavenia kariet"
+        },
+        "show_description_tab": {
+          "label": "Zobraziť kartu s popisom produktu"
+        },
+        "show_description_icon": {
+          "label": "Zobraziť ikonu popisu"
+        },
+        "header_others": {
+          "content": "Ostatné nastavenia"
+        },
+        "enable_share": {
+          "label": "Povoliť zdieľanie"
+        },
+        "show_category_metafields": {
+          "label": "Zobraziť tabuľku meta polí kategórie",
+          "info": "Pokyny, ako pridať meta polia kategórie do produktu, nájdete v časti [Meta polia kategórie produktu](https://help.shopify.com/manual/custom-data/metafields/category-metafields)"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Príspevok na blogu",
+      "settings": {
+        "comments_per_page": {
+          "label": "Komentárov na stránku",
+          "info": "Účinné len vtedy, keď sú povolené komentáre"
+        },
+        "aside_position": {
+          "label": "Pozícia súvisiaceho obsahu",
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "Vpravo"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Súvisiace produkty",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Povoliť automatické odporúčanie",
+              "info": "Automaticky odporúčajte súvisiace produkty na základe značiek článku"
+            },
+            "products": {
+              "info": "Nastavenia manuálneho odporúčania produktu"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Súvisiace články",
+          "settings": {
+            "paragraph_content": {
+              "content": "Súvisiace články zobrazia ďalšie články s rovnakými značkami"
+            },
+            "limit": {
+              "label": "Počet zobrazených článkov"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Reklama",
+          "settings": {
+            "image": {
+              "info": "Odporúča sa 480 x 300px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Príspevky na blogu",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Zobraziť filter značiek"
+        },
+        "show_tag_count": {
+          "label": "Zobraziť počet článkov značky",
+          "info": "Zahŕňa nepublikované články"
+        },
+        "header_featured": {
+          "content": "Nastavenia odporúčaného článku"
+        },
+        "badge_background_color": {
+          "label": "Farba pozadia odznaku odporúčaného článku"
+        },
+        "badge_foreground_color": {
+          "label": "Farba popredia odznaku odporúčaného článku"
+        },
+        "featured_image_right": {
+          "label": "Odporúčaný obrázok vpravo"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Odporúčaný článok"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Hlavný košík"
+    },
+    "main-search": {
+      "name": "Výsledky vyhľadávania",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Nastavenia karty produktu"
+        },
+        "paragraph_card_article": {
+          "content": "+ Nastavenia karty článku"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Kolekcia",
+      "settings": {
+        "show_collection_description": {
+          "label": "Zobraziť popis kolekcie"
+        },
+        "background_image": {
+          "label": "Vlastný obrázok pozadia"
+        },
+        "header_filter": {
+          "content": "Filtrovanie a triedenie"
+        },
+        "enable_sorting": {
+          "label": "Povoliť triedenie"
+        },
+        "enable_filtering": {
+          "label": "Povoliť filtrovanie",
+          "info": "Prispôsobte filtre pomocou aplikácie Search and Discovery. [Ďalšie informácie](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Typ filtra",
+          "options__1": {
+            "label": "Horizontálny"
+          },
+          "options__2": {
+            "label": "Vertikálny"
+          },
+          "options__3": {
+            "label": "Zásuvka"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Nastavenia vertikálneho rozloženia"
+        },
+        "enable_sticky_filter": {
+          "label": "Povoliť fixný filter"
+        },
+        "vertical_side": {
+          "label": "Pozícia filtra",
+          "options__1": {
+            "label": "Vľavo"
+          },
+          "options__2": {
+            "label": "Vpravo"
+          },
+          "info": "Účinné, keď je typ filtra nastavený na Vertikálny."
+        },
+        "default_expand_facets": {
+          "label": "Predvolené rozšírenie možností filtra",
+          "info": "Použiteľné pre vertikálne rozloženie filtra",
+          "options__1": {
+            "label": "Žiadne"
+          },
+          "options__2": {
+            "label": "Rozšíriť prvý"
+          },
+          "options__3": {
+            "label": "Rozšíriť všetky"
+          }
+        },
+        "header_side_menu": {
+          "content": "Bočné menu"
+        },
+        "paragraph_side_menu": {
+          "content": "Účinné na počítači a vždy sa zobrazuje na boku"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Reklama",
+          "settings": {
+            "paragraph": {
+              "content": "Reklama sa zobrazí na konci mriežky produktov, obmedzená na jednu na stránku, zobrazená v poradí pridania"
+            },
+            "image": {
+              "info": "Odporúča sa 300 x 400px .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Podkategória",
+          "settings": {
+            "heading": {
+              "info": "Ak chcete použiť názov vybranej kolekcie, nechajte prázdne"
+            },
+            "image": {
+              "info": "Odporúča sa 100 x 100px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Stránka so zoznamom kolekcií",
+      "settings": {
+        "sort": {
+          "label": "Zoradiť kolekcie podľa:",
+          "options__1": {
+            "label": "Abecedne, A-Z"
+          },
+          "options__2": {
+            "label": "Abecedne, Z-A"
+          },
+          "options__3": {
+            "label": "Dátum, od najnovšieho po najstarší"
+          },
+          "options__4": {
+            "label": "Dátum, od najstaršieho po najnovší"
+          },
+          "options__5": {
+            "label": "Počet produktov, od najvyššieho po najnižší"
+          },
+          "options__6": {
+            "label": "Počet produktov, od najnižšieho po najvyšší"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Odporúčaná kolekcia",
+          "settings": {
+            "paragraph": "Odporúčané kategórie nie je možné stránkovať"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Stránka"
+    },
+    "main-password": {
+      "name": "Hlavné heslo"
+    },
+    "main-login": {
+      "name": "Prihlásenie",
+      "settings": {
+        "shop_login_button": {
+          "label": "Povoliť prihlásenie pomocou Shop"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Objednávka"
+    },
+    "main-account": {
+      "name": "Účet"
+    },
+    "main-activate-account": {
+      "name": "Aktivácia účtu"
+    },
+    "main-addresses": {
+      "name": "Adresy"
+    },
+    "main-register": {
+      "name": "Registrácia"
+    },
+    "main-reset-password": {
+      "name": "Obnovenie hesla"
+    }
+  }
+}

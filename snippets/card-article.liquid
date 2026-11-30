@@ -1,0 +1,130 @@
+{% doc %}
+  Renders an article card for a blog and controls whether the image is shown.
+
+  @param {object} [card_article] - Article object
+  @param {string} [section_id] - Section ID for unique element IDs
+  @param {string} [media_aspect_ratio] - Aspect ratio for the article image (if shown)
+  @param {string} [perfect_width] - Ideal width
+  @param {string} [perfect_width_mobile] - Ideal width for mobile
+  @param {boolean} [show_tags] - Whether to show article tags
+  @param {boolean} [show_date] - Whether to show the article date
+  @param {boolean} [show_author] - Whether to show the article author
+  @param {boolean} [show_excerpt] - Whether to show the excerpt
+  @param {boolean} [show_horizontal] - Whether to use a horizontal layout
+  @param {string} [placeholder_image] - Placeholder image name
+
+  @example
+  {% render 'card-article', section_id: section.id, card_article: article %}
+{% enddoc %}
+
+{%- liquid
+  if media_aspect_ratio == 'portrait'
+    assign ratio = 0.8
+  elsif media_aspect_ratio == 'landscape'
+    assign ratio = 1.6
+  else
+    assign ratio = 1
+  endif
+
+  assign placeholder_image = placeholder_image | default: 'product-1'
+  assign section_id = section_id | default: 'card-article'
+-%}
+
+{% capture sizes %}(min-width: 750px) calc({{ perfect_width }} * 1.5), {{ perfect_width_mobile | default: '100vw' }}{% endcapture %}
+{%- if card_article and card_article != empty -%}
+  <div class="article-card-wrapper card-wrapper hover-trigger">
+    <div class="card{% if show_horizontal %} card-layout--horizontal{% endif %}">
+      <div class="card-inner ratio" style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;">
+        <div class="card-media-wrapper">
+          <div class="card-media media">
+            {% render 'lazy-image',
+              image_object: card_article.image,
+              class: 'animate--scale-up',
+              sizes: sizes,
+              widths: '165, 360, 533, 720, 1000, 1500',
+              placeholder: placeholder_image
+            %}
+          </div>
+        </div>
+        <a
+          href="{{ card_article.url }}"
+          class="card-inner-content link"
+          aria-hidden="true"
+          tabindex="-1"
+        >
+          {%- if card_article.tags != blank and show_tags -%}
+            <div id="Article-Badges-{{ section_id }}-{{ card_article.id }}" class="card-badges">
+              {%- for tag in card_article.tags -%}
+                <span class="badge article-badge">{{ tag | escape }}</span>
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+        </a>
+      </div>
+      <div class="card-content">
+        <div class="card-caption caption">
+          {%- if show_date -%}
+            <span>{{- card_article.published_at | time_tag: format: 'date' -}}</span>
+          {%- endif -%}
+          {%- if show_author -%}
+            <span>{{- card_article.author -}}</span>
+          {%- endif -%}
+        </div>
+        <h3 class="card-heading font-body">
+          <a
+            id="Article-Title-{{ section_id }}-{{ card_article.id }}"
+            class="link link-underline"
+            href="{{ card_article.url }}"
+          >
+            {{ card_article.title | escape }}
+          </a>
+        </h3>
+        {%- if show_excerpt and card_article.excerpt.size > 0 or card_article.content.size > 0 -%}
+          <div class="card-description light line-clamp-2">
+            {%- if card_article.excerpt.size > 0 -%}
+              {{ card_article.excerpt }}
+            {%- else -%}
+              {{ card_article.content }}
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+{%- else -%}
+  <div class="article-card-wrapper card-wrapper hover-trigger">
+    <div class="card{% if show_horizontal %} card-layout--horizontal{% endif %}">
+      <div class="card-inner ratio" style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;">
+        <div class="card-media-wrapper">
+          <div class="card-media media">
+            {%- if placeholder_image -%}
+              {{ placeholder_image | placeholder_svg_tag: 'placeholder-svg animate--scale-up' }}
+            {%- else -%}
+              {{ 'product-1' | placeholder_svg_tag: 'placeholder-svg animate--scale-up' }}
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      <div class="card-content">
+        <div class="card-caption caption">
+          {%- if show_date -%}
+            <span>{{ 'sections.featured_blog.onboarding_date' | t }}</span>
+          {%- endif -%}
+          {%- if show_author -%}
+            <span>{{ 'sections.featured_blog.onboarding_author' | t }}</span>
+          {%- endif -%}
+        </div>
+        <h3 class="card-heading font-body">
+          <a role="link" aria-disabled="true" class="link link-underline">
+            {{ 'sections.featured_blog.onboarding_title' | t }}
+          </a>
+        </h3>
+        {%- if show_excerpt -%}
+          <div class="card-description light">
+            {{ 'sections.featured_blog.onboarding_content' | t }}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+{%- endif -%}

@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Макет",
+      "settings": {
+        "enable_rtl": {
+          "label": "Включить RTL",
+          "info": "Переключите направление макета на справа налево для таких языков, как арабский или иврит."
+        },
+        "rtl_languages": {
+          "label": "Языки, поддерживающие RTL",
+          "info": "Введите [коды языков ISO](https://www.loc.gov/standards/iso639-2/php/code_list.php) через запятую. Оставьте поле пустым, чтобы применить ко всем языкам."
+        },
+        "page_width": {
+          "label": "Ширина страницы"
+        },
+        "enable_page_full_width": {
+          "label": "Включить полную ширину страницы",
+          "info": "Когда включена полная ширина, настройки ширины страницы больше не применяются"
+        },
+        "header_style": {
+          "content": "Стилизация"
+        },
+        "small_corner_radius": {
+          "label": "Малый радиус угла",
+          "info": "Регулирует радиус угла для элементов с небольшими закругленными углами, не затрагивая полностью круглые элементы.",
+          "options__1": {
+            "label": "Маленький"
+          },
+          "options__2": {
+            "label": "Средний"
+          },
+          "options__3": {
+            "label": "Большой"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Цвета",
+      "settings": {
+        "header_background": {
+          "content": "Фон"
+        },
+        "background": {
+          "label": "Цвет фона"
+        },
+        "background_gradient": {
+          "label": "Цвет градиентного фона",
+          "info": "Установите цвет градиентного фона для более динамичного отображения."
+        },
+        "header_text": {
+          "content": "Текст"
+        },
+        "text": {
+          "label": "Цвет текста"
+        },
+        "sale_price": {
+          "label": "Цвет цены со скидкой"
+        },
+        "header_button": {
+          "content": "Кнопка"
+        },
+        "button": {
+          "label": "Основной цвет фона кнопки"
+        },
+        "button_label": {
+          "label": "Основной цвет текста кнопки"
+        },
+        "secondary_button_label": {
+          "label": "Цвет границы и текста дополнительной кнопки"
+        },
+        "header_page_scheme": {
+          "content": "Цветовая схема страницы"
+        },
+        "paragraph_page_scheme": {
+          "content": "Настройте глобальную цветовую схему страниц веб-сайта"
+        },
+        "header_other_colors": {
+          "content": "Другие определения цвета"
+        },
+        "color_success": {
+          "label": "Цвет успеха",
+          "info": "Указывает на успешную операцию или нормальный статус"
+        },
+        "color_error": {
+          "label": "Цвет ошибки",
+          "info": "Указывает на неудачную операцию или сообщение об ошибке"
+        },
+        "color_warning": {
+          "label": "Цвет предупреждения",
+          "info": "Предупреждает пользователя о чем-то, что требует внимания или действия"
+        }
+      }
+    },
+    "typography": {
+      "name": "Типографика",
+      "settings": {
+        "font_spacing": {
+          "label": "Межбуквенный интервал",
+          "options__1": {
+            "label": "Узкий"
+          },
+          "options__2": {
+            "label": "Стандартный"
+          },
+          "options__3": {
+            "label": "Широкий"
+          },
+          "options__4": {
+            "label": "Очень широкий"
+          }
+        },
+        "header_heading": {
+          "content": "Шрифт заголовка"
+        },
+        "type_header_font": {
+          "label": "Шрифт",
+          "info": "Выбор другого шрифта может повлиять на скорость вашего магазина. [Узнайте больше о системных шрифтах.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Шрифт текста"
+        },
+        "type_body_font": {
+          "label": "Шрифт",
+          "info": "Выбор другого шрифта может повлиять на скорость вашего магазина. [Узнайте больше о системных шрифтах.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Декоративный шрифт"
+        },
+        "type_decorative_font": {
+          "label": "Шрифт",
+          "info": "Художественные шрифты лучше всего выбирать в виде рукописных или нетрадиционных стилей, чтобы повысить креативность и уникальность дизайна."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Навигационная цепочка",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Включить навигационную цепочку"
+        }
+      }
+    },
+    "animations": {
+      "name": "Анимации",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Показывать разделы при прокрутке"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Включить отложенную загрузку изображений"
+        },
+        "lazy_loading_animation": {
+          "label": "Анимация отложенной загрузки",
+          "options__1": {
+            "label": "Пиксель"
+          },
+          "options__2": {
+            "label": "Дыхание"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Заголовок раздела",
+      "settings": {
+        "section_alignment": {
+          "label": "Выравнивание контента"
+        },
+        "section_title_size": {
+          "label": "Размер заголовка",
+          "options__1": {
+            "label": "Маленький"
+          },
+          "options__2": {
+            "label": "Средний"
+          },
+          "options__3": {
+            "label": "Большой"
+          },
+          "options__4": {
+            "label": "Очень большой"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Заголовок в верхнем регистре"
+        },
+        "section_title_decorative": {
+          "label": "Декоративный заголовок"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Показать нижнюю линию"
+        },
+        "section_button_arrow": {
+          "label": "Кнопка показывает стрелку"
+        }
+      }
+    },
+    "cards": {
+      "name": "Карточки товаров",
+      "settings": {
+        "header_media": {
+          "content": "Настройки изображения товара"
+        },
+        "card_media_padding": {
+          "label": "Отступ изображения",
+          "info": "Подходит для карточек товаров, отображающих обтекание контента"
+        },
+        "card_media_background_alpha": {
+          "label": "Непрозрачность фона",
+          "info": "Установите уровень непрозрачности для фона прозрачных изображений"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Наведите, чтобы показать второе изображение"
+        },
+        "card_hover_effect": {
+          "label": "Анимация перехода изображения",
+          "options__1": {
+            "label": "Затухание"
+          },
+          "options__2": {
+            "label": "Сдвиг"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Показать поставщика"
+        },
+        "card_truncate_title": {
+          "label": "Ограничить длину заголовка"
+        },
+        "card_enable_quick_add": {
+          "label": "Включить кнопку быстрого добавления"
+        },
+        "card_quick_add_icon": {
+          "label": "Значок быстрого добавления",
+          "options__1": {
+            "label": "Глаз"
+          },
+          "options__2": {
+            "label": "Сумка"
+          },
+          "options__3": {
+            "label": "Корзина"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Настройки образцов цвета/изображения"
+        },
+        "card_enable_color_swatch": {
+          "label": "Включить образец цвета/изображения"
+        },
+        "card_color_swatch_type": {
+          "label": "Тип предварительного просмотра образца",
+          "options__1": {
+            "label": "Изображение варианта"
+          },
+          "options__2": {
+            "label": "Цвет"
+          }
+        },
+        "header_card_rating": {
+          "content": "Настройки рейтинга продукта"
+        },
+        "card_show_rating": {
+          "label": "Показать рейтинг продукта"
+        },
+        "card_star_size": {
+          "label": "Размер звезды",
+          "options": {
+            "small": "Маленький",
+            "medium": "Средний",
+            "large": "Большой"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Показать оценку"
+        },
+        "enable_rating_preview": {
+          "label": "Включить режим предварительного просмотра",
+          "info": "Отображение имитированных данных рейтинга"
+        }
+      }
+    },
+    "badge": {
+      "name": "Значки",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Настройки значка распродажи"
+        },
+        "enable_sale_badge": {
+          "label": "Включить значок распродажи"
+        },
+        "sale_badge_type": {
+          "label": "Тип значка распродажи",
+          "options__1": {
+            "label": "Текст"
+          },
+          "options__2": {
+            "label": "Сумма"
+          },
+          "options__3": {
+            "label": "Процент"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Настройки значка подарка"
+        },
+        "enable_gift_badge": {
+          "label": "Включить значок подарка"
+        },
+        "header_new_badge": {
+          "content": "Настройки значка новинки"
+        },
+        "enable_new_badge": {
+          "label": "Включить значок новинки"
+        },
+        "new_label_basis": {
+          "label": "Основа для метки «Новинка»",
+          "options__1": {
+            "label": "Дни публикации"
+          },
+          "options__2": {
+            "label": "Тег"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Тег значка новинки",
+          "info": "Действительно, когда в качестве основы для метки «Новинка» установлено значение «Тег»"
+        },
+        "new_product_days": {
+          "label": "Дни новинки продукта",
+          "info": "Установите количество дней, после которого продукт считается новым. Действительно, когда в качестве основы для метки «Новинка» установлено значение «Дни публикации». Продукты, опубликованные в течение этого периода времени, будут отмечены как «Новые»",
+          "options__1": {
+            "label": "7 дней"
+          },
+          "options__2": {
+            "label": "14 дней"
+          },
+          "options__3": {
+            "label": "30 дней"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Настройки значка предварительного заказа"
+        },
+        "enable_preorder_badge": {
+          "label": "Включить значок предварительного заказа",
+          "info": "Когда включен значок предварительного заказа, на странице продукта также будет отображаться кнопка предварительного заказа (если продукт соответствует условиям предварительного заказа)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Настройки значка ограниченного выпуска"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Включить значок ограниченного выпуска"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Тег продукта ограниченного выпуска",
+          "info": "Укажите тег продукта для отображения значка ограниченного выпуска"
+        },
+        "header_custom_badge": {
+          "content": "Пользовательские настройки значков"
+        },
+        "paragraph_custom_badge": {
+          "content": "Добавьте теги к продуктам в формате _badge_name"
+        },
+        "enable_custom_badge": {
+          "label": "Включить пользовательский значок"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Социальные сети",
+      "settings": {
+        "header_share": {
+          "content": "Настройки публикации в социальных сетях"
+        },
+        "enable_share_facebook": {
+          "label": "Включить публикацию в Facebook"
+        },
+        "enable_share_twitter": {
+          "label": "Включить публикацию в Twitter"
+        },
+        "enable_share_pinterest": {
+          "label": "Включить публикацию в Pinterest"
+        },
+        "enable_share_linkedin": {
+          "label": "Включить публикацию в Linkedin"
+        },
+        "header_socials": {
+          "content": "Мои социальные сети"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Поведение поиска",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Включить поисковые подсказки"
+        },
+        "search_popular_keywords": {
+          "label": "Популярные поисковые запросы",
+          "info": "Разделяйте несколько ключевых слов запятой"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Формат валюты",
+      "settings": {
+        "content": "Коды валют",
+        "paragraph": "Цены в корзине и при оформлении заказа всегда отображаются с кодами валют. Пример: $1.00 USD.",
+        "currency_code_enabled": {
+          "label": "Показывать коды валют"
+        }
+      }
+    },
+    "cart": {
+      "name": "Настройки корзины",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Стиль значка",
+          "options__1": {
+            "label": "Корзина"
+          },
+          "options__2": {
+            "label": "Рамка"
+          },
+          "options__3": {
+            "label": "Текст"
+          },
+          "options__4": {
+            "label": "Сумка"
+          }
+        },
+        "cart_type": {
+          "label": "Тип корзины",
+          "drawer": {
+            "label": "Выдвижная"
+          },
+          "page": {
+            "label": "Страница"
+          }
+        },
+        "show_vendor": {
+          "label": "Показывать поставщика"
+        },
+        "show_cart_note": {
+          "label": "Включить примечание к корзине"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Товар для подарочной упаковки",
+          "info": "Добавьте товар, чтобы предоставить возможность подарочной упаковки на странице корзины"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Показывать расчет стоимости доставки"
+        },
+        "enable_cart_apply_code": {
+          "label": "Включить применение кода скидки"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Индикатор бесплатной доставки"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Включить индикатор бесплатной доставки"
+        },
+        "paragraph_no_free": {
+          "content": "+ Бесплатная доставка не достигнута"
+        },
+        "paragraph_free": {
+          "content": "+ Бесплатная доставка достигнута"
+        },
+        "shipping_text_color": {
+          "label": "Цвет текста индикатора"
+        },
+        "shipping_bar_color": {
+          "label": "Цвет фона индикатора"
+        },
+        "free_shipping_threshold": {
+          "label": "Порог бесплатной доставки",
+          "info": "Введите целое число в валюте магазина по умолчанию; автоматически конвертируется для других валют."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Включить эффект конфетти",
+          "info": "Эффект конфетти будет срабатывать, когда корзина достигнет суммы бесплатной доставки"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Изображение favicon",
+          "info": "Будет уменьшено до 32 x 32 пикселей"
+        }
+      }
+    },
+    "others": {
+      "name": "Другие",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Включить эффект мигания заголовка вкладки браузера",
+          "info": "Переключать заголовок вкладки браузера, когда страница неактивна, чтобы привлечь внимание"
+        },
+        "enable_festival_effect": {
+          "label": "Включить праздничный эффект"
+        },
+        "festival": {
+          "label": "Праздник",
+          "options__1": {
+            "label": "Рождество"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Включить наложение заголовка"
+        },
+        "header_overlay_position": {
+          "label": "Положение наложения заголовка",
+          "options__1": {
+            "label": "Сверху"
+          },
+          "options__2": {
+            "label": "Снизу"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Включить наложение логотипа"
+        },
+        "enable_christmas_snow": {
+          "label": "Включить рождественский снег"
+        },
+        "christmas_snow_duration": {
+          "label": "Продолжительность снегопада"
+        },
+        "enable_footer_overlay": {
+          "label": "Включить наложение подвала"
+        },
+        "cursor_style": {
+          "label": "Стиль курсора",
+          "options__1": {
+            "label": "По умолчанию"
+          },
+          "options__2": {
+            "label": "Рождественский чулок"
+          },
+          "options__3": {
+            "label": "Шапка Санты"
+          },
+          "options__4": {
+            "label": "Снежинка"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Отображение товара",
+        "media-layout": "Медиа и макет",
+        "content-info": "Контент и информация",
+        "forms-interaction": "Формы и взаимодействие",
+        "navigation-search": "Навигация и поиск",
+        "functional-widgets": "Функциональные виджеты",
+        "team-social-proof": "Команда и социальное доказательство",
+        "custom-advanced": "Пользовательские и расширенные"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Включить полную ширину"
+        },
+        "grid": {
+          "header_content": "Настройки сетки",
+          "paragraph_content": "+ Настройки сетки",
+          "label": "Сетка"
+        },
+        "list": {
+          "header_content": "Настройки списка",
+          "paragraph_content": "+ Настройки списка",
+          "label": "Список"
+        },
+        "slider": {
+          "header_content": "Настройки слайдера",
+          "paragraph_content": "+ Настройки слайдера",
+          "label": "Слайдер"
+        },
+        "scroll": {
+          "header_content": "Настройки прокрутки",
+          "paragraph_content": "+ Настройки прокрутки",
+          "label": "Прокрутка"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Эффективно на компьютере"
+        },
+        "show": {
+          "label": "Показывать на компьютере"
+        }
+      },
+      "mobile": {
+        "header_content": "Настройки для мобильных устройств",
+        "hide": {
+          "label": "Скрыть на мобильных устройствах"
+        },
+        "show": {
+          "label": "Показывать на мобильных устройствах"
+        },
+        "effect": {
+          "info": "Эффективно на мобильных устройствах"
+        },
+        "disable_animation_effect": {
+          "label": "Отключить анимацию на мобильных устройствах"
+        }
+      },
+      "animation": {
+        "content": "Анимации",
+        "image_behavior": {
+          "label": "Поведение изображения",
+          "options__1": {
+            "label": "Нет"
+          },
+          "options__2": {
+            "label": "Фоновое движение"
+          },
+          "options__3": {
+            "label": "Фиксированное положение фона"
+          },
+          "options__4": {
+            "label": "Увеличение при прокрутке"
+          },
+          "options__5": {
+            "label": "Параллаксная прокрутка"
+          },
+          "info": "Эффекты масштабирования и параллакса отключены на мобильных устройствах для повышения производительности."
+        }
+      },
+      "padding": {
+        "header_content": "Отступы секции",
+        "padding_top": {
+          "label": "Верхний отступ"
+        },
+        "padding_bottom": {
+          "label": "Нижний отступ"
+        }
+      },
+      "margin": {
+        "header_content": "Поля секции",
+        "margin_top": {
+          "label": "Верхнее поле"
+        },
+        "margin_bottom": {
+          "label": "Нижнее поле"
+        }
+      },
+      "spacing": "Интервал",
+      "colors": {
+        "header_content": "Настройки цвета",
+        "scheme": {
+          "label": "Цветовая схема"
+        },
+        "foreground": {
+          "label": "Цвет переднего плана"
+        },
+        "background": {
+          "label": "Цвет фона"
+        },
+        "enable_custom_color": {
+          "label": "Включить пользовательский цвет"
+        },
+        "custom_color": {
+          "label": "Пользовательский цвет"
+        }
+      },
+      "position": {
+        "label": "Положение",
+        "options__1": {
+          "label": "Сверху слева"
+        },
+        "options__2": {
+          "label": "Сверху по центру"
+        },
+        "options__3": {
+          "label": "Сверху справа"
+        },
+        "options__4": {
+          "label": "Посередине слева"
+        },
+        "options__5": {
+          "label": "Посередине по центру"
+        },
+        "options__6": {
+          "label": "Справа посередине"
+        },
+        "options__7": {
+          "label": "Снизу слева"
+        },
+        "options__8": {
+          "label": "Снизу по центру"
+        },
+        "options__9": {
+          "label": "Снизу справа"
+        }
+      },
+      "text-alignment": {
+        "label": "Выравнивание контента"
+      },
+      "text-content": {
+        "header_content": "Заголовок и описание",
+        "caption": {
+          "label": "Подпись"
+        },
+        "heading": {
+          "label": "Заголовок",
+          "decorative": {
+            "label": "Декоративный заголовок"
+          },
+          "hollow": {
+            "label": "Полый шрифт"
+          },
+          "size": {
+            "label": "Размер заголовка",
+            "options__1": {
+              "label": "Маленький"
+            },
+            "options__2": {
+              "label": "Средний"
+            },
+            "options__3": {
+              "label": "Большой"
+            },
+            "options__4": {
+              "label": "Очень большой"
+            }
+          },
+          "uppercase": {
+            "label": "Заголовок в верхнем регистре"
+          },
+          "color": {
+            "label": "Цвет заголовка"
+          }
+        },
+        "description": {
+          "label": "Описание"
+        },
+        "effect": {
+          "label": "Эффект текста",
+          "options__1": {
+            "label": "Нет"
+          },
+          "options__2": {
+            "label": "Тень"
+          },
+          "options__3": {
+            "label": "Фон"
+          }
+        },
+        "limit_description_height": {
+          "label": "Ограничить высоту описания"
+        }
+      },
+      "content": {
+        "header_content": "Настройки контента",
+        "content_width": {
+          "label": "Ширина контента",
+          "options__1": {
+            "label": "Узкая"
+          },
+          "options__2": {
+            "label": "Нормальная"
+          },
+          "options__3": {
+            "label": "Широкая"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Настройки карточки",
+        "card_size": {
+          "label": "Размер карточки",
+          "options_1": {
+            "label": "Маленький"
+          },
+          "options_2": {
+            "label": "Средний"
+          },
+          "options_3": {
+            "label": "Большой"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Показать обертку карточки"
+        },
+        "card_wrapper_scheme": {
+          "label": "Цветовая схема обертки"
+        }
+      },
+      "columns": {
+        "label": "Количество столбцов",
+        "options__1": {
+          "label": "1 столбец"
+        },
+        "options__2": {
+          "label": "2 столбца"
+        },
+        "options__3": {
+          "label": "3 столбца"
+        },
+        "options__4": {
+          "label": "4 столбца"
+        }
+      },
+      "banner": {
+        "header_content": "Настройки баннера",
+        "top_content": "Настройки верхнего баннера",
+        "height": {
+          "label": "Высота баннера",
+          "options__1": {
+            "label": "Маленькая",
+            "info": "Рекомендуется 1800 x 600px .jpg"
+          },
+          "options__2": {
+            "label": "Средняя",
+            "info": "Рекомендуется 1800 x 800px .jpg"
+          },
+          "options__3": {
+            "label": "Большая",
+            "info": "Рекомендуется 1800 x 1000px .jpg"
+          },
+          "options__4": {
+            "label": "Адаптировать"
+          },
+          "options__5": {
+            "label": "Узкая",
+            "info": "Рекомендуется 1800 x 300px .jpg"
+          }
+        },
+        "height_mobile": {
+          "info": "Рекомендуется 640 x 960px .jpg"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Показать навигационную цепочку"
+        }
+      },
+      "icon": {
+        "label": "Иконка",
+        "groups": {
+          "shop": "Магазин",
+          "shipping": "Доставка",
+          "order": "Заказ",
+          "communication": "Связь",
+          "tech": "Технологии",
+          "food_drink": "Еда и напитки",
+          "clothing": "Одежда",
+          "sports": "Спорт",
+          "others": "Другое"
+        },
+        "options__1": {
+          "label": "Нет"
+        },
+        "options__2": {
+          "label": "Корзина"
+        },
+        "options__3": {
+          "label": "Список желаний"
+        },
+        "options__4": {
+          "label": "Распродажа"
+        },
+        "options__5": {
+          "label": "Новинка"
+        },
+        "options__6": {
+          "label": "Хит"
+        },
+        "options__7": {
+          "label": "Подарок"
+        },
+        "options__8": {
+          "label": "Грузовик"
+        },
+        "options__9": {
+          "label": "Самолет"
+        },
+        "options__10": {
+          "label": "Пароход"
+        },
+        "options__11": {
+          "label": "Отслеживание"
+        },
+        "options__12": {
+          "label": "Возврат"
+        },
+        "options__13": {
+          "label": "Возмещение"
+        },
+        "options__14": {
+          "label": "Безопасность"
+        },
+        "options__15": {
+          "label": "Карта"
+        },
+        "options__16": {
+          "label": "Деньги"
+        },
+        "options__17": {
+          "label": "Телефон"
+        },
+        "options__18": {
+          "label": "Электронная почта"
+        },
+        "options__19": {
+          "label": "Чат"
+        },
+        "options__20": {
+          "label": "24 часа"
+        },
+        "options__21": {
+          "label": "Сервис"
+        },
+        "options__22": {
+          "label": "Вопрос"
+        },
+        "options__23": {
+          "label": "Отправить"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Камера"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Печать"
+        },
+        "options__30": {
+          "label": "Сканировать"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Яблоко"
+        },
+        "options__33": {
+          "label": "Морковь"
+        },
+        "options__34": {
+          "label": "Лимон"
+        },
+        "options__35": {
+          "label": "Бургер"
+        },
+        "options__36": {
+          "label": "Торт"
+        },
+        "options__37": {
+          "label": "Кофе"
+        },
+        "options__38": {
+          "label": "Молоко"
+        },
+        "options__39": {
+          "label": "Пиво"
+        },
+        "options__40": {
+          "label": "Мороженое"
+        },
+        "options__41": {
+          "label": "Вилка и ложка"
+        },
+        "options__42": {
+          "label": "Бриллиант"
+        },
+        "options__43": {
+          "label": "Часы"
+        },
+        "options__44": {
+          "label": "Линейка"
+        },
+        "options__45": {
+          "label": "Глаз"
+        },
+        "options__46": {
+          "label": "Колокольчик"
+        },
+        "options__47": {
+          "label": "Свет"
+        },
+        "options__48": {
+          "label": "Батарея"
+        },
+        "options__49": {
+          "label": "Звезда"
+        },
+        "options__50": {
+          "label": "Книга"
+        },
+        "options__51": {
+          "label": "Платье"
+        },
+        "options__52": {
+          "label": "Брюки"
+        },
+        "options__53": {
+          "label": "Обувь"
+        },
+        "options__54": {
+          "label": "Шляпа"
+        },
+        "options__55": {
+          "label": "Юбка"
+        },
+        "options__56": {
+          "label": "Топы"
+        },
+        "options__57": {
+          "label": "Шорты"
+        },
+        "options__58": {
+          "label": "Носки"
+        },
+        "options__59": {
+          "label": "Сумка"
+        },
+        "options__60": {
+          "label": "Бег"
+        },
+        "options__61": {
+          "label": "Тяжелая атлетика"
+        },
+        "options__62": {
+          "label": "Плавание"
+        },
+        "options__63": {
+          "label": "Велоспорт"
+        },
+        "options__64": {
+          "label": "Йога"
+        },
+        "options__65": {
+          "label": "Катание на лыжах"
+        },
+        "options__66": {
+          "label": "Календарь"
+        }
+      },
+      "media": {
+        "header_content": "Настройки медиа",
+        "media_fit": {
+          "label": "Масштабирование медиа",
+          "options__1": {
+            "label": "Заполнить"
+          },
+          "options__2": {
+            "label": "Вместить"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Настройки изображения",
+        "image_picker": {
+          "label": "Выберите изображение"
+        },
+        "show_image": {
+          "label": "Показать изображение"
+        },
+        "show_background_image": {
+          "label": "Показать фоновое изображение"
+        },
+        "background_image_picker": {
+          "label": "Фоновое изображение"
+        },
+        "image_fixed": {
+          "label": "Фиксированное положение изображения"
+        },
+        "image_opacity": {
+          "label": "Непрозрачность изображения"
+        },
+        "image_blur": {
+          "label": "Размытие изображения"
+        },
+        "image_overlay_opacity": {
+          "label": "Непрозрачность наложения изображения"
+        },
+        "image_width": {
+          "label": "Ширина изображения",
+          "options__1": {
+            "label": "Маленькая"
+          },
+          "options__2": {
+            "label": "Средняя"
+          },
+          "options__3": {
+            "label": "Большая"
+          }
+        },
+        "image_height": {
+          "label": "Высота изображения",
+          "options__1": {
+            "label": "Маленькая"
+          },
+          "options__2": {
+            "label": "Средняя"
+          },
+          "options__3": {
+            "label": "Большая"
+          },
+          "options__4": {
+            "label": "Адаптировать"
+          }
+        },
+        "image_ratio": {
+          "label": "Соотношение сторон изображения",
+          "options__1": {
+            "label": "Квадрат (1:1)"
+          },
+          "options__2": {
+            "label": "Портрет (4:5)"
+          },
+          "options__3": {
+            "label": "Пейзаж (8:5)"
+          },
+          "options__4": {
+            "label": "Панорамный (16:9)"
+          },
+          "options__5": {
+            "label": "Узкий (20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Настройки видео",
+        "video": {
+          "label": "Видео",
+          "info": "Рекомендуется загружать короткие видеоролики длительностью 10-15 секунд для оптимизации скорости загрузки и удобства использования."
+        },
+        "video_url": {
+          "label": "URL-адрес встроенного видео",
+          "info": "Используйте URL-адрес YouTube или Vimeo"
+        },
+        "enable_controls": {
+          "label": "Включить элементы управления видео"
+        },
+        "enable_autoload": {
+          "label": "Включить автозагрузку видео",
+          "info": "Рекомендуется отключить для улучшения SEO, если видео находится в основной области первого экрана."
+        },
+        "enable_looping": {
+          "label": "Включить зацикливание видео"
+        },
+        "cover_image": {
+          "label": "Обложка"
+        },
+        "video_overlay_opacity": {
+          "label": "Непрозрачность наложения видео"
+        },
+        "video_width": {
+          "label": "Ширина видео"
+        },
+        "video_height": {
+          "label": "Высота видео"
+        }
+      },
+      "seo": {
+        "header_content": "SEO-оптимизация",
+        "seo_title": {
+          "label": "Заголовок раздела",
+          "info": "Помогает устройствам описывать этот раздел, улучшая показатели SEO"
+        },
+        "if_as_main_area": {
+          "label": "Как основная область на первом экране",
+          "info": "Если установлено в качестве основной области в верхней части страницы, она будет оптимизирована для улучшения рейтинга SEO. Узнайте больше о [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Выберите коллекцию товаров"
+      },
+      "url": {
+        "label": "Выберите ссылку"
+      },
+      "link-list": {
+        "label": "Меню"
+      },
+      "social-list": {
+        "header_content": "Настройки социальных сетей",
+        "show_social": {
+          "label": "Показывать социальные сети"
+        },
+        "social_style": {
+          "label": "Стиль социальных сетей",
+          "options__1": {
+            "label": "Значок"
+          },
+          "options__2": {
+            "label": "Рамка"
+          },
+          "options__3": {
+            "label": "Обертка"
+          }
+        },
+        "social_type": {
+          "label": "Тип социальной сети"
+        }
+      },
+      "product-list": {
+        "label": "Выберите список товаров"
+      },
+      "product": {
+        "label": "Выберите товар"
+      },
+      "article": {
+        "label": "Выберите статью"
+      },
+      "blog": {
+        "label": "Выберите блог"
+      },
+      "slider": {
+        "header_content": "Настройки слайдера",
+        "paragraph_content": "+ Настройки слайдера",
+        "enable_desktop_slider": {
+          "label": "Включить слайдер на компьютере"
+        },
+        "enable_mobile_slider": {
+          "label": "Включить слайдер на мобильном устройстве"
+        },
+        "enable_slider_overlay": {
+          "label": "Включить наложение слайдера"
+        },
+        "auto_rotate": {
+          "label": "Включить автовоспроизведение"
+        },
+        "change_slides_speed": {
+          "label": "Интервал автовоспроизведения"
+        },
+        "show_nav_buttons": {
+          "label": "Показывать кнопки навигации"
+        },
+        "nav_button_style": {
+          "label": "Стиль кнопок навигации",
+          "options__1": {
+            "label": "Простой"
+          },
+          "options__2": {
+            "label": "Рамка"
+          },
+          "options__3": {
+            "label": "Сплошной"
+          },
+          "options__4": {
+            "label": "Плавающий"
+          }
+        },
+        "show_page_dots": {
+          "label": "Показывать точки пагинации"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Стиль пагинации",
+          "options__1": {
+            "label": "Пагинатор"
+          },
+          "options__2": {
+            "label": "Загрузить еще"
+          },
+          "options__3": {
+            "label": "Бесконечная загрузка"
+          }
+        },
+        "items_per_page": {
+          "label": "Товаров на странице"
+        }
+      },
+      "button": {
+        "header_content": "Настройки кнопки",
+        "header_primary_content": "Основная кнопка",
+        "header_secondary_content": "Второстепенная кнопка",
+        "show_button": {
+          "label": "Показывать кнопку"
+        },
+        "button_label": {
+          "label": "Текст кнопки",
+          "info": "Оставьте поле пустым, чтобы скрыть кнопку"
+        },
+        "button_link": {
+          "label": "Ссылка кнопки"
+        },
+        "button_style": {
+          "label": "Стиль кнопки",
+          "options__1": {
+            "label": "Основной"
+          },
+          "options__2": {
+            "label": "Второстепенный"
+          }
+        },
+        "button_arrow": {
+          "label": "Кнопка показывает стрелку"
+        }
+      },
+      "newsletter": {
+        "header_content": "Новостная рассылка",
+        "show_newsletter": {
+          "label": "Показывать новостную рассылку",
+          "info": "Каждая регистрация создаст клиента в вашем магазине."
+        },
+        "input_style": {
+          "label": "Стиль ввода",
+          "options__1": {
+            "label": "Обычный"
+          },
+          "options__2": {
+            "label": "Линия"
+          },
+          "options__3": {
+            "label": "Раздельный"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Автор",
+        "name": {
+          "label": "Имя автора"
+        },
+        "avatar": {
+          "label": "Аватар автора"
+        },
+        "show_verified": {
+          "label": "Показывать проверено"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Код скидки"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Развернуть по умолчанию"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Показывать рекомендуемые товары"
+        },
+        "type": {
+          "label": "Метод рекомендации",
+          "info": "Интеллектуальные рекомендации будут автоматически предлагать похожие товары на основе истории просмотров.",
+          "options__1": {
+            "label": "Умный"
+          },
+          "options__2": {
+            "label": "Вручную"
+          }
+        },
+        "header_auto": {
+          "content": "Настройки умных рекомендаций"
+        },
+        "paragraph_auto": {
+          "content": "+ Настройки умных рекомендаций"
+        },
+        "auto_limit": {
+          "label": "Максимальное количество отображаемых товаров"
+        },
+        "header_manual": {
+          "content": "Настройки ручных рекомендаций"
+        },
+        "paragraph_manual": {
+          "content": "+ Настройки ручных рекомендаций"
+        }
+      }
+    },
+    "apps": {
+      "name": "Приложения",
+      "settings": {
+        "include_margins": {
+          "label": "Сделать отступы секции такими же, как в теме"
+        }
+      },
+      "presets": {
+        "name": "Приложения"
+      }
+    },
+    "breadcrumb": {
+      "name": "Навигационная цепочка"
+    },
+    "announcement-bar": {
+      "name": "Панель объявлений",
+      "settings": {
+        "social_media": {
+          "content": "Социальные сети"
+        },
+        "show_social": {
+          "label": "Показывать социальные сети"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Объявление",
+          "settings": {
+            "content": {
+              "label": "Объявление"
+            },
+            "link": {
+              "label": "Ссылка"
+            }
+          }
+        },
+        "link": {
+          "name": "Быстрая ссылка",
+          "settings": {
+            "text": {
+              "label": "Текст"
+            },
+            "link": {
+              "label": "Ссылка"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Панель объявлений"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Непрерывная прокрутка",
+      "settings": {
+        "direction": {
+          "label": "Направление прокрутки",
+          "options__1": {
+            "label": "Влево"
+          },
+          "options__2": {
+            "label": "Вправо"
+          }
+        },
+        "gap": {
+          "label": "Интервал между ячейками"
+        },
+        "speed": {
+          "label": "Скорость",
+          "info": "Расстояние, пройденное в секунду, в пикселях"
+        },
+        "display_border_blur": {
+          "label": "Отображать размытие границы"
+        },
+        "enable_scroll_synergy": {
+          "label": "Включить синергию прокрутки"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Текст",
+          "settings": {
+            "content": {
+              "label": "Содержимое"
+            },
+            "font_size": {
+              "label": "Размер шрифта"
+            },
+            "font_weight": {
+              "label": "Толщина шрифта",
+              "options__1": {
+                "label": "Тонкий"
+              },
+              "options__2": {
+                "label": "Легкий"
+              },
+              "options__3": {
+                "label": "Обычный"
+              },
+              "options__4": {
+                "label": "Жирный"
+              },
+              "options__5": {
+                "label": "Черный"
+              },
+              "info": "Параметры толщины шрифта зависят от выбранного семейства шрифтов; некоторые поддерживают меньше вариантов толщины"
+            },
+            "header_custom_color": {
+              "content": "Пользовательские настройки цвета"
+            }
+          }
+        },
+        "icon": {
+          "name": "Значок",
+          "settings": {
+            "icon_size": {
+              "label": "Размер значка"
+            },
+            "header_custom_color": {
+              "content": "Пользовательские настройки цвета"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 100 x 100px .jpg"
+            },
+            "image_size": {
+              "label": "Размер изображения"
+            },
+            "image_rotate": {
+              "label": "Угол поворота изображения"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Разделитель",
+          "settings": {
+            "width": {
+              "label": "Ширина разделителя"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Непрерывная прокрутка"
+      }
+    },
+    "countdown": {
+      "name": "Обратный отсчет",
+      "settings": {
+        "show": {
+          "label": "Показывать обратный отсчет"
+        },
+        "simple_style": {
+          "label": "Включить простой стиль"
+        },
+        "countdown_header": {
+          "content": "Настройки обратного отсчета"
+        },
+        "end_time": {
+          "label": "Время окончания",
+          "info": "Формат времени окончания: гггг-мм-дд чч:мм, например, 2024-05-01 12:25, использует настройки часового пояса магазина, [Изменить часовой пояс магазина](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Сообщение после окончания"
+        },
+        "hide_when_end": {
+          "label": "Скрыть обратный отсчет после окончания"
+        },
+        "timer_background_color": {
+          "label": "Цвет фона таймера"
+        },
+        "timer_foreground_color": {
+          "label": "Цвет текста таймера"
+        }
+      },
+      "presets": {
+        "name": "Обратный отсчет"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Миниатюры коллекций",
+      "settings": {
+        "style": {
+          "label": "Стиль макета",
+          "options__1": {
+            "label": "Горизонтальный"
+          },
+          "options__2": {
+            "label": "Вертикальный"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Адаптировать для прозрачного изображения",
+          "info": "Если изображение коллекции имеет прозрачный фон, рекомендуется включить эту опцию для оптимального отображения."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Коллекция",
+          "settings": {
+            "heading": {
+              "info": "Оставьте пустым, чтобы использовать название выбранной коллекции"
+            },
+            "image": {
+              "info": "Рекомендуется 200 x 200px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Миниатюры коллекций"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Узкое баннерное изображение",
+      "settings": {
+        "image_mobile": {
+          "info": "Рекомендуется 640 x 150px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Узкое баннерное изображение"
+      }
+    },
+    "drawer": {
+      "name": "Боковая панель"
+    },
+    "cart-drawer": {
+      "name": "Корзина",
+      "settings": {
+        "paragraph": {
+          "content": "Чтобы отобразить корзину, перейдите в [Настройки шаблона](/editor?context=theme&category=cart) и выберите «Корзина» в настройках корзины."
+        },
+        "header_empty": {
+          "content": "Настройки пустой корзины"
+        },
+        "header_not_empty": {
+          "content": "Настройки непустой корзины"
+        },
+        "show_complementary_products": {
+          "label": "Показывать сопутствующие товары",
+          "info": "Отображение товаров, связанных с последним добавленным товаром в корзине. Сначала добавьте сопутствующие товары к товарам"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Регион и язык",
+      "settings": {
+        "show_filter": {
+          "label": "Показать поиск"
+        },
+        "show_regions": {
+          "label": "Показать регионы"
+        },
+        "show_languages": {
+          "label": "Показать языки"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Поиск"
+    },
+    "quick-add-drawer": {
+      "name": "Панель быстрой покупки",
+      "settings": {
+        "product": {
+          "label": "Предварительный просмотр товара",
+          "info": "Обратите внимание, что предварительный просмотр товара предназначен только для тестирования макета и стиля"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Таблица сравнения товаров",
+      "settings": {
+        "header_content": {
+          "content": "Настройки таблицы"
+        },
+        "show_variant_options": {
+          "label": "Показать параметры вариантов",
+          "info": "Управляет отображением атрибутов вариантов товара (таких как цвет, размер и т. д.) в таблице сравнения"
+        },
+        "show_weight": {
+          "label": "Показать вес товара"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Метаполе категории",
+          "settings": {
+            "key": {
+              "label": "Ключ атрибута"
+            },
+            "label": {
+              "label": "Метка атрибута",
+              "info": "Настраиваемое значение метки"
+            },
+            "paragraph__1": {
+              "content": "Значение ключа метаполей можно установить и просмотреть в разделе «Настройки» > «Метаполя» в админке Shopify. Для получения более подробной информации, пожалуйста, обратитесь к [Пользовательские метаполя](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Метаполя категорий — это встроенные метаполя Shopify с пространством имен «shopify». Для получения более подробной информации, пожалуйста, обратитесь к [Метаполя категорий](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Пользовательское метаполе",
+          "settings": {
+            "key": {
+              "label": "Ключ атрибута"
+            },
+            "label": {
+              "label": "Метка атрибута"
+            },
+            "paragraph": {
+              "content": "Ключевое значение метаполей можно установить и просмотреть в разделе «Настройки» > «Метаполя» в панели администратора Shopify. Для получения более подробной информации, пожалуйста, обратитесь к [Пользовательские метаполя](https://help.shopify.com/en/manual/custom-data/metafields). Поддерживаемые типы значений включают дату, деньги, вес, дату и время, рейтинг, цвет, однострочный текст, целое число, десятичное число, размер, измерение и объем. Список значений не поддерживается."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Таблица сравнения продуктов"
+      }
+    },
+    "testimonial": {
+      "name": "Отзывы",
+      "settings": {
+        "paragraph": {
+          "content": "Добавьте достаточно блоков, чтобы включить прокрутку"
+        },
+        "direction": {
+          "label": "Направление прокрутки",
+          "options__1": {
+            "label": "То же самое"
+          },
+          "options__2": {
+            "label": "Противоположное"
+          }
+        },
+        "speed": {
+          "label": "Скорость",
+          "info": "Расстояние, пройденное в секунду, в пикселях"
+        },
+        "star_color": {
+          "label": "Цвет звезды"
+        },
+        "enlarge_first_letter": {
+          "label": "Увеличить первую букву"
+        },
+        "image": {
+          "info": "Рекомендуется 800 x 600px .jpg"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Отзыв клиента",
+          "settings": {
+            "rating": {
+              "label": "Рейтинг"
+            },
+            "content": {
+              "label": "Содержание отзыва"
+            },
+            "author_avatar": {
+              "info": "Рекомендуется 50 x 50px .jpg"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 400 x 300px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Отзывы"
+      }
+    },
+    "custom-section-header": {
+      "name": "Заголовок пользовательского раздела",
+      "settings": {
+        "header_header": {
+          "content": "Настройки заголовка раздела"
+        },
+        "show_section_header": {
+          "label": "Показать заголовок раздела"
+        },
+        "water_text": {
+          "label": "Текст водяного знака на фоне"
+        },
+        "show_title_bottom_line": {
+          "label": "Показать нижнюю линию"
+        }
+      },
+      "presets": {
+        "name": "Заголовок пользовательского раздела"
+      }
+    },
+    "custom-liquid": {
+      "name": "Пользовательский liquid",
+      "settings": {
+        "custom_liquid": {
+          "label": "Liquid код",
+          "info": "Добавьте фрагменты приложений или другой код для создания расширенных настроек. [Узнать больше](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Пользовательский liquid"
+      }
+    },
+    "contact-form": {
+      "name": "Контактная форма",
+      "settings": {
+        "heading": {
+          "label": "Заголовок формы"
+        },
+        "description": {
+          "label": "Описание формы"
+        },
+        "show_form_phone": {
+          "label": "Показать поле номера телефона"
+        },
+        "form_first": {
+          "label": "Форма на первом месте"
+        },
+        "header_more": {
+          "content": "Дополнительная контактная информация"
+        },
+        "show_more_contact": {
+          "label": "Показать дополнительную контактную информацию"
+        },
+        "more_address": {
+          "label": "Контактный адрес"
+        },
+        "more_phone": {
+          "label": "Контактный номер телефона"
+        },
+        "more_email": {
+          "label": "Контактный адрес электронной почты"
+        },
+        "more_business_hours": {
+          "label": "Часы работы"
+        }
+      },
+      "presets": {
+        "name": "Контактная форма"
+      }
+    },
+    "popup": {
+      "name": "Всплывающее оповещение"
+    },
+    "popup-newsletter": {
+      "name": "Всплывающее окно события",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Отключить для зарегистрированных пользователей",
+          "info": "Не применяется, когда тема находится в режиме редактирования."
+        },
+        "delay": {
+          "label": "Время задержки",
+          "info": "Задержка не применяется, когда тема находится в режиме редактирования."
+        },
+        "frequency": {
+          "label": "Частота отображения"
+        },
+        "image": {
+          "info": "Рекомендуется 360 x 480px .jpg. Не отображается на мобильных устройствах, чтобы соответствовать правилам Google для улучшения SEO"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Заголовок"
+        },
+        "text": {
+          "name": "Текст"
+        },
+        "newsletter": {
+          "name": "Форма подписки"
+        },
+        "buttons": {
+          "name": "Кнопки"
+        },
+        "social_list": {
+          "name": "Список социальных сетей"
+        },
+        "discount": {
+          "name": "Скидка"
+        },
+        "countdown": {
+          "name": "Обратный отсчет"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Всплывающее окно подтверждения возраста",
+      "settings": {
+        "debug_mode": {
+          "label": "Включить режим отладки",
+          "info": "Принудительно отображать всплывающее окно подтверждения возраста при каждом обновлении только для целей редактирования. Обязательно отключите [режим отладки] при запуске вашего магазина."
+        },
+        "header_background": {
+          "content": "Настройки фона"
+        },
+        "paragraph_message": {
+          "content": "+ Сообщение для несовершеннолетних"
+        },
+        "declined_heading": {
+          "label": "Отклоненный заголовок"
+        },
+        "declined_description": {
+          "label": "Отклоненное описание"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Панель инструментов",
+      "settings": {
+        "position": {
+          "label": "Положение отображения",
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "Справа"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Поиск"
+        },
+        "global": {
+          "name": "Язык и регион"
+        },
+        "phone": {
+          "name": "Телефон",
+          "settings": {
+            "phone": {
+              "label": "Телефон"
+            }
+          }
+        },
+        "email": {
+          "name": "Электронная почта",
+          "settings": {
+            "email": {
+              "label": "Электронная почта"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Всплывающее окно события",
+          "settings": {
+            "icon": {
+              "label": "Иконка",
+              "options__1": {
+                "label": "Электронная почта"
+              },
+              "options__2": {
+                "label": "Подарок"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Список логотипов",
+      "settings": {
+        "enable_gray": {
+          "label": "Включить оттенки серого"
+        },
+        "enable_chaser_light": {
+          "label": "Включить эффект бегущего огонька",
+          "info": "Эффект бегущего огня доступен только при включенной градации серого"
+        },
+        "interval": {
+          "label": "Интервал освещения"
+        },
+        "new_tab_open": {
+          "label": "Открыть в новой вкладке",
+          "info": "Откройте ссылку в новой вкладке, применимо для внешних ссылок"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Логотип",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 300 x 300px .png"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Список логотипов"
+      }
+    },
+    "text-with-icons": {
+      "name": "Текст со значками",
+      "settings": {
+        "icon_size": {
+          "label": "Размер значка",
+          "options__1": {
+            "label": "Маленький"
+          },
+          "options__2": {
+            "label": "Средний"
+          },
+          "options__3": {
+            "label": "Большой"
+          }
+        },
+        "hide_description": {
+          "label": "Скрыть описание на мобильных устройствах",
+          "info": "Чтобы сделать макет для мобильных устройств более компактным, вы можете скрыть описание"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Текст значка",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 100 x 100px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Текст со значками"
+      }
+    },
+    "video-banner": {
+      "name": "Видеобаннер",
+      "settings": {
+        "video_height": {
+          "label": "Высота видео",
+          "options__1": {
+            "label": "Адаптировать"
+          },
+          "options__2": {
+            "label": "Маленький"
+          },
+          "options__3": {
+            "label": "Средний"
+          },
+          "options__4": {
+            "label": "Большой"
+          }
+        }
+      },
+      "presets": {
+        "name": "Видеобаннер"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Баннер сравнения изображений",
+      "settings": {
+        "comparison_direction": {
+          "label": "Направление сравнения",
+          "options__1": {
+            "label": "Горизонтальное сравнение"
+          },
+          "options__2": {
+            "label": "Вертикальное сравнение"
+          }
+        },
+        "header_before": {
+          "content": "Настройки «До»"
+        },
+        "before_image": {
+          "label": "Изображение «До»"
+        },
+        "before_heading": {
+          "label": "Заголовок «До»"
+        },
+        "before_heading_color": {
+          "label": "Цвет заголовка «До»"
+        },
+        "header_after": {
+          "content": "Настройки «После»"
+        },
+        "after_image": {
+          "label": "Изображение «После»"
+        },
+        "after_heading": {
+          "label": "Заголовок «После»"
+        },
+        "after_heading_color": {
+          "label": "Цвет заголовка «После»"
+        }
+      },
+      "presets": {
+        "name": "Баннер сравнения изображений"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Баннер с точками интереса на изображении",
+      "settings": {
+        "enable_open_first": {
+          "label": "Открыть первую точку интереса по умолчанию"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Точка интереса",
+          "settings": {
+            "vertical_position": {
+              "label": "Вертикальное положение"
+            },
+            "horizontal_position": {
+              "label": "Горизонтальное положение"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Баннер с точками интереса на изображении"
+      }
+    },
+    "image-text-list": {
+      "name": "Список «Изображение-текст»",
+      "blocks": {
+        "image_text": {
+          "name": "Изображение-текст",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Список «Изображение-текст»"
+      }
+    },
+    "map-banner": {
+      "name": "Карта",
+      "settings": {
+        "map_image": {
+          "label": "Изображение карты",
+          "info": "Если код карты не добавлен, будет отображаться это изображение. Рекомендуется 1800 x 800px .jpg"
+        },
+        "map_iframe": {
+          "label": "Код для встраивания Google Maps",
+          "info": "Используйте формат <iframe></iframe>. Подробные инструкции см. в разделе [Как получить код для встраивания карты](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Карта"
+      }
+    },
+    "image-gallery": {
+      "name": "Галерея изображений",
+      "blocks": {
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "columns": {
+              "label": "Ширина"
+            },
+            "rows": {
+              "label": "Высота"
+            },
+            "header_title": {
+              "content": "Настройки заголовка"
+            },
+            "mobile_columns": {
+              "label": "Ширина"
+            },
+            "mobile_rows": {
+              "label": "Высота"
+            },
+            "image": {
+              "info": "Минимальный рекомендуемый размер единицы — 400 x 300px .jpg, [см. подробности](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Минимальный рекомендуемый размер единицы — 320 x 240px .jpg, [см. подробности](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Положение заголовка"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Галерея изображений"
+      }
+    },
+    "composite-display": {
+      "name": "Составной дисплей",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Ширина столбца",
+            "options__1": {
+              "label": "Маленький"
+            },
+            "options__2": {
+              "label": "Средний"
+            },
+            "options__3": {
+              "label": "Большой"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 640 x 480px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Видео"
+        },
+        "content": {
+          "name": "Контент"
+        },
+        "product": {
+          "name": "Продукт"
+        }
+      },
+      "presets": {
+        "name": "Составной дисплей"
+      }
+    },
+    "search-banner": {
+      "name": "Баннер поиска",
+      "presets": {
+        "name": "Баннер поиска"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Липкие карточки изображений",
+      "blocks": {
+        "image_card": {
+          "name": "Карточка изображения",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Липкие карточки изображений"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Масштабирование текста с помощью линзы",
+      "settings": {
+        "paragraph": {
+          "content": "Для повышения плавности работы на мобильных устройствах эффект масштабирования текста недоступен"
+        },
+        "heading": {
+          "info": "Не рекомендуется использовать длинный контент"
+        }
+      },
+      "presets": {
+        "name": "Масштабирование текста с помощью линзы"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Развертывание изображения при прокрутке",
+      "settings": {
+        "image_original_size": {
+          "label": "Исходный размер изображения",
+          "options__1": {
+            "label": "Маленький"
+          },
+          "options__2": {
+            "label": "Средний"
+          },
+          "options__3": {
+            "label": "Большой"
+          }
+        },
+        "heading": {
+          "label": "Заголовок"
+        },
+        "description": {
+          "label": "Описание"
+        }
+      },
+      "presets": {
+        "name": "Развертывание изображения при прокрутке"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Триггер конфетти",
+      "settings": {
+        "trigger_position": {
+          "label": "Позиция триггера",
+          "info": "Выберите место на странице, где должен срабатывать эффект конфетти.",
+          "options__1": {
+            "label": "Вверху страницы"
+          },
+          "options__2": {
+            "label": "В центре страницы"
+          },
+          "options__3": {
+            "label": "Внизу страницы"
+          }
+        },
+        "effect": {
+          "label": "Эффект",
+          "options__1": {
+            "label": "Пушка"
+          },
+          "options__2": {
+            "label": "Фейерверк"
+          },
+          "options__3": {
+            "label": "Праздник в кампусе"
+          },
+          "options__4": {
+            "label": "Падающие ленты"
+          }
+        },
+        "trigger_once": {
+          "label": "Срабатывать только один раз"
+        }
+      },
+      "presets": {
+        "name": "Триггер конфетти"
+      }
+    },
+    "multicolumn": {
+      "name": "Несколько столбцов",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Сохранять выравнивание кнопки",
+          "info": "Это повлияет на соотношение сторон изображения"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Столбец",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Несколько столбцов"
+      }
+    },
+    "collection-list": {
+      "name": "Список коллекций",
+      "settings": {
+        "background_alpha": {
+          "label": "Непрозрачность фона",
+          "info": "Не действует, если фон — градиент"
+        },
+        "enable_background_blur": {
+          "label": "Включить размытие фона"
+        },
+        "show_count": {
+          "label": "Показать количество товаров"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Коллекция",
+          "settings": {
+            "heading": {
+              "info": "Оставьте пустым, чтобы использовать название выбранной коллекции"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Список коллекций"
+      }
+    },
+    "featured-collection": {
+      "name": "Рекомендуемая коллекция",
+      "settings": {
+        "header_collection_image": {
+          "content": "Настройки изображения коллекции"
+        },
+        "show_collection_image": {
+          "label": "Показать изображение коллекции"
+        },
+        "collection_image_position": {
+          "label": "Положение изображения",
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "Справа"
+          }
+        },
+        "feature_image": {
+          "info": "По умолчанию используется изображение коллекции, рекомендуется 600 x 800px .jpg"
+        },
+        "feature_image_mobile": {
+          "info": "Рекомендуется 640 x 640px .jpg"
+        },
+        "collection_title": {
+          "info": "По умолчанию используется название коллекции"
+        },
+        "products_to_show": {
+          "label": "Количество отображаемых товаров"
+        }
+      },
+      "presets": {
+        "name": "Рекомендуемая коллекция"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Вкладки рекомендуемых коллекций",
+      "settings": {
+        "tab_style": {
+          "label": "Стиль вкладок",
+          "options__1": {
+            "label": "Таблетка"
+          },
+          "options__2": {
+            "label": "Подчеркивание"
+          },
+          "options__3": {
+            "label": "Затухание"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Коллекция",
+          "settings": {
+            "header_tab": {
+              "content": "Настройки вкладки"
+            },
+            "heading": {
+              "info": "Оставьте пустым, чтобы использовать название выбранной коллекции"
+            },
+            "header_collection": {
+              "content": "Настройки коллекции"
+            },
+            "products_to_show": {
+              "label": "Товаров для показа"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Вкладки рекомендуемых коллекций"
+      }
+    },
+    "featured-product": {
+      "name": "Рекомендуемый товар",
+      "presets": {
+        "name": "Рекомендуемый товар"
+      }
+    },
+    "featured-blog": {
+      "name": "Рекомендуемый блог",
+      "settings": {
+        "blog": {
+          "label": "Выберите блог"
+        },
+        "articles_to_show": {
+          "label": "Количество отображаемых статей"
+        },
+        "show_tags": {
+          "label": "Показать теги"
+        },
+        "show_date": {
+          "label": "Показать дату"
+        },
+        "show_author": {
+          "label": "Показать автора"
+        },
+        "show_excerpt": {
+          "label": "Показать отрывок"
+        }
+      },
+      "presets": {
+        "name": "Рекомендуемый блог"
+      }
+    },
+    "rich-text": {
+      "name": "Форматированный текст",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "По центру"
+          },
+          "options__3": {
+            "label": "Справа"
+          },
+          "label": "Положение контента на компьютере",
+          "info": "Положение автоматически оптимизируется для мобильных устройств."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "По центру"
+          },
+          "options__3": {
+            "label": "Справа"
+          },
+          "label": "Выравнивание контента"
+        },
+        "full_width": {
+          "label": "Сделать секцию во всю ширину"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Заголовок"
+        },
+        "heading": {
+          "name": "Заголовок"
+        },
+        "text": {
+          "name": "Текстовое содержимое"
+        },
+        "buttons": {
+          "name": "Кнопки"
+        },
+        "highlight_stats": {
+          "name": "Выделение статистики",
+          "settings": {
+            "header_stats_1": {
+              "content": "Статистика 1"
+            },
+            "stats": {
+              "label": "Значение статистики",
+              "info": "Оставьте пустым, чтобы скрыть"
+            },
+            "description": {
+              "label": "Описание статистики"
+            },
+            "header_stats_2": {
+              "content": "Статистика 2"
+            },
+            "header_stats_3": {
+              "content": "Статистика 3"
+            },
+            "header_stats_4": {
+              "content": "Статистика 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Форматированный текст"
+      }
+    },
+    "slideshow": {
+      "name": "Слайд-шоу",
+      "settings": {
+        "slide_height": {
+          "label": "Высота слайда",
+          "options__1": {
+            "label": "Адаптировать"
+          },
+          "options__2": {
+            "label": "Маленькая"
+          },
+          "options__3": {
+            "label": "Средняя"
+          },
+          "options__4": {
+            "label": "Большая"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Адаптировать к прозрачному заголовку",
+          "info": "Если прозрачный заголовок включен, адаптация к нему может добавить верхний отступ, чтобы предотвратить перекрытие контента."
+        },
+        "controller_color": {
+          "label": "Цвет контроллера",
+          "info": "Цвет для стрелок навигации и точек пагинации"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Слайд изображения"
+        },
+        "video_slide": {
+          "name": "Видеослайд"
+        }
+      },
+      "presets": {
+        "name": "Слайд-шоу"
+      }
+    },
+    "faq": {
+      "name": "Часто задаваемые вопросы",
+      "settings": {
+        "image": {
+          "info": "Рекомендуется 640 x 480px .jpg"
+        },
+        "open_first": {
+          "label": "Открыть первый элемент часто задаваемых вопросов"
+        },
+        "show_order_number": {
+          "label": "Отображать серийный номер"
+        },
+        "enable_structured_data": {
+          "label": "Включить структурированные данные",
+          "info": "На одной странице можно включить только один"
+        },
+        "button_link": {
+          "info": "Используйте tel:(000)1244567 для телефонных ссылок и mailto:support@example.com для ссылок электронной почты."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Название категории"
+        },
+        "faq_item": {
+          "name": "Элемент часто задаваемых вопросов",
+          "settings": {
+            "question": {
+              "label": "Вопрос"
+            },
+            "answer": {
+              "label": "Ответ"
+            },
+            "page": {
+              "label": "Содержимое страницы",
+              "info": "Отображаемое содержимое будет иметь приоритет"
+            },
+            "image": {
+              "info": "Рекомендуется 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Часто задаваемые вопросы"
+      }
+    },
+    "footer": {
+      "name": "Подвал",
+      "settings": {
+        "show_border_top": {
+          "label": "Показать верхнюю границу"
+        },
+        "heading_uppercase": {
+          "label": "Заголовок заглавными буквами"
+        },
+        "header_background": {
+          "content": "Настройки фона"
+        },
+        "background_image": {
+          "label": "Фоновое изображение"
+        },
+        "background_alpha": {
+          "label": "Непрозрачность фонового изображения"
+        },
+        "enable_background_fixed": {
+          "label": "Зафиксировать фоновое изображение"
+        },
+        "header_follow_on_shop": {
+          "content": "Подписаться в Shop",
+          "info": "Чтобы разрешить клиентам подписываться на ваш магазин в приложении Shop из вашего магазина, необходимо включить Shop Pay. [Узнать больше](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Показать подписку в Shop"
+        },
+        "header_trust_badge": {
+          "content": "Значок доверия Shopify"
+        },
+        "show_trust_badge": {
+          "label": "Показать значок доверия"
+        },
+        "header_localization": {
+          "content": "Выбор языка и страны",
+          "info": "Чтобы добавить язык, перейдите в [настройки языка.](/admin/settings/languages)"
+        },
+        "enable_localization_selector": {
+          "label": "Показать выбор языка и страны"
+        },
+        "header_payment": {
+          "content": "Способы оплаты"
+        },
+        "payment_enable": {
+          "label": "Показать значки способов оплаты"
+        },
+        "header_policy": {
+          "content": "Ссылки на политики",
+          "info": "Чтобы добавить политики магазина, перейдите в [настройки политик](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Показать ссылки на политики"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Меню",
+          "settings": {
+            "menu": {
+              "label": "Меню",
+              "info": "Отображаются только пункты меню верхнего уровня."
+            },
+            "padding_left": {
+              "label": "Отступ слева"
+            }
+          }
+        },
+        "social": {
+          "name": "Социальные сети",
+          "settings": {
+            "paragraph": {
+              "content": "Чтобы отобразить ваши учетные записи в социальных сетях, добавьте их ссылки в [Настройках темы](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Информация о бренде",
+          "settings": {
+            "email": {
+              "label": "Электронная почта"
+            },
+            "phone": {
+              "label": "Телефон"
+            },
+            "introduction": {
+              "label": "Представление бренда"
+            },
+            "apple_download_link": {
+              "label": "Ссылка для скачивания приложения Apple"
+            },
+            "android_download_link": {
+              "label": "Ссылка для скачивания приложения Android"
+            }
+          }
+        },
+        "text": {
+          "name": "Текст"
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 300 x 300px .jpg"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Новостная рассылка"
+        },
+        "rating": {
+          "name": "Рейтинг магазина",
+          "settings": {
+            "rating": {
+              "label": "Рейтинг",
+              "info": "Рейтинг из 5"
+            },
+            "total": {
+              "label": "Всего отзывов"
+            },
+            "link": {
+              "label": "Ссылка на страницу отзывов"
+            },
+            "star_color": {
+              "label": "Цвет звезды"
+            },
+            "bar_color": {
+              "label": "Цвет панели звезды"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Шапка",
+      "settings": {
+        "header_logo": {
+          "content": "Настройки логотипа"
+        },
+        "logo": {
+          "label": "Логотип"
+        },
+        "logo_width": {
+          "label": "Ширина логотипа"
+        },
+        "logo_position": {
+          "label": "Положение логотипа",
+          "info": "Выберите, где будет расположен логотип относительно меню",
+          "options__1": {
+            "label": "Логотип слева, меню слева"
+          },
+          "options__2": {
+            "label": "Логотип слева, меню по центру"
+          },
+          "options__3": {
+            "label": "Логотип слева, меню снизу"
+          },
+          "options__4": {
+            "label": "Логотип по центру, меню слева"
+          },
+          "options__5": {
+            "label": "Логотип по центру, меню снизу"
+          }
+        },
+        "header_menu": {
+          "content": "Настройки меню"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Меню первого уровня заглавными буквами"
+        },
+        "menu_type_desktop": {
+          "label": "Тип меню",
+          "info": "Выберите, как меню отображается на компьютере",
+          "options__1": {
+            "label": "Выпадающее меню"
+          },
+          "options__2": {
+            "label": "Боковая панель"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Разрешить открытие меню при наведении"
+        },
+        "sticky_header_type": {
+          "label": "Тип фиксированной шапки",
+          "options__1": {
+            "label": "Нет"
+          },
+          "options__2": {
+            "label": "При прокрутке вверх"
+          },
+          "options__3": {
+            "label": "Всегда"
+          },
+          "options__4": {
+            "label": "Уменьшить размер логотипа"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Настройки прозрачной шапки"
+        },
+        "paragraph_transparent_header": {
+          "content": "Прозрачная шапка эффективна только на главной странице"
+        },
+        "enable_transparent_header": {
+          "label": "Включить прозрачную шапку"
+        },
+        "transparent_foreground_color": {
+          "label": "Цвет текста"
+        },
+        "hide_transparent_border": {
+          "label": "Скрыть нижнюю линию"
+        },
+        "header_phone": {
+          "content": "Настройки контактного телефона"
+        },
+        "show_phone_on_desktop": {
+          "label": "Эффективно, когда меню находится внизу"
+        },
+        "header_account": {
+          "content": "Настройки учетной записи"
+        },
+        "login_method": {
+          "label": "Способ входа в систему",
+          "info": "Во всплывающем режиме используется компонент учетной записи Shopify и поддерживается вход в систему без пароля.",
+          "options": {
+            "page": "Ссылка на страницу учетной записи",
+            "popup": "Всплывающее окно (учетная запись Shopify)"
+          }
+        },
+        "account_menu": {
+          "label": "Меню учетной записи",
+          "info": "Отображается во всплывающем окне учетной записи. По умолчанию используется главное меню учетной записи клиента."
+        },
+        "header_others": {
+          "content": "Другие настройки"
+        },
+        "enable_localization_selector": {
+          "label": "Показать выбор языка и региона"
+        },
+        "show_localization_flag": {
+          "label": "Показать флаг текущего региона"
+        },
+        "logo_width_mobile": {
+          "label": "ширина логотипа"
+        },
+        "logo_position_mobile": {
+          "label": "Положение логотипа",
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "По центру"
+          },
+          "options__3": {
+            "label": "Справа"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Включить плавающую строку поиска",
+          "info": "Эффективно только на главной странице"
+        },
+        "phone": {
+          "label": "Номер телефона"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Привязать к главному меню",
+            "info": "Используйте эту настройку, чтобы указать, в какой позиции главного меню должно отображаться мегаменю. Нумерация начинается с 1, представляя порядок слева направо."
+          },
+          "heading": {
+            "label": "Заголовок"
+          },
+          "column": {
+            "label": "Ширина",
+            "options__1": {
+              "label": "1/5 колонки"
+            },
+            "options__2": {
+              "label": "2/5 колонки"
+            },
+            "options__3": {
+              "label": "3/5 колонки"
+            },
+            "options__4": {
+              "label": "4/5 колонки"
+            },
+            "options__5": {
+              "label": "5/5 колонки"
+            }
+          },
+          "paragraph_mega": {
+            "content": "Мегаменю будет отображаться только на компьютере, а мобильные меню и меню ящика будут автоматически настроены и оптимизированы."
+          }
+        },
+        "mega_image": {
+          "name": "Мегаменю — избранное изображение",
+          "settings": {
+            "header_image_title": {
+              "content": "Заголовок изображения"
+            },
+            "title": {
+              "label": "Текст заголовка"
+            },
+            "title_size": {
+              "label": "Размер заголовка",
+              "options__1": {
+                "label": "Маленький"
+              },
+              "options__2": {
+                "label": "Средний"
+              },
+              "options__3": {
+                "label": "Большой"
+              }
+            },
+            "title_position": {
+              "label": "Положение заголовка"
+            },
+            "image": {
+              "info": "Рекомендуется 600 x 600px .jpg"
+            },
+            "image_mobile": {
+              "info": "Рекомендуется 460 x 320px .jpg"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Мегаменю — избранное изображение (текст внизу)"
+        },
+        "mega_links": {
+          "name": "Мегаменю — пользовательское меню",
+          "settings": {
+            "heading": {
+              "info": "Оставьте пустым, чтобы использовать заголовок выбранного меню"
+            },
+            "image": {
+              "info": "Рекомендуется 320 x 200px .jpg"
+            },
+            "image_mobile": {
+              "info": "Рекомендуется 50 x 50px .jpg"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Мегаменю — список товаров",
+          "settings": {
+            "show_number": {
+              "label": "Показать количество товаров"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Мегаменю — список статей",
+          "settings": {
+            "show_number": {
+              "label": "Показать количество статей"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Пузырь",
+          "settings": {
+            "text": {
+              "label": "Текст пузыря"
+            },
+            "icon": {
+              "label": "Значок пузыря"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Баннер с изображением",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Адаптировать к прозрачному заголовку",
+          "info": "Включите это, чтобы добавить верхний отступ для прозрачных заголовков."
+        },
+        "show_text_box": {
+          "label": "Показать текстовое поле"
+        },
+        "text_box_opacity": {
+          "label": "Непрозрачность текстового поля"
+        },
+        "enabled_blur_effect": {
+          "label": "Включить эффект размытия фона",
+          "info": "Эффективно только при включенном отображении текстового поля"
+        },
+        "header_animation": {
+          "content": "Настройки анимации"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Заголовок"
+        },
+        "heading": {
+          "name": "Заголовок"
+        },
+        "description": {
+          "name": "Описание"
+        },
+        "button": {
+          "name": "Кнопка"
+        }
+      },
+      "presets": {
+        "name": "Баннер с изображением"
+      }
+    },
+    "image-with-text": {
+      "name": "Изображение с текстом",
+      "settings": {
+        "paragraph_image": {
+          "content": "Рекомендуется: используйте либо одно изображение 800 × 600px .jpg, либо два изображения 400 × 600px .jpg"
+        },
+        "image": {
+          "label": "Первое изображение"
+        },
+        "image_secondary": {
+          "label": "Вторичное изображение"
+        },
+        "image_first": {
+          "label": "Изображение отображается слева"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Заголовок"
+        },
+        "caption": {
+          "name": "Заголовок"
+        },
+        "text": {
+          "name": "Текст"
+        },
+        "button": {
+          "name": "Кнопки"
+        },
+        "social_list": {
+          "name": "Список социальных сетей"
+        }
+      },
+      "presets": {
+        "name": "Изображение с текстом"
+      }
+    },
+    "video-with-text": {
+      "name": "Видео с текстом",
+      "settings": {
+        "video_first": {
+          "label": "Отображать видео слева"
+        }
+      },
+      "presets": {
+        "name": "Видео с текстом"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Вкладки «Изображение-текст»",
+      "settings": {
+        "switch_type": {
+          "label": "Тип переключателя",
+          "options__1": {
+            "label": "Наведение"
+          },
+          "options__2": {
+            "label": "Нажатие"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Изображение-текст",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 900 x 600px .jpg"
+            },
+            "header_products": {
+              "content": "Сопутствующие товары"
+            },
+            "product_list": {
+              "info": "Вы можете добавить до 5 товаров."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Вкладки «Изображение-текст»"
+      }
+    },
+    "collage-with-text": {
+      "name": "Коллаж с текстом",
+      "setting": {
+        "angle_style": {
+          "label": "Стиль угла",
+          "options_1": {
+            "label": "Чистый"
+          },
+          "options_2": {
+            "label": "Разбросанный"
+          },
+          "options_3": {
+            "label": "Наклон влево"
+          },
+          "options_4": {
+            "label": "Наклон вправо"
+          }
+        },
+        "show_image_frame": {
+          "label": "Показать рамку изображения"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Изображение"
+        }
+      },
+      "presets": {
+        "name": "Коллаж с текстом"
+      }
+    },
+    "newsletter": {
+      "name": "Новостная рассылка",
+      "blocks": {
+        "email_form": {
+          "name": "Форма электронной почты"
+        },
+        "social_list": {
+          "name": "Список социальных сетей"
+        }
+      },
+      "presets": {
+        "name": "Новостная рассылка"
+      }
+    },
+    "related-products": {
+      "name": "Похожие товары",
+      "settings": {
+        "products_to_show": {
+          "label": "Максимальное количество отображаемых товаров"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Недавно просмотренные товары",
+      "presets": {
+        "name": "Недавно просмотренные товары"
+      }
+    },
+    "quote": {
+      "name": "Цитата",
+      "settings": {
+        "icon_color": {
+          "label": "Цвет значка"
+        },
+        "content": {
+          "label": "Содержание цитаты"
+        },
+        "author_name": {
+          "label": "Имя автора"
+        },
+        "author_role": {
+          "label": "Роль автора"
+        },
+        "author_image": {
+          "label": "Изображение автора",
+          "info": "Рекомендуется 50 x 50px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Цитата"
+      }
+    },
+    "team": {
+      "name": "Команда",
+      "blocks": {
+        "member": {
+          "name": "Участник",
+          "settings": {
+            "member_image": {
+              "label": "Изображение участника",
+              "info": "Рекомендуется 200 x 200px .jpg"
+            },
+            "member_name": {
+              "label": "Имя участника"
+            },
+            "member_role": {
+              "label": "Роль участника"
+            },
+            "header_social": {
+              "content": "Социальные профили"
+            },
+            "member_facebook": {
+              "label": "URL-адрес профиля Facebook"
+            },
+            "member_instagram": {
+              "label": "URL-адрес профиля Instagram"
+            },
+            "member_linkedin": {
+              "label": "URL-адрес профиля LinkedIn"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Команда"
+      }
+    },
+    "milestones": {
+      "name": "Этапы",
+      "settings": {
+        "spot_color": {
+          "label": "Цвет пятна"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Шаг",
+          "settings": {
+            "year": {
+              "label": "Год"
+            },
+            "content": {
+              "label": "Описание"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Этапы"
+      }
+    },
+    "highlight-features": {
+      "name": "Выделенные особенности",
+      "settings": {
+        "image": {
+          "info": "Рекомендуется 600 x 600px .jpg"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Выделение",
+          "settings": {
+            "vertical_position": {
+              "label": "Вертикальное положение"
+            },
+            "horizontal_position": {
+              "label": "Горизонтальное положение"
+            },
+            "position": {
+              "label": "Положение",
+              "options__1": {
+                "label": "Слева"
+              },
+              "options__2": {
+                "label": "Справа"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Выделенные особенности"
+      }
+    },
+    "steps": {
+      "name": "Шаги",
+      "blocks": {
+        "step": {
+          "name": "Шаг",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 200 x 200px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Шаги"
+      }
+    },
+    "media-wall": {
+      "name": "Медиа стена",
+      "blocks": {
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 480 x 640px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Видео"
+        }
+      },
+      "presets": {
+        "name": "Медиа стена"
+      }
+    },
+    "download-list": {
+      "name": "Список загрузок",
+      "blocks": {
+        "file": {
+          "name": "Файл",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 100 x 100px .jpg"
+            },
+            "name": {
+              "label": "Имя файла"
+            },
+            "link": {
+              "info": "Введите адрес ссылки на файл"
+            },
+            "size": {
+              "label": "Размер файла",
+              "info": "Единица измерения: МБ"
+            },
+            "update": {
+              "label": "Дата обновления",
+              "info": "Например, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Список загрузок"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Заголовок со встроенным изображением",
+      "presets": {
+        "name": "Заголовок со встроенным изображением"
+      }
+    },
+    "flexible-images": {
+      "name": "Гибкие изображения",
+      "blocks": {
+        "image": {
+          "name": "Изображение"
+        }
+      },
+      "presets": {
+        "name": "Гибкие изображения"
+      }
+    },
+    "reading-text": {
+      "name": "Текст для чтения",
+      "settings": {
+        "heading": {
+          "info": "Этот контент будет использоваться для анимации"
+        },
+        "header_animation": {
+          "content": "Настройки эффекта анимации"
+        },
+        "animation": {
+          "label": "Эффект анимации",
+          "options__1": {
+            "label": "Появление"
+          },
+          "options__2": {
+            "label": "Углубление"
+          },
+          "options__3": {
+            "label": "Изменение цвета"
+          },
+          "options__4": {
+            "label": "Вырез"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Настройки эффекта изменения цвета"
+        },
+        "color_before": {
+          "label": "Исходный цвет"
+        },
+        "color_after": {
+          "label": "Цвет эффекта"
+        }
+      },
+      "presets": {
+        "name": "Текст для чтения"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Магазин в ленте",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Включить плавающее окно"
+        },
+        "floating_window_position": {
+          "label": "Положение плавающего окна",
+          "options__1": {
+            "label": "Снизу слева"
+          },
+          "options__2": {
+            "label": "Снизу справа"
+          }
+        },
+        "header_social_info": {
+          "content": "Социальная информация"
+        },
+        "show_social_info": {
+          "label": "Показать социальную информацию"
+        },
+        "social_avatar": {
+          "label": "Социальный аватар"
+        },
+        "social_nickname": {
+          "label": "Никнейм"
+        },
+        "social_username": {
+          "label": "Имя пользователя"
+        },
+        "header_follow_button": {
+          "content": "Настройки кнопки «Подписаться»"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Лента",
+          "settings": {
+            "product": {
+              "info": "Эффективно, когда включено плавающее окно"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Магазин в ленте"
+      }
+    },
+    "main-product": {
+      "name": "Информация о продукте",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Доступность самовывоза"
+        },
+        "gift": {
+          "name": "Подарок",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Как добавить подарок"
+            },
+            "paragraph_how_to_add": {
+              "content": "Вы можете добавлять подарки к продуктам или вариантам продуктов. К каждому продукту или варианту можно добавить не более 6 подарков. Подарки необходимо добавлять через метаполя. Для получения более подробной информации, пожалуйста, обратитесь к [документации](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Верхняя разделительная линия"
+            },
+            "show_separator_line": {
+              "label": "Показать верхнюю разделительную линию"
+            },
+            "header_title_settings": {
+              "content": "Настройки заголовка"
+            },
+            "block_heading": {
+              "label": "Заголовок"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Обратный отсчет"
+        },
+        "payment-security": {
+          "name": "Оплата и безопасность",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Показать значок доверия Shopify"
+            },
+            "show_payment_icons": {
+              "label": "Показать значки способов оплаты"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Связанные категории",
+          "settings": {
+            "paragraph": {
+              "content": "Показать все категории, связанные с этим продуктом"
+            },
+            "max_to_show": {
+              "label": "Максимальное количество для отображения"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "paragraph": {
+              "content": "Продавцы могут отображать общие значки доверия или рекламные изображения, чтобы повысить доверие клиентов и выделить специальные предложения"
+            },
+            "image": {
+              "info": "Рекомендуется 600 x 300px .jpg"
+            }
+          }
+        },
+        "separator": {
+          "name": "Разделитель",
+          "settings": {
+            "margin_top": {
+              "label": "Верхний отступ"
+            },
+            "margin_bottom": {
+              "label": "Нижний отступ"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Пользовательская вкладка",
+          "settings": {
+            "tab_title": {
+              "label": "Заголовок вкладки"
+            },
+            "content": {
+              "label": "Пользовательский контент"
+            },
+            "page": {
+              "label": "Страница",
+              "info": "Имеет приоритет над описанием продукта"
+            },
+            "html": {
+              "label": "HTML-скрипт",
+              "info": "Имеет наивысший приоритет"
+            }
+          }
+        },
+        "text": {
+          "name": "Текст",
+          "settings": {
+            "text": {
+              "label": "Текстовое описание"
+            }
+          }
+        },
+        "title": {
+          "name": "Заголовок",
+          "settings": {
+            "size": {
+              "label": "Размер шрифта",
+              "options__1": {
+                "label": "Маленький"
+              },
+              "options__2": {
+                "label": "Средний"
+              },
+              "options__3": {
+                "label": "Большой"
+              }
+            },
+            "header_rating": {
+              "content": "Рейтинг продукта"
+            },
+            "show_rating": {
+              "label": "Показать рейтинг продукта"
+            },
+            "star_size": {
+              "label": "Размер звезды",
+              "options__1": {
+                "label": "Маленький"
+              },
+              "options__2": {
+                "label": "Средний"
+              },
+              "options__3": {
+                "label": "Большой"
+              }
+            },
+            "star_color": {
+              "label": "Цвет звезды"
+            },
+            "enable_rating_preview": {
+              "label": "Включить режим предварительного просмотра",
+              "info": "Отображение смоделированных данных рейтинга"
+            },
+            "show_total_count": {
+              "label": "Показать общее количество отзывов"
+            },
+            "rating_target": {
+              "label": "Целевой ID якоря",
+              "info": "Введите целевой ID якоря, например, #review-details"
+            },
+            "header_vendor": {
+              "content": "Производитель"
+            },
+            "show_vendor": {
+              "label": "Показать производителя"
+            }
+          }
+        },
+        "price": {
+          "name": "Цена",
+          "settings": {
+            "show_tax": {
+              "label": "Показать уведомление о налогах и доставке"
+            },
+            "show_sale_badge": {
+              "label": "Показать значок скидки/отсутствия на складе"
+            },
+            "sale_badge_type": {
+              "label": "Тип значка скидки",
+              "info": "Переопределяет глобальную настройку типа значка скидки",
+              "options__1": {
+                "label": "Сумма"
+              },
+              "options__2": {
+                "label": "Процент"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "Артикул"
+        },
+        "inventory": {
+          "name": "Уведомление о наличии",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Порог запасов",
+              "info": "Установите порог для запуска оповещения о низком уровне запасов"
+            },
+            "low_stock_alert": {
+              "label": "Оповещение о низком уровне запасов",
+              "info": "Используйте [stock] для отображения текущего количества запасов"
+            },
+            "full_stock_alert": {
+              "label": "Оповещение о полном запасе",
+              "info": "Используйте [stock] для отображения текущего количества запасов"
+            },
+            "show_percentage_bar": {
+              "label": "Показать полосу процентов"
+            },
+            "low_stock_bar_color": {
+              "label": "Цвет полосы низкого уровня запасов"
+            },
+            "full_stock_bar_color": {
+              "label": "Цвет полосы полного запаса"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Выбор варианта",
+          "settings": {
+            "header_default_picker": {
+              "content": "Базовый выбор"
+            },
+            "picker_type": {
+              "label": "Тип выбора",
+              "options__1": {
+                "label": "Выпадающий список"
+              },
+              "options__2": {
+                "label": "Кнопка"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Скрыть недоступные варианты"
+            },
+            "auto_dropdown": {
+              "label": "Автоматическое переключение стиля",
+              "info": "Автоматически переключается на выпадающий список, когда количество опций превышает указанный ниже порог, что делает страницу более аккуратной"
+            },
+            "dropdown_threshold": {
+              "label": "Порог выпадающего списка"
+            },
+            "header_swatch_picker": {
+              "content": "Выбор образца"
+            },
+            "enable_first_swatch_image": {
+              "label": "Отображать изображение варианта",
+              "info": "Показать изображение варианта для первого варианта образца"
+            },
+            "swatch_size": {
+              "label": "Размер выбора",
+              "options__1": {
+                "label": "Маленький"
+              },
+              "options__2": {
+                "label": "Средний"
+              },
+              "options__3": {
+                "label": "Большой"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Кнопки покупки",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Показать выбор количества"
+            },
+            "is_selector_standalone": {
+              "label": "Отображать выбор количества на отдельной строке",
+              "info": "Автоматически переносится, если экран узкий"
+            },
+            "show_dynamic_checkout": {
+              "label": "Показать динамическую кнопку оформления заказа",
+              "info": "Отображает кнопку оформления заказа рядом с кнопкой добавления в корзину"
+            },
+            "show_notify_form": {
+              "label": "Показать уведомление о поступлении в продажу",
+              "info": "Отображается, когда товара нет в наличии и он недоступен для предварительного заказа"
+            },
+            "show_mini_checkout": {
+              "label": "Показать мини-оформление заказа"
+            },
+            "mini_checkout_position": {
+              "label": "Позиция мини-оформления заказа",
+              "options__1": {
+                "label": "Вверху"
+              },
+              "options__2": {
+                "label": "Внизу"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Показать поле получателя подарочной карты",
+              "info": "Позволяет покупателю отправить подарочную карту непосредственно получателю"
+            }
+          }
+        },
+        "description": {
+          "name": "Описание товара",
+          "settings": {
+            "enable_brief": {
+              "label": "Показать краткое описание"
+            },
+            "limit": {
+              "label": "Ограничение количества символов для краткого описания"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Сворачиваемая вкладка",
+          "settings": {
+            "heading": {
+              "label": "Заголовок",
+              "info": "Заголовок сворачиваемой строки."
+            },
+            "show_product_description": {
+              "label": "Показать описание товара"
+            },
+            "show_in_box_products": {
+              "label": "Показать товары в коробке",
+              "info": "Пожалуйста, сначала добавьте товары в коробку. Подробности см. в разделе [Что в коробке](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Содержимое"
+            },
+            "page": {
+              "label": "Страница"
+            }
+          }
+        },
+        "popup": {
+          "name": "Всплывающее окно",
+          "settings": {
+            "link_label": {
+              "label": "Текст ссылки всплывающего окна"
+            },
+            "content": {
+              "label": "Содержимое"
+            },
+            "page": {
+              "label": "Страница"
+            },
+            "image": {
+              "info": "Рекомендуемый размер: 600 x 600px .jpg"
+            },
+            "bind_size_picker": {
+              "label": "Привязать выбор размера"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Список значков",
+          "settings": {
+            "header_icon_1": {
+              "content": "Значок 1"
+            },
+            "header_icon_2": {
+              "content": "Значок 2"
+            },
+            "header_icon_3": {
+              "content": "Значок 3"
+            },
+            "header_icon_4": {
+              "content": "Значок 4"
+            },
+            "header_icon_5": {
+              "content": "Значок 5"
+            },
+            "image": {
+              "info": "Рекомендуемый размер: 50 x 50px .jpg"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Значок с текстом"
+        },
+        "custom_attribute": {
+          "name": "Пользовательский атрибут",
+          "settings": {
+            "title": {
+              "label": "Название атрибута"
+            },
+            "value": {
+              "label": "Значение атрибута"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Товар в коробке",
+          "settings": {
+            "paragraph": {
+              "content": "Это необходимо разместить в сворачиваемой вкладке для отображения. Подробную справку по использованию см. в разделе [Товар в коробке](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Название товара"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Индикатор производительности",
+          "settings": {
+            "value": {
+              "label": "Значение индикатора"
+            },
+            "header_levels": {
+              "label": "Настройка уровней"
+            },
+            "label_low": {
+              "label": "Низкая метка"
+            },
+            "color_low": {
+              "label": "Низкий цвет"
+            },
+            "label_medium": {
+              "label": "Средняя метка"
+            },
+            "color_medium": {
+              "label": "Средний цвет"
+            },
+            "label_high": {
+              "label": "Высокая метка"
+            },
+            "color_high": {
+              "label": "Высокий цвет"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "Предполагаемая дата доставки",
+          "settings": {
+            "processing_time": {
+              "label": "Время обработки"
+            },
+            "time_variance": {
+              "label": "Временной разброс"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Родственный продукт",
+          "settings": {
+            "paragraph": {
+              "content": "Родственные продукты из одной серии можно связать для отображения. Подробные инструкции см. в разделе [Как создать родственные продукты](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Название опции",
+              "info": "Например, Красный, XXL"
+            },
+            "image": {
+              "info": "По умолчанию используется выбранное изображение продукта, рекомендуется 300 x 300px .jpg"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Дополнительные продукты",
+          "settings": {
+            "paragraph": {
+              "content": "Отображение продуктов, которые хорошо сочетаются с текущим продуктом."
+            },
+            "top_separator": {
+              "content": "Верхняя разделительная линия"
+            },
+            "show_separator_line": {
+              "label": "Показать верхнюю разделительную линию"
+            },
+            "header_title": {
+              "content": "Настройки заголовка"
+            },
+            "heading": {
+              "label": "Заголовок"
+            },
+            "display_settings": {
+              "content": "Настройки отображения"
+            },
+            "product_list_limit": {
+              "label": "Лимит списка продуктов"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Настройки медиа",
+          "info": "Настройте макет и внешний вид медиа."
+        },
+        "enable_sticky_media": {
+          "label": "Включить закрепление медиа на компьютере"
+        },
+        "media_layout": {
+          "label": "Макет медиа",
+          "options__1": {
+            "label": "Стопка"
+          },
+          "options__2": {
+            "label": "Карусель с миниатюрами внизу"
+          },
+          "options__3": {
+            "label": "Карусель с миниатюрами слева"
+          },
+          "options__4": {
+            "label": "Карусель с миниатюрами справа"
+          }
+        },
+        "media_size": {
+          "label": "Размер медиа",
+          "options__1": {
+            "label": "Маленький"
+          },
+          "options__2": {
+            "label": "Средний"
+          },
+          "options__3": {
+            "label": "Большой"
+          }
+        },
+        "media_position": {
+          "label": "Позиция медиа",
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "Справа"
+          }
+        },
+        "hide_variants": {
+          "label": "Скрыть другие изображения вариантов",
+          "info": "Используйте атрибут alt для группировки изображений по вариантам, что позволит отображать релевантные изображения для выбранного варианта и скрывать другие. Для получения более подробной информации, пожалуйста, обратитесь к [Странице продукта](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Включить автовоспроизведение видео"
+        },
+        "enable_video_looping": {
+          "label": "Включить зацикливание видео"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Скрыть миниатюры на мобильных устройствах",
+          "info": "Эффективно, когда макет медиа установлен в карусель."
+        },
+        "header_tabs": {
+          "content": "Настройки вкладок"
+        },
+        "show_description_tab": {
+          "label": "Показать вкладку описания продукта"
+        },
+        "show_description_icon": {
+          "label": "Показать значок описания"
+        },
+        "header_others": {
+          "content": "Другие настройки"
+        },
+        "enable_share": {
+          "label": "Включить общий доступ"
+        },
+        "show_category_metafields": {
+          "label": "Показать таблицу метаполей категории",
+          "info": "Вы можете обратиться к [Метаполям категории продукта](https://help.shopify.com/manual/custom-data/metafields/category-metafields) для получения инструкций о том, как добавить метаполя категории к продукту"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Запись в блоге",
+      "settings": {
+        "comments_per_page": {
+          "label": "Комментарии на странице",
+          "info": "Эффективно только при включенных комментариях"
+        },
+        "aside_position": {
+          "label": "Положение связанного контента",
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "Справа"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Похожие продукты",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Включить автоматическую рекомендацию",
+              "info": "Автоматически рекомендовать похожие продукты на основе тегов статьи"
+            },
+            "products": {
+              "info": "Настройки продукта ручной рекомендации"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Похожие статьи",
+          "settings": {
+            "paragraph_content": {
+              "content": "Похожие статьи будут отображать другие статьи с теми же тегами"
+            },
+            "limit": {
+              "label": "Количество отображаемых статей"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Реклама",
+          "settings": {
+            "image": {
+              "info": "Рекомендуется 480 x 300px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Записи в блоге",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Показать фильтр тегов"
+        },
+        "show_tag_count": {
+          "label": "Показать количество статей с тегом",
+          "info": "Включает неопубликованные статьи"
+        },
+        "header_featured": {
+          "content": "Настройки рекомендуемой статьи"
+        },
+        "badge_background_color": {
+          "label": "Цвет фона значка «Рекомендуемое»"
+        },
+        "badge_foreground_color": {
+          "label": "Цвет текста значка «Рекомендуемое»"
+        },
+        "featured_image_right": {
+          "label": "Рекомендуемое изображение справа"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Рекомендуемая статья"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Основная корзина"
+    },
+    "main-search": {
+      "name": "Результаты поиска",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Настройки карточки товара"
+        },
+        "paragraph_card_article": {
+          "content": "+ Настройки карточки статьи"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Подборка",
+      "settings": {
+        "show_collection_description": {
+          "label": "Показать описание подборки"
+        },
+        "background_image": {
+          "label": "Фоновое изображение"
+        },
+        "header_filter": {
+          "content": "Фильтрация и сортировка"
+        },
+        "enable_sorting": {
+          "label": "Включить сортировку"
+        },
+        "enable_filtering": {
+          "label": "Включить фильтрацию",
+          "info": "Настройте фильтры с помощью приложения «Поиск и обнаружение». [Подробнее](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Тип фильтра",
+          "options__1": {
+            "label": "Горизонтальный"
+          },
+          "options__2": {
+            "label": "Вертикальный"
+          },
+          "options__3": {
+            "label": "Выдвижная панель"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Настройки вертикального макета"
+        },
+        "enable_sticky_filter": {
+          "label": "Включить закрепленный фильтр"
+        },
+        "vertical_side": {
+          "label": "Положение фильтра",
+          "options__1": {
+            "label": "Слева"
+          },
+          "options__2": {
+            "label": "Справа"
+          },
+          "info": "Эффективно, когда для типа фильтра установлено значение «Вертикальный»."
+        },
+        "default_expand_facets": {
+          "label": "По умолчанию разворачивать параметры фильтра",
+          "info": "Применимо для вертикального макета фильтра",
+          "options__1": {
+            "label": "Нет"
+          },
+          "options__2": {
+            "label": "Развернуть первый"
+          },
+          "options__3": {
+            "label": "Развернуть все"
+          }
+        },
+        "header_side_menu": {
+          "content": "Боковое меню"
+        },
+        "paragraph_side_menu": {
+          "content": "Эффективно на компьютере и всегда отображается сбоку"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Реклама",
+          "settings": {
+            "paragraph": {
+              "content": "Реклама будет отображаться в конце сетки товаров, не более одной на странице, в порядке добавления"
+            },
+            "image": {
+              "info": "Рекомендуется 300 x 400 пикселей, .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Подкатегория",
+          "settings": {
+            "heading": {
+              "info": "Оставьте поле пустым, чтобы использовать название выбранной подборки"
+            },
+            "image": {
+              "info": "Рекомендуется 100 x 100 пикселей, .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Страница списка подборок",
+      "settings": {
+        "sort": {
+          "label": "Сортировать подборки по:",
+          "options__1": {
+            "label": "По алфавиту, от А до Я"
+          },
+          "options__2": {
+            "label": "По алфавиту, от Я до А"
+          },
+          "options__3": {
+            "label": "По дате, от новых к старым"
+          },
+          "options__4": {
+            "label": "По дате, от старых к новым"
+          },
+          "options__5": {
+            "label": "По количеству товаров, от большего к меньшему"
+          },
+          "options__6": {
+            "label": "По количеству товаров, от меньшего к большему"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Рекомендуемая подборка",
+          "settings": {
+            "paragraph": "Рекомендуемые категории нельзя разбить на страницы"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Страница"
+    },
+    "main-password": {
+      "name": "Основной пароль"
+    },
+    "main-login": {
+      "name": "Вход",
+      "settings": {
+        "shop_login_button": {
+          "label": "Включить вход с помощью Shop"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Заказ"
+    },
+    "main-account": {
+      "name": "Аккаунт"
+    },
+    "main-activate-account": {
+      "name": "Активация аккаунта"
+    },
+    "main-addresses": {
+      "name": "Адреса"
+    },
+    "main-register": {
+      "name": "Регистрация"
+    },
+    "main-reset-password": {
+      "name": "Сброс пароля"
+    }
+  }
+}

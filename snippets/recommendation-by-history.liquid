@@ -1,0 +1,109 @@
+{% doc %}
+  Renders recommended products based on the user's browsing history.
+
+  @param {string} section_id - Parent section ID (for unique element IDs)
+  @param {string} intent - Recommendation intent: "related" or "complementary"
+  @param {string} title - Card heading text
+  @param {boolean} show_quick_add - Whether to show the quick add button
+  @param {number} number - Max number of products to display
+  @param {object} [recommendations] - Injected by the Product Recommendations API at render time
+
+  @example
+  {% render 'recommendation-by-history', section_id: section.id, title: 'You may also like', intent: 'related' %}
+{% enddoc %}
+
+<recommendation-by-history
+  id="Recommendation-By-History-{{ section_id }}"
+  class="featured-card d-block overflow-hidden hide"
+  aria-hidden="true"
+  data-section="{{ section_id }}"
+  data-url="{{ routes.product_recommendations_url }}?section_id={{ section_id }}&limit={{ number | default: 5 }}&intent={{ intent | default: 'complementary' }}"
+>
+  {%- if recommendations.performed and recommendations.products_count > 0 -%}
+    <slider-component
+      class="recommendation-main slider"
+      data-slide-desktop
+      data-slide-mobile
+      data-draggable
+      data-slide-smooth
+    >
+      <div class="featured-header">
+        {%- if title != blank -%}
+          <b class="featured-title">{{ title }}</b>
+        {%- endif -%}
+        <div class="button-group ms-auto{% unless recommendations.products_count > 1 and recommendations.products != blank %} visibility-hidden{% endunless %}">
+          <button
+            type="button"
+            class="nav-button nav-button--prev button button--icon button--small button--ethereal focus-inset"
+            name="previous"
+            aria-label="{{ 'general.slider.previous_slide' | t }}"
+            aria-controls="Slider-{{ section_id }}"
+          >
+            {% render 'icon-sets', icon: 'caret-left' %}
+          </button>
+          <button
+            type="button"
+            class="nav-button nav-button--next button button--icon button--small button--ethereal focus-inset"
+            name="next"
+            aria-label="{{ 'general.slider.next_slide' | t }}"
+            aria-controls="Slider-{{ section_id }}"
+          >
+            {% render 'icon-sets', icon: 'caret-right' %}
+          </button>
+        </div>
+      </div>
+      <div class="slider-container">
+        <ul id="Slider-{{ section_id }}" class="slider-wrapper">
+          {%- for item in recommendations.products -%}
+            <li id="Slide-{{ section_id }}-{{ forloop.index }}" class="slider-slide focus-inset" tabindex="0">
+              {% render 'card-product',
+                card_product: item,
+                image_width: '200px',
+                image_width_mobile: '200px',
+                show_horizontal: true,
+                show_quick_add: show_quick_add
+              %}
+            </li>
+          {%- endfor -%}
+        </ul>
+      </div>
+    </slider-component>
+  {%- endif -%}
+
+  <template id="Placeholder-Template-{{ section_id }}">
+    <div class="featured-header">
+      {%- if title != blank -%}
+        <b class="featured-title">{{ title }}</b>
+      {%- endif -%}
+      <div class="button-group ms-auto visibility-hidden">
+        <button
+          type="button"
+          class="nav-button nav-button--prev button button--icon button--small button--ethereal focus-inset"
+          name="previous"
+          aria-label="{{ 'general.slider.previous_slide' | t }}"
+          aria-controls="Slider-{{ section_id }}"
+        >
+          {% render 'icon-sets', icon: 'caret-left' %}
+        </button>
+        <button
+          type="button"
+          class="nav-button nav-button--next button button--icon button--small button--ethereal focus-inset"
+          name="next"
+          aria-label="{{ 'general.slider.next_slide' | t }}"
+          aria-controls="Slider-{{ section_id }}"
+        >
+          {% render 'icon-sets', icon: 'caret-right' %}
+        </button>
+      </div>
+    </div>
+    <div class="loading-placeholder">
+      <ul class="list-unstyled">
+        <li>
+          {% render 'card-placeholder', show_horizontal: true %}
+        </li>
+      </ul>
+    </div>
+  </template>
+</recommendation-by-history>
+
+<script src="{{ 'recommendation-by-history.js' | asset_url }}" defer="defer"></script>

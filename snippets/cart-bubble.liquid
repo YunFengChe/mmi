@@ -1,0 +1,44 @@
+{% doc %}
+  Renders the cart icon bubble with item count or total amount.
+
+  - "cart" and "bag" styles display an icon with item count.
+  - "frame" and "text" styles display the cart total amount.
+
+  @param {string} style - The bubble display style: "cart", "bag", "frame", or "text"
+
+  @example
+  {% render 'cart-bubble', style: 'frame' %}
+{% enddoc %}
+<span class="cart-count-bubble bubble-style--{{ style }}">
+    {%- if style == 'cart' or style == 'bag' -%}
+        {% liquid
+            assign cart_count = cart.item_count
+            if cart_count >= 100
+                   assign cart_count = '99+'
+            endif
+        %}
+
+        {%- if style == 'cart' -%}
+            {% render 'icon-sets', icon: 'bubble-cart' %}
+        {%- else -%}
+            {% render 'icon-sets', icon: 'bag' %}
+        {%- endif -%}
+
+        <span aria-hidden="true">{{ cart.item_count }}</span>
+        <span class="visually-hidden">{{ 'sections.header.cart_count' | t: count: cart_count }}</span>
+    {%- else -%}
+        {% liquid
+            if cart == empty
+                assign cart_amount = 0 | money
+            elsif cart.total_price < 99999
+                assign cart_amount = cart.total_price | money
+            else
+                assign cart_amount = 99999 | money | append: "+"
+            endif
+
+            assign cart_amount_without_html = cart_amount | strip_html
+        %}
+        <span aria-hidden="true">{{ cart_amount }}</span>
+        <span class="visually-hidden">{{ 'sections.header.cart_amount' | t: amount: cart_amount_without_html }}</span>
+    {%- endif -%}
+</span>

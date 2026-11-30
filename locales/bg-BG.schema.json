@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Оформление",
+      "settings": {
+        "enable_rtl": {
+          "label": "Активиране на RTL",
+          "info": "Превключете посоката на оформлението от дясно на ляво за езици като арабски или иврит."
+        },
+        "rtl_languages": {
+          "label": "Езици, поддържащи RTL",
+          "info": "Въведете [ISO кодове на езици](https://www.loc.gov/standards/iso639-2/php/code_list.php), разделени със запетаи. Оставете празно, за да приложите към всички езици."
+        },
+        "page_width": {
+          "label": "Ширина на страницата"
+        },
+        "enable_page_full_width": {
+          "label": "Активиране на пълна ширина на страницата",
+          "info": "Когато е активирана пълната ширина, настройките за ширина на страницата вече няма да се прилагат"
+        },
+        "header_style": {
+          "content": "Стилизиране"
+        },
+        "small_corner_radius": {
+          "label": "Малък радиус на ъглите",
+          "info": "Регулира радиуса на ъглите за елементи с малки заоблени ъгли, без да засяга напълно кръглите елементи.",
+          "options__1": {
+            "label": "Малък"
+          },
+          "options__2": {
+            "label": "Среден"
+          },
+          "options__3": {
+            "label": "Голям"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Цветове",
+      "settings": {
+        "header_background": {
+          "content": "Фон"
+        },
+        "background": {
+          "label": "Цвят на фона"
+        },
+        "background_gradient": {
+          "label": "Цвят на градиентния фон",
+          "info": "Задайте градиентен цвят на фона за по-динамични визуализации."
+        },
+        "header_text": {
+          "content": "Текст"
+        },
+        "text": {
+          "label": "Цвят на текста"
+        },
+        "sale_price": {
+          "label": "Цвят на продажната цена"
+        },
+        "header_button": {
+          "content": "Бутон"
+        },
+        "button": {
+          "label": "Основен цвят на фона на бутона"
+        },
+        "button_label": {
+          "label": "Основен цвят на етикета на бутона"
+        },
+        "secondary_button_label": {
+          "label": "Вторичен цвят на рамката и текста на бутона"
+        },
+        "header_page_scheme": {
+          "content": "Цветова схема на страницата"
+        },
+        "paragraph_page_scheme": {
+          "content": "Конфигуриране на глобалната цветова схема на уеб страниците"
+        },
+        "header_other_colors": {
+          "content": "Други цветови дефиниции"
+        },
+        "color_success": {
+          "label": "Цвят за успех",
+          "info": "Показва успешна операция или нормален статус"
+        },
+        "color_error": {
+          "label": "Цвят за грешка",
+          "info": "Показва неуспешна операция или съобщение за грешка"
+        },
+        "color_warning": {
+          "label": "Цвят за предупреждение",
+          "info": "Предупреждава потребителя за нещо, което изисква внимание или действие"
+        }
+      }
+    },
+    "typography": {
+      "name": "Типография",
+      "settings": {
+        "font_spacing": {
+          "label": "Разстояние между буквите на шрифта",
+          "options__1": {
+            "label": "Сбито"
+          },
+          "options__2": {
+            "label": "Стандартно"
+          },
+          "options__3": {
+            "label": "Разредено"
+          },
+          "options__4": {
+            "label": "Широко"
+          }
+        },
+        "header_heading": {
+          "content": "Шрифт на заглавието"
+        },
+        "type_header_font": {
+          "label": "Шрифт",
+          "info": "Изборът на различен шрифт може да повлияе на скоростта на вашия магазин. [Научете повече за системните шрифтове.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Шрифт на текста"
+        },
+        "type_body_font": {
+          "label": "Шрифт",
+          "info": "Изборът на различен шрифт може да повлияе на скоростта на вашия магазин. [Научете повече за системните шрифтове.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Декоративен шрифт"
+        },
+        "type_decorative_font": {
+          "label": "Шрифт",
+          "info": "Художествените шрифтове е най-добре да бъдат избирани в скрипт или нетрадиционни стилове, за да се подобри креативността и уникалността в дизайна."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Навигационна верига",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Активиране на навигационната верига"
+        }
+      }
+    },
+    "animations": {
+      "name": "Анимации",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Разкриване на секции при превъртане"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Активиране на отложено зареждане на изображения"
+        },
+        "lazy_loading_animation": {
+          "label": "Анимация за отложено зареждане",
+          "options__1": {
+            "label": "Пиксел"
+          },
+          "options__2": {
+            "label": "Дишане"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Заглавие на секцията",
+      "settings": {
+        "section_alignment": {
+          "label": "Подравняване на съдържанието"
+        },
+        "section_title_size": {
+          "label": "Размер на заглавието",
+          "options__1": {
+            "label": "Малък"
+          },
+          "options__2": {
+            "label": "Среден"
+          },
+          "options__3": {
+            "label": "Голям"
+          },
+          "options__4": {
+            "label": "Супер голям"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Заглавие с главни букви"
+        },
+        "section_title_decorative": {
+          "label": "Декоративно заглавие"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Показване на долна линия"
+        },
+        "section_button_arrow": {
+          "label": "Бутонът показва стрелка"
+        }
+      }
+    },
+    "cards": {
+      "name": "Карти на продукти",
+      "settings": {
+        "header_media": {
+          "content": "Настройки на изображението на продукта"
+        },
+        "card_media_padding": {
+          "label": "Подложка на изображението",
+          "info": "Подходящо за карти на продукти, показващи съдържание с обвиване"
+        },
+        "card_media_background_alpha": {
+          "label": "Непрозрачност на фона",
+          "info": "Задайте нивото на непрозрачност за фона на прозрачни изображения"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Задръжте, за да покажете второто изображение"
+        },
+        "card_hover_effect": {
+          "label": "Анимация на прехода на изображението",
+          "options__1": {
+            "label": "Избледняване"
+          },
+          "options__2": {
+            "label": "Избутване"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Показване на доставчик"
+        },
+        "card_truncate_title": {
+          "label": "Ограничаване на дължината на заглавието"
+        },
+        "card_enable_quick_add": {
+          "label": "Активиране на бутона за бързо добавяне"
+        },
+        "card_quick_add_icon": {
+          "label": "Икона за бързо добавяне",
+          "options__1": {
+            "label": "Око"
+          },
+          "options__2": {
+            "label": "Чанта"
+          },
+          "options__3": {
+            "label": "Количка"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Настройки за мостри на цветове/изображения"
+        },
+        "card_enable_color_swatch": {
+          "label": "Активиране на мостра на цвят/изображение"
+        },
+        "card_color_swatch_type": {
+          "label": "Тип визуализация на мострата",
+          "options__1": {
+            "label": "Изображение на вариант"
+          },
+          "options__2": {
+            "label": "Цвят"
+          }
+        },
+        "header_card_rating": {
+          "content": "Настройки за оценка на продукта"
+        },
+        "card_show_rating": {
+          "label": "Показване на оценка на продукта"
+        },
+        "card_star_size": {
+          "label": "Размер на звездата",
+          "options": {
+            "small": "Малък",
+            "medium": "Среден",
+            "large": "Голям"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Показване на резултат"
+        },
+        "enable_rating_preview": {
+          "label": "Активиране на режим на предварителен преглед",
+          "info": "Показване на симулирани данни за оценка"
+        }
+      }
+    },
+    "badge": {
+      "name": "Значки",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Настройки за значка за разпродажба"
+        },
+        "enable_sale_badge": {
+          "label": "Активиране на значка за разпродажба"
+        },
+        "sale_badge_type": {
+          "label": "Тип значка за разпродажба",
+          "options__1": {
+            "label": "Текст"
+          },
+          "options__2": {
+            "label": "Сума"
+          },
+          "options__3": {
+            "label": "Процент"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Настройки за значка за подарък"
+        },
+        "enable_gift_badge": {
+          "label": "Активиране на значка за подарък"
+        },
+        "header_new_badge": {
+          "content": "Настройки за нова значка"
+        },
+        "enable_new_badge": {
+          "label": "Активиране на нова значка"
+        },
+        "new_label_basis": {
+          "label": "Основа на нов етикет",
+          "options__1": {
+            "label": "Дни на публикуване"
+          },
+          "options__2": {
+            "label": "Етикет"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Етикет за нова значка",
+          "info": "Ефективно, когато основата на новия етикет е зададена на „Етикет“"
+        },
+        "new_product_days": {
+          "label": "Дни за нов продукт",
+          "info": "Задайте броя на дните, след които даден продукт се счита за нов. Ефективно, когато основата на новия етикет е зададена на „Дни на публикуване“. Продуктите, публикувани в рамките на този период от време, ще бъдат маркирани като „Нови“",
+          "options__1": {
+            "label": "7 дни"
+          },
+          "options__2": {
+            "label": "14 дни"
+          },
+          "options__3": {
+            "label": "30 дни"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Настройки за значка за предварителна поръчка"
+        },
+        "enable_preorder_badge": {
+          "label": "Активиране на значка за предварителна поръчка",
+          "info": "Когато значката за предварителна поръчка е активирана, страницата на продукта също ще показва бутона за предварителна поръчка (ако продуктът отговаря на условията за предварителна поръчка)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Настройки за значка за лимитирано издание"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Активиране на значка за лимитирано издание"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Етикет за продукт с лимитирано издание",
+          "info": "Посочете етикета на продукта, за да покажете значката за лимитирано издание"
+        },
+        "header_custom_badge": {
+          "content": "Персонализирани настройки на значката"
+        },
+        "paragraph_custom_badge": {
+          "content": "Добавете етикети към продуктите във формат _badge_name"
+        },
+        "enable_custom_badge": {
+          "label": "Активиране на персонализирана значка"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Социални медии",
+      "settings": {
+        "header_share": {
+          "content": "Настройки за споделяне в социалните мрежи"
+        },
+        "enable_share_facebook": {
+          "label": "Активиране на споделяне във Facebook"
+        },
+        "enable_share_twitter": {
+          "label": "Активиране на споделяне в Twitter"
+        },
+        "enable_share_pinterest": {
+          "label": "Активиране на споделяне в Pinterest"
+        },
+        "enable_share_linkedin": {
+          "label": "Активиране на споделяне в Linkedin"
+        },
+        "header_socials": {
+          "content": "Моите социални акаунти"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Поведение при търсене",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Активиране на предложения за търсене"
+        },
+        "search_popular_keywords": {
+          "label": "Популярни ключови думи за търсене",
+          "info": "Разделете няколко ключови думи със запетая"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Формат на валутата",
+      "settings": {
+        "content": "Валутни кодове",
+        "paragraph": "Цените в количката и при плащане винаги показват валутни кодове. Пример: $1.00 USD.",
+        "currency_code_enabled": {
+          "label": "Показване на валутни кодове"
+        }
+      }
+    },
+    "cart": {
+      "name": "Настройки на количката",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Стил на балончето",
+          "options__1": {
+            "label": "Количка"
+          },
+          "options__2": {
+            "label": "Рамка"
+          },
+          "options__3": {
+            "label": "Текст"
+          },
+          "options__4": {
+            "label": "Чанта"
+          }
+        },
+        "cart_type": {
+          "label": "Тип количка",
+          "drawer": {
+            "label": "Чекмедже"
+          },
+          "page": {
+            "label": "Страница"
+          }
+        },
+        "show_vendor": {
+          "label": "Показване на доставчик"
+        },
+        "show_cart_note": {
+          "label": "Активиране на бележка към количката"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Продукт за опаковане на подаръци",
+          "info": "Добавете продукт, за да предоставите опция за опаковане на подаръци на страницата на количката"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Показване на прогнозна доставка"
+        },
+        "enable_cart_apply_code": {
+          "label": "Активиране на прилагане на код за отстъпка"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Индикатор за безплатна доставка"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Активиране на индикатор за безплатна доставка"
+        },
+        "paragraph_no_free": {
+          "content": "+ Безплатната доставка не е достигната"
+        },
+        "paragraph_free": {
+          "content": "+ Безплатната доставка е достигната"
+        },
+        "shipping_text_color": {
+          "label": "Цвят на текста на лентата"
+        },
+        "shipping_bar_color": {
+          "label": "Цвят на фона на лентата"
+        },
+        "free_shipping_threshold": {
+          "label": "Праг за безплатна доставка",
+          "info": "Въведете цяло число в основната валута на магазина; автоматично се конвертира за други валути."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Активиране на ефект на конфети",
+          "info": "Ефектът на конфети ще се задейства, когато количката достигне сумата за безплатна доставка"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Изображение на Favicon",
+          "info": "Ще бъде намалено до 32 x 32px"
+        }
+      }
+    },
+    "others": {
+      "name": "Други",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Активиране на ефект на мигане на заглавието",
+          "info": "Превключете заглавието на раздела на браузъра, когато страницата е неактивна, за да привлечете внимание"
+        },
+        "enable_festival_effect": {
+          "label": "Активиране на фестивален ефект"
+        },
+        "festival": {
+          "label": "Фестивал",
+          "options__1": {
+            "label": "Коледа"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Активиране на наслагване на заглавката"
+        },
+        "header_overlay_position": {
+          "label": "Позиция на наслагването на заглавката",
+          "options__1": {
+            "label": "Отгоре"
+          },
+          "options__2": {
+            "label": "Отдолу"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Активиране на наслагване на логото"
+        },
+        "enable_christmas_snow": {
+          "label": "Активиране на коледен сняг"
+        },
+        "christmas_snow_duration": {
+          "label": "Продължителност на снега"
+        },
+        "enable_footer_overlay": {
+          "label": "Активиране на наслагване на долния колонтитул"
+        },
+        "cursor_style": {
+          "label": "Стил на курсора",
+          "options__1": {
+            "label": "По подразбиране"
+          },
+          "options__2": {
+            "label": "Коледен чорап"
+          },
+          "options__3": {
+            "label": "Шапка на Дядо Коледа"
+          },
+          "options__4": {
+            "label": "Снежинка"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Показване на продукта",
+        "media-layout": "Медия и оформление",
+        "content-info": "Съдържание и информация",
+        "forms-interaction": "Формуляри и взаимодействие",
+        "navigation-search": "Навигация и търсене",
+        "functional-widgets": "Функционални приспособления",
+        "team-social-proof": "Екип и социално доказателство",
+        "custom-advanced": "Персонализирани и разширени"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Активиране на пълна ширина"
+        },
+        "grid": {
+          "header_content": "Настройки на мрежата",
+          "paragraph_content": "+ Настройки на мрежата",
+          "label": "Мрежа"
+        },
+        "list": {
+          "header_content": "Настройки на списъка",
+          "paragraph_content": "+ Настройки на списъка",
+          "label": "Списък"
+        },
+        "slider": {
+          "header_content": "Настройки на слайдера",
+          "paragraph_content": "+ Настройки на слайдера",
+          "label": "Слайдер"
+        },
+        "scroll": {
+          "header_content": "Настройки за превъртане",
+          "paragraph_content": "+ Настройки за превъртане",
+          "label": "Превъртане"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Ефективно на настолен компютър"
+        },
+        "show": {
+          "label": "Показване на настолен компютър"
+        }
+      },
+      "mobile": {
+        "header_content": "Настройки за мобилни устройства",
+        "hide": {
+          "label": "Скриване на мобилни устройства"
+        },
+        "show": {
+          "label": "Показване на мобилни устройства"
+        },
+        "effect": {
+          "info": "Ефективно на мобилни устройства"
+        },
+        "disable_animation_effect": {
+          "label": "Деактивиране на анимацията на мобилни устройства"
+        }
+      },
+      "animation": {
+        "content": "Анимации",
+        "image_behavior": {
+          "label": "Поведение на изображението",
+          "options__1": {
+            "label": "Няма"
+          },
+          "options__2": {
+            "label": "Околно движение"
+          },
+          "options__3": {
+            "label": "Фиксирана позиция на фона"
+          },
+          "options__4": {
+            "label": "Увеличаване при превъртане"
+          },
+          "options__5": {
+            "label": "Паралаксно превъртане"
+          },
+          "info": "Ефектите на увеличение и паралакс са деактивирани на мобилни устройства, за да се подобри производителността."
+        }
+      },
+      "padding": {
+        "header_content": "Отстъп на секцията",
+        "padding_top": {
+          "label": "Горна отстъп"
+        },
+        "padding_bottom": {
+          "label": "Долна отстъп"
+        }
+      },
+      "margin": {
+        "header_content": "Марж на секцията",
+        "margin_top": {
+          "label": "Горен марж"
+        },
+        "margin_bottom": {
+          "label": "Долен марж"
+        }
+      },
+      "spacing": "Разстояние",
+      "colors": {
+        "header_content": "Цветови настройки",
+        "scheme": {
+          "label": "Цветова схема"
+        },
+        "foreground": {
+          "label": "Цвят на преден план"
+        },
+        "background": {
+          "label": "Цвят на фона"
+        },
+        "enable_custom_color": {
+          "label": "Активиране на персонализиран цвят"
+        },
+        "custom_color": {
+          "label": "Персонализиран цвят"
+        }
+      },
+      "position": {
+        "label": "Позиция",
+        "options__1": {
+          "label": "Горе вляво"
+        },
+        "options__2": {
+          "label": "Горе в центъра"
+        },
+        "options__3": {
+          "label": "Горе вдясно"
+        },
+        "options__4": {
+          "label": "В средата вляво"
+        },
+        "options__5": {
+          "label": "В средата в центъра"
+        },
+        "options__6": {
+          "label": "Средно дясно"
+        },
+        "options__7": {
+          "label": "Долу вляво"
+        },
+        "options__8": {
+          "label": "Долу в центъра"
+        },
+        "options__9": {
+          "label": "Долу вдясно"
+        }
+      },
+      "text-alignment": {
+        "label": "Подравняване на съдържанието"
+      },
+      "text-content": {
+        "header_content": "Заглавие и описание",
+        "caption": {
+          "label": "Надпис"
+        },
+        "heading": {
+          "label": "Заглавие",
+          "decorative": {
+            "label": "Декоративно заглавие"
+          },
+          "hollow": {
+            "label": "Кух шрифт"
+          },
+          "size": {
+            "label": "Размер на заглавието",
+            "options__1": {
+              "label": "Малък"
+            },
+            "options__2": {
+              "label": "Среден"
+            },
+            "options__3": {
+              "label": "Голям"
+            },
+            "options__4": {
+              "label": "Изключително голям"
+            }
+          },
+          "uppercase": {
+            "label": "Заглавие с главни букви"
+          },
+          "color": {
+            "label": "Цвят на заглавието"
+          }
+        },
+        "description": {
+          "label": "Описание"
+        },
+        "effect": {
+          "label": "Текстов ефект",
+          "options__1": {
+            "label": "Няма"
+          },
+          "options__2": {
+            "label": "Сянка"
+          },
+          "options__3": {
+            "label": "Фон"
+          }
+        },
+        "limit_description_height": {
+          "label": "Ограничете височината на описанието"
+        }
+      },
+      "content": {
+        "header_content": "Настройки на съдържанието",
+        "content_width": {
+          "label": "Ширина на съдържанието",
+          "options__1": {
+            "label": "Тясна"
+          },
+          "options__2": {
+            "label": "Нормална"
+          },
+          "options__3": {
+            "label": "Широка"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Настройки на картата",
+        "card_size": {
+          "label": "Размер на картата",
+          "options_1": {
+            "label": "Малък"
+          },
+          "options_2": {
+            "label": "Среден"
+          },
+          "options_3": {
+            "label": "Голям"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Показване на обвивката на картата"
+        },
+        "card_wrapper_scheme": {
+          "label": "Цветова схема на обвивката"
+        }
+      },
+      "columns": {
+        "label": "Брой колони",
+        "options__1": {
+          "label": "1 колона"
+        },
+        "options__2": {
+          "label": "2 колони"
+        },
+        "options__3": {
+          "label": "3 колони"
+        },
+        "options__4": {
+          "label": "4 колони"
+        }
+      },
+      "banner": {
+        "header_content": "Настройки на банера",
+        "top_content": "Настройки на горния банер",
+        "height": {
+          "label": "Височина на банера",
+          "options__1": {
+            "label": "Малък",
+            "info": "Препоръчва се 1800 x 600px .jpg"
+          },
+          "options__2": {
+            "label": "Среден",
+            "info": "Препоръчва се 1800 x 800px .jpg"
+          },
+          "options__3": {
+            "label": "Голям",
+            "info": "Препоръчва се 1800 x 1000px .jpg"
+          },
+          "options__4": {
+            "label": "Адаптиране"
+          },
+          "options__5": {
+            "label": "Тясна",
+            "info": "Препоръчва се 1800 x 300px .jpg"
+          }
+        },
+        "height_mobile": {
+          "info": "Препоръчва се 640 x 960px .jpg"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Показване на навигацията"
+        }
+      },
+      "icon": {
+        "label": "Икона",
+        "groups": {
+          "shop": "Магазин",
+          "shipping": "Доставка",
+          "order": "Поръчка",
+          "communication": "Комуникация",
+          "tech": "Технологии",
+          "food_drink": "Храна и напитки",
+          "clothing": "Облекло",
+          "sports": "Спорт",
+          "others": "Други"
+        },
+        "options__1": {
+          "label": "Няма"
+        },
+        "options__2": {
+          "label": "Количка"
+        },
+        "options__3": {
+          "label": "Желание"
+        },
+        "options__4": {
+          "label": "Разпродажба"
+        },
+        "options__5": {
+          "label": "Ново"
+        },
+        "options__6": {
+          "label": "Горещо"
+        },
+        "options__7": {
+          "label": "Подарък"
+        },
+        "options__8": {
+          "label": "Камион"
+        },
+        "options__9": {
+          "label": "Самолет"
+        },
+        "options__10": {
+          "label": "Параход"
+        },
+        "options__11": {
+          "label": "Проследяване"
+        },
+        "options__12": {
+          "label": "Връщане"
+        },
+        "options__13": {
+          "label": "Възстановяване на сума"
+        },
+        "options__14": {
+          "label": "Сигурност"
+        },
+        "options__15": {
+          "label": "Карта"
+        },
+        "options__16": {
+          "label": "Пари"
+        },
+        "options__17": {
+          "label": "Телефон"
+        },
+        "options__18": {
+          "label": "Имейл"
+        },
+        "options__19": {
+          "label": "Чат"
+        },
+        "options__20": {
+          "label": "24 часа"
+        },
+        "options__21": {
+          "label": "Услуга"
+        },
+        "options__22": {
+          "label": "Въпрос"
+        },
+        "options__23": {
+          "label": "Изпращане"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Камера"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Принтиране"
+        },
+        "options__30": {
+          "label": "Сканиране"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Ябълка"
+        },
+        "options__33": {
+          "label": "Морков"
+        },
+        "options__34": {
+          "label": "Лимон"
+        },
+        "options__35": {
+          "label": "Бургер"
+        },
+        "options__36": {
+          "label": "Торта"
+        },
+        "options__37": {
+          "label": "Кафе"
+        },
+        "options__38": {
+          "label": "Мляко"
+        },
+        "options__39": {
+          "label": "Бира"
+        },
+        "options__40": {
+          "label": "Сладолед"
+        },
+        "options__41": {
+          "label": "Вилица и лъжица"
+        },
+        "options__42": {
+          "label": "Диамант"
+        },
+        "options__43": {
+          "label": "Часовник"
+        },
+        "options__44": {
+          "label": "Линия"
+        },
+        "options__45": {
+          "label": "Око"
+        },
+        "options__46": {
+          "label": "Камбанка"
+        },
+        "options__47": {
+          "label": "Светлина"
+        },
+        "options__48": {
+          "label": "Батерия"
+        },
+        "options__49": {
+          "label": "Звезда"
+        },
+        "options__50": {
+          "label": "Книга"
+        },
+        "options__51": {
+          "label": "Рокля"
+        },
+        "options__52": {
+          "label": "Панталони"
+        },
+        "options__53": {
+          "label": "Обувка"
+        },
+        "options__54": {
+          "label": "Шапка"
+        },
+        "options__55": {
+          "label": "Пола"
+        },
+        "options__56": {
+          "label": "Върхове"
+        },
+        "options__57": {
+          "label": "Шорти"
+        },
+        "options__58": {
+          "label": "Чорапи"
+        },
+        "options__59": {
+          "label": "Чанта"
+        },
+        "options__60": {
+          "label": "Бягане"
+        },
+        "options__61": {
+          "label": "Вдигане на тежести"
+        },
+        "options__62": {
+          "label": "Плуване"
+        },
+        "options__63": {
+          "label": "Колоездене"
+        },
+        "options__64": {
+          "label": "Йога"
+        },
+        "options__65": {
+          "label": "Ски"
+        },
+        "options__66": {
+          "label": "Календар"
+        }
+      },
+      "media": {
+        "header_content": "Настройки на медията",
+        "media_fit": {
+          "label": "Приспособяване на медията",
+          "options__1": {
+            "label": "Покриване"
+          },
+          "options__2": {
+            "label": "Съдържание"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Настройки на изображението",
+        "image_picker": {
+          "label": "Изберете изображение"
+        },
+        "show_image": {
+          "label": "Показване на изображение"
+        },
+        "show_background_image": {
+          "label": "Показване на фоново изображение"
+        },
+        "background_image_picker": {
+          "label": "Фоново изображение"
+        },
+        "image_fixed": {
+          "label": "Фиксирана позиция на изображението"
+        },
+        "image_opacity": {
+          "label": "Непрозрачност на изображението"
+        },
+        "image_blur": {
+          "label": "Размиване на изображението"
+        },
+        "image_overlay_opacity": {
+          "label": "Непрозрачност на наслагването на изображението"
+        },
+        "image_width": {
+          "label": "Ширина на изображението",
+          "options__1": {
+            "label": "Малък"
+          },
+          "options__2": {
+            "label": "Среден"
+          },
+          "options__3": {
+            "label": "Голям"
+          }
+        },
+        "image_height": {
+          "label": "Височина на изображението",
+          "options__1": {
+            "label": "Малък"
+          },
+          "options__2": {
+            "label": "Среден"
+          },
+          "options__3": {
+            "label": "Голям"
+          },
+          "options__4": {
+            "label": "Адаптиране"
+          }
+        },
+        "image_ratio": {
+          "label": "Съотношение на изображението",
+          "options__1": {
+            "label": "Квадрат (1:1)"
+          },
+          "options__2": {
+            "label": "Портрет (4:5)"
+          },
+          "options__3": {
+            "label": "Пейзаж (8:5)"
+          },
+          "options__4": {
+            "label": "Панорамен (16:9)"
+          },
+          "options__5": {
+            "label": "Тясна (20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Настройки на видеото",
+        "video": {
+          "label": "Видео",
+          "info": "Препоръчваме да качвате кратки видеа от 10-15 секунди, за да оптимизирате скоростта на зареждане и изживяването."
+        },
+        "video_url": {
+          "label": "URL адрес за вграждане на видео",
+          "info": "Използвайте URL адрес от YouTube или Vimeo"
+        },
+        "enable_controls": {
+          "label": "Активиране на контролите на видеото"
+        },
+        "enable_autoload": {
+          "label": "Активиране на автоматичното зареждане на видеото",
+          "info": "Помислете за деактивиране, за да подобрите SEO, когато видеото е в основната област на първия екран."
+        },
+        "enable_looping": {
+          "label": "Активиране на цикличното повторение на видеото"
+        },
+        "cover_image": {
+          "label": "Корично изображение"
+        },
+        "video_overlay_opacity": {
+          "label": "Непрозрачност на наслагването на видеото"
+        },
+        "video_width": {
+          "label": "Ширина на видеото"
+        },
+        "video_height": {
+          "label": "Височина на видеото"
+        }
+      },
+      "seo": {
+        "header_content": "SEO оптимизация",
+        "seo_title": {
+          "label": "Заглавие на секцията",
+          "info": "Помага на устройствата да опишат тази секция, подобрявайки SEO резултатите"
+        },
+        "if_as_main_area": {
+          "label": "Като основна област на първия екран",
+          "info": "Ако е зададена като основна област над сгъвката, тя ще бъде оптимизирана за подобряване на SEO резултата. Научете повече за [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Изберете колекция продукти"
+      },
+      "url": {
+        "label": "Изберете връзка"
+      },
+      "link-list": {
+        "label": "Меню"
+      },
+      "social-list": {
+        "header_content": "Социални настройки",
+        "show_social": {
+          "label": "Показване на социални мрежи"
+        },
+        "social_style": {
+          "label": "Социален стил",
+          "options__1": {
+            "label": "Икона"
+          },
+          "options__2": {
+            "label": "Рамка"
+          },
+          "options__3": {
+            "label": "Обвивка"
+          }
+        },
+        "social_type": {
+          "label": "Социален тип"
+        }
+      },
+      "product-list": {
+        "label": "Изберете списък с продукти"
+      },
+      "product": {
+        "label": "Изберете продукт"
+      },
+      "article": {
+        "label": "Изберете статия"
+      },
+      "blog": {
+        "label": "Изберете блог"
+      },
+      "slider": {
+        "header_content": "Настройки на слайдера",
+        "paragraph_content": "+ Настройки на слайдера",
+        "enable_desktop_slider": {
+          "label": "Активиране на слайдер на настолен компютър"
+        },
+        "enable_mobile_slider": {
+          "label": "Активиране на слайдер на мобилно устройство"
+        },
+        "enable_slider_overlay": {
+          "label": "Активиране на наслагване на слайдера"
+        },
+        "auto_rotate": {
+          "label": "Активиране на автоматично пускане"
+        },
+        "change_slides_speed": {
+          "label": "Интервал на автоматично пускане"
+        },
+        "show_nav_buttons": {
+          "label": "Показване на бутони за навигация"
+        },
+        "nav_button_style": {
+          "label": "Стил на бутоните за навигация",
+          "options__1": {
+            "label": "Обикновен"
+          },
+          "options__2": {
+            "label": "Рамка"
+          },
+          "options__3": {
+            "label": "Плътен"
+          },
+          "options__4": {
+            "label": "Плаващ"
+          }
+        },
+        "show_page_dots": {
+          "label": "Показване на точки за навигация"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Стил на номериране на страници",
+          "options__1": {
+            "label": "Номериране на страници"
+          },
+          "options__2": {
+            "label": "Зареждане на още"
+          },
+          "options__3": {
+            "label": "Безкрайно зареждане"
+          }
+        },
+        "items_per_page": {
+          "label": "Елементи на страница"
+        }
+      },
+      "button": {
+        "header_content": "Настройки на бутона",
+        "header_primary_content": "Основен бутон",
+        "header_secondary_content": "Вторичен бутон",
+        "show_button": {
+          "label": "Показване на бутон"
+        },
+        "button_label": {
+          "label": "Етикет на бутона",
+          "info": "Оставете празно, за да скриете бутона"
+        },
+        "button_link": {
+          "label": "Връзка на бутона"
+        },
+        "button_style": {
+          "label": "Стил на бутона",
+          "options__1": {
+            "label": "Основен"
+          },
+          "options__2": {
+            "label": "Вторичен"
+          }
+        },
+        "button_arrow": {
+          "label": "Бутонът показва стрелка"
+        }
+      },
+      "newsletter": {
+        "header_content": "Бюлетин",
+        "show_newsletter": {
+          "label": "Показване на бюлетин",
+          "info": "Всеки абонамент ще създаде клиент във вашия магазин."
+        },
+        "input_style": {
+          "label": "Стил на полето за въвеждане",
+          "options__1": {
+            "label": "Нормален"
+          },
+          "options__2": {
+            "label": "Линия"
+          },
+          "options__3": {
+            "label": "Отделен"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Автор",
+        "name": {
+          "label": "Име на автора"
+        },
+        "avatar": {
+          "label": "Аватар на автора"
+        },
+        "show_verified": {
+          "label": "Показване на потвърдено"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Код за отстъпка"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Разгъване по подразбиране"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Показване на препоръчани продукти"
+        },
+        "type": {
+          "label": "Метод на препоръка",
+          "info": "Интелигентните препоръки автоматично ще предлагат свързани продукти въз основа на скорошната история на сърфиране",
+          "options__1": {
+            "label": "Интелигентен"
+          },
+          "options__2": {
+            "label": "Ръчен"
+          }
+        },
+        "header_auto": {
+          "content": "Настройки за интелигентни препоръки"
+        },
+        "paragraph_auto": {
+          "content": "+ Настройки за интелигентни препоръки"
+        },
+        "auto_limit": {
+          "label": "Максимален брой продукти за показване"
+        },
+        "header_manual": {
+          "content": "Настройки за ръчни препоръки"
+        },
+        "paragraph_manual": {
+          "content": "+ Настройки за ръчни препоръки"
+        }
+      }
+    },
+    "apps": {
+      "name": "Приложения",
+      "settings": {
+        "include_margins": {
+          "label": "Направете полетата на секцията същите като темата"
+        }
+      },
+      "presets": {
+        "name": "Приложения"
+      }
+    },
+    "breadcrumb": {
+      "name": "Навигация"
+    },
+    "announcement-bar": {
+      "name": "Лента за съобщения",
+      "settings": {
+        "social_media": {
+          "content": "Социални медии"
+        },
+        "show_social": {
+          "label": "Показване на социални медии"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Съобщение",
+          "settings": {
+            "content": {
+              "label": "Съобщение"
+            },
+            "link": {
+              "label": "Връзка"
+            }
+          }
+        },
+        "link": {
+          "name": "Бърза връзка",
+          "settings": {
+            "text": {
+              "label": "Текст"
+            },
+            "link": {
+              "label": "Връзка"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Лента за съобщения"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Безпроблемно превъртане",
+      "settings": {
+        "direction": {
+          "label": "Посока на превъртане",
+          "options__1": {
+            "label": "Наляво"
+          },
+          "options__2": {
+            "label": "Надясно"
+          }
+        },
+        "gap": {
+          "label": "Разстояние между клетките"
+        },
+        "speed": {
+          "label": "Скорост",
+          "info": "Разстоянието, което се изминава за секунда, в px"
+        },
+        "display_border_blur": {
+          "label": "Показване на размазване на границата"
+        },
+        "enable_scroll_synergy": {
+          "label": "Активиране на синергия на превъртане"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Текст",
+          "settings": {
+            "content": {
+              "label": "Съдържание"
+            },
+            "font_size": {
+              "label": "Размер на шрифта"
+            },
+            "font_weight": {
+              "label": "Дебелина на шрифта",
+              "options__1": {
+                "label": "Тънък"
+              },
+              "options__2": {
+                "label": "Лек"
+              },
+              "options__3": {
+                "label": "Нормален"
+              },
+              "options__4": {
+                "label": "Дебел"
+              },
+              "options__5": {
+                "label": "Черен"
+              },
+              "info": "Опциите за дебелина на шрифта зависят от избраното шрифтово семейство; някои поддържат по-малко дебелини"
+            },
+            "header_custom_color": {
+              "content": "Настройки за персонализиран цвят"
+            }
+          }
+        },
+        "icon": {
+          "name": "Икона",
+          "settings": {
+            "icon_size": {
+              "label": "Размер на иконата"
+            },
+            "header_custom_color": {
+              "content": "Настройки за персонализиран цвят"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 100 x 100px .jpg"
+            },
+            "image_size": {
+              "label": "Размер на изображението"
+            },
+            "image_rotate": {
+              "label": "Ъгъл на завъртане на изображението"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Разделител",
+          "settings": {
+            "width": {
+              "label": "Ширина на разделителя"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Безпроблемно превъртане"
+      }
+    },
+    "countdown": {
+      "name": "Обратно броене",
+      "settings": {
+        "show": {
+          "label": "Показване на обратно броене"
+        },
+        "simple_style": {
+          "label": "Активиране на опростен стил"
+        },
+        "countdown_header": {
+          "content": "Настройки за обратно броене"
+        },
+        "end_time": {
+          "label": "Крайно време",
+          "info": "Формат на крайното време: yyyy-mm-dd hh:mm, напр. 2024-05-01 12:25, използва настройките за часова зона на магазина, [Промяна на часовата зона на магазина](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Съобщение след края"
+        },
+        "hide_when_end": {
+          "label": "Скриване на обратното броене след края"
+        },
+        "timer_background_color": {
+          "label": "Цвят на фона на таймера"
+        },
+        "timer_foreground_color": {
+          "label": "Цвят на текста на таймера"
+        }
+      },
+      "presets": {
+        "name": "Обратно броене"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Миниатюри на колекции",
+      "settings": {
+        "style": {
+          "label": "Стил на оформление",
+          "options__1": {
+            "label": "Хоризонтален"
+          },
+          "options__2": {
+            "label": "Вертикален"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Адаптиране за прозрачно изображение",
+          "info": "Ако изображението на колекцията има прозрачен фон, препоръчително е да активирате тази опция за оптимално показване."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Колекция",
+          "settings": {
+            "heading": {
+              "info": "Оставете празно, за да използвате заглавието на избраната колекция"
+            },
+            "image": {
+              "info": "Препоръчва се 200 x 200px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Миниатюри на колекции"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Тясна банерна снимка",
+      "settings": {
+        "image_mobile": {
+          "info": "Препоръчва се 640 x 150px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Тясна банерна снимка"
+      }
+    },
+    "drawer": {
+      "name": "Странично чекмедже"
+    },
+    "cart-drawer": {
+      "name": "Чекмедже на количката",
+      "settings": {
+        "paragraph": {
+          "content": "За да покажете чекмеджето на количката, моля, отидете на [Настройки на шаблона](/editor?context=theme&category=cart) и изберете \"Чекмедже\" като тип количка в настройките на количката."
+        },
+        "header_empty": {
+          "content": "Настройки на празна количка"
+        },
+        "header_not_empty": {
+          "content": "Настройки на непразна количка"
+        },
+        "show_complementary_products": {
+          "label": "Показване на допълващи продукти",
+          "info": "Показване на продукти, свързани с най-скоро добавения артикул в количката. Първо добавете допълващи продукти към артикулите"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Регионални и езикови настройки",
+      "settings": {
+        "show_filter": {
+          "label": "Показване на търсене"
+        },
+        "show_regions": {
+          "label": "Показване на региони"
+        },
+        "show_languages": {
+          "label": "Показване на езици"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Чекмедже за търсене"
+    },
+    "quick-add-drawer": {
+      "name": "Чекмедже за бързо купуване",
+      "settings": {
+        "product": {
+          "label": "Продукт за предварителен преглед",
+          "info": "Моля, обърнете внимание, че продуктът за предварителен преглед е само за тестване на оформлението и стила"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Таблица за сравнение на продукти",
+      "settings": {
+        "header_content": {
+          "content": "Настройки на таблицата"
+        },
+        "show_variant_options": {
+          "label": "Показване на опциите за варианти",
+          "info": "Контролира дали да се показват атрибутите на вариантите на продукта (като цвят, размер и т.н.) в таблицата за сравнение"
+        },
+        "show_weight": {
+          "label": "Показване на теглото на продукта"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Метаполе на категорията",
+          "settings": {
+            "key": {
+              "label": "Ключ на атрибута"
+            },
+            "label": {
+              "label": "Етикет на атрибута",
+              "info": "Персонализирана стойност на етикета"
+            },
+            "paragraph__1": {
+              "content": "Стойността на ключа на метаполетата може да бъде зададена и прегледана чрез областта 'Настройки' > 'Метаполета' в администраторския панел на Shopify. За повече подробности, моля, вижте [Персонализирани метаполета](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Метаполетата на категориите са вградени метаполета на Shopify с пространство на имената 'shopify'. За повече подробности, моля, вижте [Метаполета на категориите](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Персонализирано метаполе",
+          "settings": {
+            "key": {
+              "label": "Ключ на атрибута"
+            },
+            "label": {
+              "label": "Етикет на атрибута"
+            },
+            "paragraph": {
+              "content": "Ключовата стойност на метаполетата може да бъде зададена и прегледана чрез областта „Настройки“ > „Метаполета“ в администраторския панел на Shopify. За повече подробности, моля, вижте [Персонализирани метаполета](https://help.shopify.com/en/manual/custom-data/metafields). Поддържаните типове стойности включват дата, пари, тегло, дата и час, рейтинг, цвят, текст на един ред, цяло число, десетично число, измерение и обем. Списъкът със стойности не се поддържа."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Таблица за сравнение на продукти"
+      }
+    },
+    "testimonial": {
+      "name": "Отзиви",
+      "settings": {
+        "paragraph": {
+          "content": "Добавете достатъчно блокове, за да активирате превъртането"
+        },
+        "direction": {
+          "label": "Посока на превъртане",
+          "options__1": {
+            "label": "Същата"
+          },
+          "options__2": {
+            "label": "Обратна"
+          }
+        },
+        "speed": {
+          "label": "Скорост",
+          "info": "Разстоянието, което се изминава за секунда, в px"
+        },
+        "star_color": {
+          "label": "Цвят на звездата"
+        },
+        "enlarge_first_letter": {
+          "label": "Увеличете първата буква"
+        },
+        "image": {
+          "info": "Препоръчва се 800 x 600px .jpg"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Отзив от клиент",
+          "settings": {
+            "rating": {
+              "label": "Рейтинг"
+            },
+            "content": {
+              "label": "Съдържание на отзива"
+            },
+            "author_avatar": {
+              "info": "Препоръчва се 50 x 50px .jpg"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 400 x 300px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Отзиви"
+      }
+    },
+    "custom-section-header": {
+      "name": "Персонализиран заглавен раздел",
+      "settings": {
+        "header_header": {
+          "content": "Настройки на заглавния раздел"
+        },
+        "show_section_header": {
+          "label": "Показване на заглавния раздел"
+        },
+        "water_text": {
+          "label": "Текст на воден знак в фона"
+        },
+        "show_title_bottom_line": {
+          "label": "Показване на долна линия"
+        }
+      },
+      "presets": {
+        "name": "Персонализиран заглавен раздел"
+      }
+    },
+    "custom-liquid": {
+      "name": "Персонализиран liquid",
+      "settings": {
+        "custom_liquid": {
+          "label": "Liquid код",
+          "info": "Добавете фрагменти от приложения или друг код, за да създадете разширени персонализации. [Научете повече](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Персонализиран liquid"
+      }
+    },
+    "contact-form": {
+      "name": "Форма за контакт",
+      "settings": {
+        "heading": {
+          "label": "Заглавие на формуляра"
+        },
+        "description": {
+          "label": "Описание на формуляра"
+        },
+        "show_form_phone": {
+          "label": "Показване на поле за телефонен номер"
+        },
+        "form_first": {
+          "label": "Формулярът е на първо място"
+        },
+        "header_more": {
+          "content": "Повече информация за контакт"
+        },
+        "show_more_contact": {
+          "label": "Показване на повече информация за контакт"
+        },
+        "more_address": {
+          "label": "Адрес за контакт"
+        },
+        "more_phone": {
+          "label": "Телефонен номер за контакт"
+        },
+        "more_email": {
+          "label": "Имейл за контакт"
+        },
+        "more_business_hours": {
+          "label": "Работно време"
+        }
+      },
+      "presets": {
+        "name": "Форма за контакт"
+      }
+    },
+    "popup": {
+      "name": "Изскачащо предупреждение"
+    },
+    "popup-newsletter": {
+      "name": "Изскачащ прозорец за събития",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Деактивиране за влезли потребители",
+          "info": "Не се прилага, когато темата е в режим на редактиране."
+        },
+        "delay": {
+          "label": "Време на забавяне",
+          "info": "Забавянето не се прилага, когато темата е в режим на редактиране."
+        },
+        "frequency": {
+          "label": "Честота на показване"
+        },
+        "image": {
+          "info": "Препоръчва се 360 x 480px .jpg. Не се появява на мобилни устройства, за да отговаря на указанията на Google за вмъкнати реклами за подобрено SEO"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Заглавие"
+        },
+        "text": {
+          "name": "Текст"
+        },
+        "newsletter": {
+          "name": "Формуляр за абонамент"
+        },
+        "buttons": {
+          "name": "Бутони"
+        },
+        "social_list": {
+          "name": "Социален списък"
+        },
+        "discount": {
+          "name": "Отстъпка"
+        },
+        "countdown": {
+          "name": "Обратно броене"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Изскачащ прозорец за проверка на възрастта",
+      "settings": {
+        "debug_mode": {
+          "label": "Активиране на режим за отстраняване на грешки",
+          "info": "Принудително показване на изскачащия прозорец за проверка на възрастта при всяко опресняване само за целите на редактиране. Не забравяйте да деактивирате [режим за отстраняване на грешки], когато стартирате магазина си."
+        },
+        "header_background": {
+          "content": "Настройки на фона"
+        },
+        "paragraph_message": {
+          "content": "+ Съобщение за непълнолетни"
+        },
+        "declined_heading": {
+          "label": "Отхвърлено заглавие"
+        },
+        "declined_description": {
+          "label": "Отхвърлено описание"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Лента с инструменти",
+      "settings": {
+        "position": {
+          "label": "Позиция на показване",
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Дясно"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Търсене"
+        },
+        "global": {
+          "name": "Език и регион"
+        },
+        "phone": {
+          "name": "Телефон",
+          "settings": {
+            "phone": {
+              "label": "Телефон"
+            }
+          }
+        },
+        "email": {
+          "name": "Имейл",
+          "settings": {
+            "email": {
+              "label": "Имейл"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Изскачащ прозорец за събития",
+          "settings": {
+            "icon": {
+              "label": "Икона",
+              "options__1": {
+                "label": "Имейл"
+              },
+              "options__2": {
+                "label": "Подарък"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Списък с лога",
+      "settings": {
+        "enable_gray": {
+          "label": "Активиране на сивата скала"
+        },
+        "enable_chaser_light": {
+          "label": "Активиране на светлинен ефект на преследване",
+          "info": "Светлинният ефект е достъпен само когато е активирано сивото"
+        },
+        "interval": {
+          "label": "Интервал на осветяване"
+        },
+        "new_tab_open": {
+          "label": "Отваряне в нов раздел",
+          "info": "Отваряне на връзката в нов раздел, приложимо за външни връзки"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Лого",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 300 x 300px .png"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Списък с лога"
+      }
+    },
+    "text-with-icons": {
+      "name": "Текст с икони",
+      "settings": {
+        "icon_size": {
+          "label": "Размер на иконата",
+          "options__1": {
+            "label": "Малък"
+          },
+          "options__2": {
+            "label": "Среден"
+          },
+          "options__3": {
+            "label": "Голям"
+          }
+        },
+        "hide_description": {
+          "label": "Скриване на описанието на мобилни устройства",
+          "info": "За да направите мобилното оформление по-компактно, можете да изберете да скриете описанието"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Текст с икона",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 100 x 100px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Текст с икони"
+      }
+    },
+    "video-banner": {
+      "name": "Видео банер",
+      "settings": {
+        "video_height": {
+          "label": "Височина на видеото",
+          "options__1": {
+            "label": "Адаптиране"
+          },
+          "options__2": {
+            "label": "Малък"
+          },
+          "options__3": {
+            "label": "Среден"
+          },
+          "options__4": {
+            "label": "Голям"
+          }
+        }
+      },
+      "presets": {
+        "name": "Видео банер"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Банер за сравнение на изображения",
+      "settings": {
+        "comparison_direction": {
+          "label": "Посока на сравнение",
+          "options__1": {
+            "label": "Хоризонтално сравнение"
+          },
+          "options__2": {
+            "label": "Вертикално сравнение"
+          }
+        },
+        "header_before": {
+          "content": "Настройки преди"
+        },
+        "before_image": {
+          "label": "Изображение преди"
+        },
+        "before_heading": {
+          "label": "Заглавие преди"
+        },
+        "before_heading_color": {
+          "label": "Цвят на заглавието преди"
+        },
+        "header_after": {
+          "content": "Настройки след"
+        },
+        "after_image": {
+          "label": "Изображение след"
+        },
+        "after_heading": {
+          "label": "Заглавие след"
+        },
+        "after_heading_color": {
+          "label": "Цвят на заглавието след"
+        }
+      },
+      "presets": {
+        "name": "Банер за сравнение на изображения"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Банер с горещи точки на изображението",
+      "settings": {
+        "enable_open_first": {
+          "label": "Отваряне на първата гореща точка по подразбиране"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Гореща точка",
+          "settings": {
+            "vertical_position": {
+              "label": "Вертикална позиция"
+            },
+            "horizontal_position": {
+              "label": "Хоризонтална позиция"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Банер с горещи точки на изображението"
+      }
+    },
+    "image-text-list": {
+      "name": "Списък с изображения и текст",
+      "blocks": {
+        "image_text": {
+          "name": "Изображение и текст",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Списък с изображения и текст"
+      }
+    },
+    "map-banner": {
+      "name": "Карта",
+      "settings": {
+        "map_image": {
+          "label": "Изображение на картата",
+          "info": "Ако не е добавен код на карта, ще се покаже това изображение. Препоръчва се 1800 x 800px .jpg"
+        },
+        "map_iframe": {
+          "label": "Код за вграждане на Google Maps",
+          "info": "Използвайте формата <iframe></iframe>. За подробни инструкции вижте [Как да получите код за вграждане на карта](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Карта"
+      }
+    },
+    "image-gallery": {
+      "name": "Галерия с изображения",
+      "blocks": {
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "columns": {
+              "label": "Ширина"
+            },
+            "rows": {
+              "label": "Височина"
+            },
+            "header_title": {
+              "content": "Настройки на заглавието"
+            },
+            "mobile_columns": {
+              "label": "Ширина"
+            },
+            "mobile_rows": {
+              "label": "Височина"
+            },
+            "image": {
+              "info": "Препоръчителният минимален размер на единицата е 400 x 300px .jpg, [вижте подробности](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Препоръчителният минимален размер на единицата е 320 x 240px .jpg, [вижте подробности](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Позиция на заглавието"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Галерия с изображения"
+      }
+    },
+    "composite-display": {
+      "name": "Композитен дисплей",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Ширина на колоната",
+            "options__1": {
+              "label": "Малък"
+            },
+            "options__2": {
+              "label": "Среден"
+            },
+            "options__3": {
+              "label": "Голям"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 640 x 480px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Видео"
+        },
+        "content": {
+          "name": "Съдържание"
+        },
+        "product": {
+          "name": "Продукт"
+        }
+      },
+      "presets": {
+        "name": "Композитен дисплей"
+      }
+    },
+    "search-banner": {
+      "name": "Банер за търсене",
+      "presets": {
+        "name": "Банер за търсене"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Лепкави карти с изображения",
+      "blocks": {
+        "image_card": {
+          "name": "Карта с изображение",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Лепкави карти с изображения"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Увеличаване на текста с лупа",
+      "settings": {
+        "paragraph": {
+          "content": "За да се подобри плавността на мобилните устройства, ефектът на увеличение на текста не е достъпен на мобилни устройства"
+        },
+        "heading": {
+          "info": "Не се препоръчва дълго съдържание"
+        }
+      },
+      "presets": {
+        "name": "Увеличаване на текста с лупа"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Разширяване на изображението при превъртане",
+      "settings": {
+        "image_original_size": {
+          "label": "Първоначален размер на изображението",
+          "options__1": {
+            "label": "Малък"
+          },
+          "options__2": {
+            "label": "Среден"
+          },
+          "options__3": {
+            "label": "Голям"
+          }
+        },
+        "heading": {
+          "label": "Заглавие"
+        },
+        "description": {
+          "label": "Описание"
+        }
+      },
+      "presets": {
+        "name": "Разширяване на изображението при превъртане"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Задействане на конфети",
+      "settings": {
+        "trigger_position": {
+          "label": "Позиция на задействане",
+          "info": "Изберете къде на страницата да се задейства ефектът на конфети.",
+          "options__1": {
+            "label": "В горната част на страницата"
+          },
+          "options__2": {
+            "label": "В центъра на страницата"
+          },
+          "options__3": {
+            "label": "В долната част на страницата"
+          }
+        },
+        "effect": {
+          "label": "Ефект",
+          "options__1": {
+            "label": "Оръдие"
+          },
+          "options__2": {
+            "label": "Фойерверки"
+          },
+          "options__3": {
+            "label": "Празненство в кампуса"
+          },
+          "options__4": {
+            "label": "Падащи ленти"
+          }
+        },
+        "trigger_once": {
+          "label": "Задействане само веднъж"
+        }
+      },
+      "presets": {
+        "name": "Задействане на конфети"
+      }
+    },
+    "multicolumn": {
+      "name": "Многоколонен",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Запазване на подравняването на бутона",
+          "info": "Това ще повлияе на пропорциите на изображението"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Колона",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 500 x 500px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Многоколонен"
+      }
+    },
+    "collection-list": {
+      "name": "Списък с колекции",
+      "settings": {
+        "background_alpha": {
+          "label": "Непрозрачност на фона",
+          "info": "Няма ефект, ако фонът е градиент"
+        },
+        "enable_background_blur": {
+          "label": "Активиране на размазването на фона"
+        },
+        "show_count": {
+          "label": "Показване на броя на продуктите"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Колекция",
+          "settings": {
+            "heading": {
+              "info": "Оставете празно, за да използвате заглавието на избраната колекция"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Списък с колекции"
+      }
+    },
+    "featured-collection": {
+      "name": "Препоръчана колекция",
+      "settings": {
+        "header_collection_image": {
+          "content": "Настройки на изображението на колекцията"
+        },
+        "show_collection_image": {
+          "label": "Показване на изображението на колекцията"
+        },
+        "collection_image_position": {
+          "label": "Позиция на изображението",
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Дясно"
+          }
+        },
+        "feature_image": {
+          "info": "По подразбиране е изображението на колекцията, препоръчва се 600 x 800px .jpg"
+        },
+        "feature_image_mobile": {
+          "info": "Препоръчва се 640 x 640px .jpg"
+        },
+        "collection_title": {
+          "info": "По подразбиране е заглавието на колекцията"
+        },
+        "products_to_show": {
+          "label": "Брой продукти за показване"
+        }
+      },
+      "presets": {
+        "name": "Препоръчана колекция"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Раздели с препоръчани колекции",
+      "settings": {
+        "tab_style": {
+          "label": "Стил на разделите",
+          "options__1": {
+            "label": "Хапче"
+          },
+          "options__2": {
+            "label": "Подчертаване"
+          },
+          "options__3": {
+            "label": "Избледняване"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Колекция",
+          "settings": {
+            "header_tab": {
+              "content": "Настройки на раздела"
+            },
+            "heading": {
+              "info": "Оставете празно, за да използвате заглавието на избраната колекция"
+            },
+            "header_collection": {
+              "content": "Настройки на колекцията"
+            },
+            "products_to_show": {
+              "label": "Продукти за показване"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Раздели с препоръчани колекции"
+      }
+    },
+    "featured-product": {
+      "name": "Препоръчан продукт",
+      "presets": {
+        "name": "Препоръчан продукт"
+      }
+    },
+    "featured-blog": {
+      "name": "Препоръчан блог",
+      "settings": {
+        "blog": {
+          "label": "Изберете блог"
+        },
+        "articles_to_show": {
+          "label": "Брой статии за показване"
+        },
+        "show_tags": {
+          "label": "Показване на етикетите"
+        },
+        "show_date": {
+          "label": "Показване на датата"
+        },
+        "show_author": {
+          "label": "Показване на автора"
+        },
+        "show_excerpt": {
+          "label": "Показване на откъса"
+        }
+      },
+      "presets": {
+        "name": "Препоръчан блог"
+      }
+    },
+    "rich-text": {
+      "name": "Богат текст",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Център"
+          },
+          "options__3": {
+            "label": "Дясно"
+          },
+          "label": "Позиция на съдържанието на работния плот",
+          "info": "Позицията е автоматично оптимизирана за мобилни устройства."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Център"
+          },
+          "options__3": {
+            "label": "Дясно"
+          },
+          "label": "Подравняване на съдържанието"
+        },
+        "full_width": {
+          "label": "Направете секцията с пълна ширина"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Надпис"
+        },
+        "heading": {
+          "name": "Заглавие"
+        },
+        "text": {
+          "name": "Текстово съдържание"
+        },
+        "buttons": {
+          "name": "Бутони"
+        },
+        "highlight_stats": {
+          "name": "Акцентиране на статистиките",
+          "settings": {
+            "header_stats_1": {
+              "content": "Статистика 1"
+            },
+            "stats": {
+              "label": "Стойност на статистиката",
+              "info": "Оставете празно, за да скриете"
+            },
+            "description": {
+              "label": "Описание на статистиката"
+            },
+            "header_stats_2": {
+              "content": "Статистика 2"
+            },
+            "header_stats_3": {
+              "content": "Статистика 3"
+            },
+            "header_stats_4": {
+              "content": "Статистика 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Богат текст"
+      }
+    },
+    "slideshow": {
+      "name": "Слайдшоу",
+      "settings": {
+        "slide_height": {
+          "label": "Височина на слайда",
+          "options__1": {
+            "label": "Адаптиране"
+          },
+          "options__2": {
+            "label": "Малка"
+          },
+          "options__3": {
+            "label": "Средна"
+          },
+          "options__4": {
+            "label": "Голяма"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Адаптиране към прозрачен заглавен блок",
+          "info": "Ако е активиран прозрачният заглавен блок, адаптирането към него може да добави горно подпълване, за да се предотврати припокриване на съдържанието."
+        },
+        "controller_color": {
+          "label": "Цвят на контролера",
+          "info": "Цвят за навигационните стрелки и точките за номериране"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Слайд с изображение"
+        },
+        "video_slide": {
+          "name": "Слайд с видео"
+        }
+      },
+      "presets": {
+        "name": "Слайдшоу"
+      }
+    },
+    "faq": {
+      "name": "Често задавани въпроси",
+      "settings": {
+        "image": {
+          "info": "Препоръчва се 640 x 480px .jpg"
+        },
+        "open_first": {
+          "label": "Отваряне на първия елемент от често задаваните въпроси"
+        },
+        "show_order_number": {
+          "label": "Показване на серийния номер"
+        },
+        "enable_structured_data": {
+          "label": "Активиране на структурирани данни",
+          "info": "Само един може да бъде активиран на една и съща страница"
+        },
+        "button_link": {
+          "info": "Използвайте tel:(000)1244567 за телефонни връзки и mailto:support@example.com за връзки по имейл."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Заглавие на категорията"
+        },
+        "faq_item": {
+          "name": "Елемент от често задаваните въпроси",
+          "settings": {
+            "question": {
+              "label": "Въпрос"
+            },
+            "answer": {
+              "label": "Отговор"
+            },
+            "page": {
+              "label": "Съдържание на страницата",
+              "info": "Показаното съдържание ще бъде с приоритет"
+            },
+            "image": {
+              "info": "Препоръчва се 800 x 600px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Често задавани въпроси"
+      }
+    },
+    "footer": {
+      "name": "Долен колонтитул",
+      "settings": {
+        "show_border_top": {
+          "label": "Показване на горната граница"
+        },
+        "heading_uppercase": {
+          "label": "Заглавие с главни букви"
+        },
+        "header_background": {
+          "content": "Настройки на фона"
+        },
+        "background_image": {
+          "label": "Фоново изображение"
+        },
+        "background_alpha": {
+          "label": "Непрозрачност на фоновото изображение"
+        },
+        "enable_background_fixed": {
+          "label": "Фиксиране на фоновото изображение"
+        },
+        "header_follow_on_shop": {
+          "content": "Следвайте в Shop",
+          "info": "За да позволите на клиентите да следват вашия магазин в приложението Shop от вашия онлайн магазин, Shop Pay трябва да е активиран. [Научете повече](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Показване на „Следвайте в Shop“"
+        },
+        "header_trust_badge": {
+          "content": "Знак за доверие на Shopify"
+        },
+        "show_trust_badge": {
+          "label": "Показване на знака за доверие"
+        },
+        "header_localization": {
+          "content": "Селектор за език и държава",
+          "info": "За да добавите език, отидете в [настройките за език.](/admin/settings/languages)"
+        },
+        "enable_localization_selector": {
+          "label": "Показване на селектора за език и държава"
+        },
+        "header_payment": {
+          "content": "Методи на плащане"
+        },
+        "payment_enable": {
+          "label": "Показване на иконите за плащане"
+        },
+        "header_policy": {
+          "content": "Връзки към правилата",
+          "info": "За да добавите правила на магазина, отидете в [настройките за правила](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Показване на връзки към правилата"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Меню",
+          "settings": {
+            "menu": {
+              "label": "Меню",
+              "info": "Показва само елементи от менюто от най-високо ниво."
+            },
+            "padding_left": {
+              "label": "Отстъп вляво"
+            }
+          }
+        },
+        "social": {
+          "name": "Социални медии",
+          "settings": {
+            "paragraph": {
+              "content": "За да покажете вашите акаунти в социалните медии, добавете техните връзки в [Настройки на темата](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Информация за марката",
+          "settings": {
+            "email": {
+              "label": "Имейл"
+            },
+            "phone": {
+              "label": "Телефон"
+            },
+            "introduction": {
+              "label": "Представяне на марката"
+            },
+            "apple_download_link": {
+              "label": "Връзка за изтегляне на приложението за Apple"
+            },
+            "android_download_link": {
+              "label": "Връзка за изтегляне на приложението за Android"
+            }
+          }
+        },
+        "text": {
+          "name": "Текст"
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 300 x 300px .jpg"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Бюлетин"
+        },
+        "rating": {
+          "name": "Оценка на магазина",
+          "settings": {
+            "rating": {
+              "label": "Оценка",
+              "info": "Оценка от 5"
+            },
+            "total": {
+              "label": "Общо отзиви"
+            },
+            "link": {
+              "label": "Връзка към страницата с отзиви"
+            },
+            "star_color": {
+              "label": "Цвят на звездата"
+            },
+            "bar_color": {
+              "label": "Цвят на лентата на звездата"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Заглавна част",
+      "settings": {
+        "header_logo": {
+          "content": "Настройки на логото"
+        },
+        "logo": {
+          "label": "Лого"
+        },
+        "logo_width": {
+          "label": "Ширина на логото"
+        },
+        "logo_position": {
+          "label": "Позиция на логото",
+          "info": "Изберете къде да бъде позиционирано логото спрямо менюто",
+          "options__1": {
+            "label": "Лого вляво, меню вляво"
+          },
+          "options__2": {
+            "label": "Лого вляво, меню в центъра"
+          },
+          "options__3": {
+            "label": "Лого вляво, меню отдолу"
+          },
+          "options__4": {
+            "label": "Лого в центъра, меню вляво"
+          },
+          "options__5": {
+            "label": "Лого в центъра, меню отдолу"
+          }
+        },
+        "header_menu": {
+          "content": "Настройки на менюто"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Главни букви за менюто от първо ниво"
+        },
+        "menu_type_desktop": {
+          "label": "Тип меню",
+          "info": "Изберете как да се показва менюто на настолен компютър",
+          "options__1": {
+            "label": "Падащо меню"
+          },
+          "options__2": {
+            "label": "Чекмедже"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Разрешаване на отваряне на менюто при задържане на курсора"
+        },
+        "sticky_header_type": {
+          "label": "Тип фиксирана заглавна част",
+          "options__1": {
+            "label": "Няма"
+          },
+          "options__2": {
+            "label": "При превъртане нагоре"
+          },
+          "options__3": {
+            "label": "Винаги"
+          },
+          "options__4": {
+            "label": "Намаляване на размера на логото"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Настройки на прозрачната заглавна част"
+        },
+        "paragraph_transparent_header": {
+          "content": "Прозрачната заглавна част е ефективна само на началната страница"
+        },
+        "enable_transparent_header": {
+          "label": "Активиране на прозрачна заглавна част"
+        },
+        "transparent_foreground_color": {
+          "label": "Цвят на текста"
+        },
+        "hide_transparent_border": {
+          "label": "Скриване на долната линия"
+        },
+        "header_phone": {
+          "content": "Настройки на телефонния номер за контакт"
+        },
+        "show_phone_on_desktop": {
+          "label": "Ефективно, когато менюто е отдолу"
+        },
+        "header_account": {
+          "content": "Настройки на акаунта"
+        },
+        "login_method": {
+          "label": "Метод за влизане",
+          "info": "Режимът на изскачащ прозорец използва компонента за акаунт в Shopify и поддържа влизане без парола.",
+          "options": {
+            "page": "Връзка към страницата на акаунта",
+            "popup": "Изскачащ прозорец (акаунт в Shopify)"
+          }
+        },
+        "account_menu": {
+          "label": "Меню на акаунта",
+          "info": "Показва се в изскачащия прозорец на акаунта. По подразбиране е основното меню на акаунта на клиента."
+        },
+        "header_others": {
+          "content": "Други настройки"
+        },
+        "enable_localization_selector": {
+          "label": "Показване на селектора за език и регион"
+        },
+        "show_localization_flag": {
+          "label": "Показване на флага на текущия регион"
+        },
+        "logo_width_mobile": {
+          "label": "ширина на логото"
+        },
+        "logo_position_mobile": {
+          "label": "Позиция на логото",
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Център"
+          },
+          "options__3": {
+            "label": "Дясно"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Активиране на плаваща лента за търсене",
+          "info": "Ефективно само на началната страница"
+        },
+        "phone": {
+          "label": "Телефонен номер"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Свързване към главното меню",
+            "info": "Използвайте тази настройка, за да укажете в коя позиция в главното меню трябва да се появи Mega Menu. Номерирането започва от 1, което представлява реда отляво надясно."
+          },
+          "heading": {
+            "label": "Заглавие"
+          },
+          "column": {
+            "label": "Ширина",
+            "options__1": {
+              "label": "1/5 колона"
+            },
+            "options__2": {
+              "label": "2/5 колона"
+            },
+            "options__3": {
+              "label": "3/5 колона"
+            },
+            "options__4": {
+              "label": "4/5 колона"
+            },
+            "options__5": {
+              "label": "5/5 колона"
+            }
+          },
+          "paragraph_mega": {
+            "content": "Mega Menu ще се показва само на настолната версия, докато мобилните менюта и менютата в чекмедже ще бъдат автоматично коригирани и оптимизирани."
+          }
+        },
+        "mega_image": {
+          "name": "Mega Menu - препоръчано изображение",
+          "settings": {
+            "header_image_title": {
+              "content": "Заглавие на изображението"
+            },
+            "title": {
+              "label": "Текст на заглавието"
+            },
+            "title_size": {
+              "label": "Размер на заглавието",
+              "options__1": {
+                "label": "Малък"
+              },
+              "options__2": {
+                "label": "Среден"
+              },
+              "options__3": {
+                "label": "Голям"
+              }
+            },
+            "title_position": {
+              "label": "Позиция на заглавието"
+            },
+            "image": {
+              "info": "Препоръчва се 600 x 600px .jpg"
+            },
+            "image_mobile": {
+              "info": "Препоръчва се 460 x 320px .jpg"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Mega Menu - препоръчано изображение (текст отдолу)"
+        },
+        "mega_links": {
+          "name": "Mega Menu - персонализирано меню",
+          "settings": {
+            "heading": {
+              "info": "Оставете празно, за да използвате заглавието на избраното меню"
+            },
+            "image": {
+              "info": "Препоръчва се 320 x 200px .jpg"
+            },
+            "image_mobile": {
+              "info": "Препоръчва се 50 x 50px .jpg"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Mega Menu - списък с продукти",
+          "settings": {
+            "show_number": {
+              "label": "Показване на броя на продуктите"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Mega Menu - списък със статии",
+          "settings": {
+            "show_number": {
+              "label": "Показване на броя на статиите"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Балонче",
+          "settings": {
+            "text": {
+              "label": "Текст на балончето"
+            },
+            "icon": {
+              "label": "Икона на балончето"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Банер с изображение",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Адаптиране към прозрачен заглавен блок",
+          "info": "Активирайте това, за да добавите горно подпълване за прозрачни заглавни блокове."
+        },
+        "show_text_box": {
+          "label": "Показване на поле за съдържание"
+        },
+        "text_box_opacity": {
+          "label": "Непрозрачност на полето за съдържание"
+        },
+        "enabled_blur_effect": {
+          "label": "Активиране на ефекта на размазване на фона",
+          "info": "Ефективно само когато е активирано показването на полето за съдържание"
+        },
+        "header_animation": {
+          "content": "Настройки за анимация"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Надпис"
+        },
+        "heading": {
+          "name": "Заглавие"
+        },
+        "description": {
+          "name": "Описание"
+        },
+        "button": {
+          "name": "Бутон"
+        }
+      },
+      "presets": {
+        "name": "Банер с изображение"
+      }
+    },
+    "image-with-text": {
+      "name": "Изображение с текст",
+      "settings": {
+        "paragraph_image": {
+          "content": "Препоръчително: Използвайте или едно изображение 800 × 600px .jpg, или две изображения 400 × 600px .jpg"
+        },
+        "image": {
+          "label": "Първо изображение"
+        },
+        "image_secondary": {
+          "label": "Второстепенно изображение"
+        },
+        "image_first": {
+          "label": "Изображение, показано отляво"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Заглавие"
+        },
+        "caption": {
+          "name": "Надпис"
+        },
+        "text": {
+          "name": "Текст"
+        },
+        "button": {
+          "name": "Бутони"
+        },
+        "social_list": {
+          "name": "Списък със социални мрежи"
+        }
+      },
+      "presets": {
+        "name": "Изображение с текст"
+      }
+    },
+    "video-with-text": {
+      "name": "Видео с текст",
+      "settings": {
+        "video_first": {
+          "label": "Показване на видео отляво"
+        }
+      },
+      "presets": {
+        "name": "Видео с текст"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Раздели с изображение и текст",
+      "settings": {
+        "switch_type": {
+          "label": "Тип превключване",
+          "options__1": {
+            "label": "Задържане на мишката"
+          },
+          "options__2": {
+            "label": "Щракване"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Изображение-текст",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 900 x 600px .jpg"
+            },
+            "header_products": {
+              "content": "Свързани продукти"
+            },
+            "product_list": {
+              "info": "Можете да добавите до 5 продукта."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Раздели с изображение и текст"
+      }
+    },
+    "collage-with-text": {
+      "name": "Колаж с текст",
+      "setting": {
+        "angle_style": {
+          "label": "Стил на ъгъла",
+          "options_1": {
+            "label": "Изчистен"
+          },
+          "options_2": {
+            "label": "Разпръснат"
+          },
+          "options_3": {
+            "label": "Наклон наляво"
+          },
+          "options_4": {
+            "label": "Наклон надясно"
+          }
+        },
+        "show_image_frame": {
+          "label": "Показване на рамка на изображението"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Изображение"
+        }
+      },
+      "presets": {
+        "name": "Колаж с текст"
+      }
+    },
+    "newsletter": {
+      "name": "Бюлетин",
+      "blocks": {
+        "email_form": {
+          "name": "Формуляр за имейл"
+        },
+        "social_list": {
+          "name": "Списък със социални мрежи"
+        }
+      },
+      "presets": {
+        "name": "Бюлетин"
+      }
+    },
+    "related-products": {
+      "name": "Свързани продукти",
+      "settings": {
+        "products_to_show": {
+          "label": "Максимален брой продукти за показване"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Наскоро разгледани продукти",
+      "presets": {
+        "name": "Наскоро разгледани продукти"
+      }
+    },
+    "quote": {
+      "name": "Цитат",
+      "settings": {
+        "icon_color": {
+          "label": "Цвят на иконата"
+        },
+        "content": {
+          "label": "Съдържание на цитата"
+        },
+        "author_name": {
+          "label": "Име на автора"
+        },
+        "author_role": {
+          "label": "Роля на автора"
+        },
+        "author_image": {
+          "label": "Изображение на автора",
+          "info": "Препоръчва се 50 x 50px .jpg"
+        }
+      },
+      "presets": {
+        "name": "Цитат"
+      }
+    },
+    "team": {
+      "name": "Екип",
+      "blocks": {
+        "member": {
+          "name": "Член",
+          "settings": {
+            "member_image": {
+              "label": "Изображение на члена",
+              "info": "Препоръчва се 200 x 200px .jpg"
+            },
+            "member_name": {
+              "label": "Име на члена"
+            },
+            "member_role": {
+              "label": "Роля на члена"
+            },
+            "header_social": {
+              "content": "Социални профили"
+            },
+            "member_facebook": {
+              "label": "URL адрес на Facebook профила"
+            },
+            "member_instagram": {
+              "label": "URL адрес на Instagram профила"
+            },
+            "member_linkedin": {
+              "label": "URL адрес на LinkedIn профила"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Екип"
+      }
+    },
+    "milestones": {
+      "name": "Етапи",
+      "settings": {
+        "spot_color": {
+          "label": "Цвят на акцента"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Стъпка",
+          "settings": {
+            "year": {
+              "label": "Година"
+            },
+            "content": {
+              "label": "Описание"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Етапи"
+      }
+    },
+    "highlight-features": {
+      "name": "Акцентирани характеристики",
+      "settings": {
+        "image": {
+          "info": "Препоръчва се 600 x 600px .jpg"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Акцент",
+          "settings": {
+            "vertical_position": {
+              "label": "Вертикална позиция"
+            },
+            "horizontal_position": {
+              "label": "Хоризонтална позиция"
+            },
+            "position": {
+              "label": "Позиция",
+              "options__1": {
+                "label": "Ляво"
+              },
+              "options__2": {
+                "label": "Дясно"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Акцентирани характеристики"
+      }
+    },
+    "steps": {
+      "name": "Стъпки",
+      "blocks": {
+        "step": {
+          "name": "Стъпка",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 200 x 200px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Стъпки"
+      }
+    },
+    "media-wall": {
+      "name": "Медийна стена",
+      "blocks": {
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 480 x 640px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Видео"
+        }
+      },
+      "presets": {
+        "name": "Медийна стена"
+      }
+    },
+    "download-list": {
+      "name": "Списък за изтегляне",
+      "blocks": {
+        "file": {
+          "name": "Файл",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 100 x 100px .jpg"
+            },
+            "name": {
+              "label": "Име на файл"
+            },
+            "link": {
+              "info": "Въведете адреса на връзката към файла"
+            },
+            "size": {
+              "label": "Размер на файла",
+              "info": "Единица: MB"
+            },
+            "update": {
+              "label": "Дата на актуализация",
+              "info": "Например, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Списък за изтегляне"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Вграден заглавен образ",
+      "presets": {
+        "name": "Вграден заглавен образ"
+      }
+    },
+    "flexible-images": {
+      "name": "Гъвкави изображения",
+      "blocks": {
+        "image": {
+          "name": "Изображение"
+        }
+      },
+      "presets": {
+        "name": "Гъвкави изображения"
+      }
+    },
+    "reading-text": {
+      "name": "Текст за четене",
+      "settings": {
+        "heading": {
+          "info": "Това съдържание ще бъде използвано за анимация"
+        },
+        "header_animation": {
+          "content": "Настройки на анимационния ефект"
+        },
+        "animation": {
+          "label": "Анимационен ефект",
+          "options__1": {
+            "label": "Появяване"
+          },
+          "options__2": {
+            "label": "Задълбочаване"
+          },
+          "options__3": {
+            "label": "Промяна на цвета"
+          },
+          "options__4": {
+            "label": "Изрязване"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Настройки на ефекта за промяна на цвета"
+        },
+        "color_before": {
+          "label": "Оригинален цвят"
+        },
+        "color_after": {
+          "label": "Цвят на ефекта"
+        }
+      },
+      "presets": {
+        "name": "Текст за четене"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Пазарувайте от емисията",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Активиране на плаващ прозорец"
+        },
+        "floating_window_position": {
+          "label": "Позиция на плаващия прозорец",
+          "options__1": {
+            "label": "Долу вляво"
+          },
+          "options__2": {
+            "label": "Долу вдясно"
+          }
+        },
+        "header_social_info": {
+          "content": "Социална информация"
+        },
+        "show_social_info": {
+          "label": "Показване на социална информация"
+        },
+        "social_avatar": {
+          "label": "Социален аватар"
+        },
+        "social_nickname": {
+          "label": "Псевдоним"
+        },
+        "social_username": {
+          "label": "Потребителско име"
+        },
+        "header_follow_button": {
+          "content": "Настройки на бутона за следване"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Емисия",
+          "settings": {
+            "product": {
+              "info": "Ефективно, когато е активиран плаващ прозорец"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Пазарувайте от емисията"
+      }
+    },
+    "main-product": {
+      "name": "Информация за продукта",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Наличност за вземане"
+        },
+        "gift": {
+          "name": "Подарък",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Как да добавите подарък"
+            },
+            "paragraph_how_to_add": {
+              "content": "Можете да добавяте подаръци към продукти или варианти на продукти. Към всеки продукт или вариант могат да бъдат добавени максимум 6 подаръка. Подаръците трябва да бъдат добавени чрез метаполета. За повече подробности, моля, вижте [документацията](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Горна разделителна линия"
+            },
+            "show_separator_line": {
+              "label": "Показване на горна разделителна линия"
+            },
+            "header_title_settings": {
+              "content": "Настройки на заглавието"
+            },
+            "block_heading": {
+              "label": "Заглавие"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Обратно броене"
+        },
+        "payment-security": {
+          "name": "Плащане и сигурност",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Показване на значката за доверие на Shopify"
+            },
+            "show_payment_icons": {
+              "label": "Показване на икони за плащане"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Свързани категории",
+          "settings": {
+            "paragraph": {
+              "content": "Показване на всички категории, свързани с този продукт"
+            },
+            "max_to_show": {
+              "label": "Максимален брой за показване"
+            }
+          }
+        },
+        "image": {
+          "name": "Изображение",
+          "settings": {
+            "paragraph": {
+              "content": "Търговците могат да показват общи значки за доверие или промоционални изображения, за да повишат доверието на клиентите и да подчертаят специални оферти"
+            },
+            "image": {
+              "info": "Препоръчва се 600 x 300px .jpg"
+            }
+          }
+        },
+        "separator": {
+          "name": "Разделител",
+          "settings": {
+            "margin_top": {
+              "label": "Горен марж"
+            },
+            "margin_bottom": {
+              "label": "Долен марж"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Персонализиран раздел",
+          "settings": {
+            "tab_title": {
+              "label": "Заглавие на раздела"
+            },
+            "content": {
+              "label": "Персонализирано съдържание"
+            },
+            "page": {
+              "label": "Страница",
+              "info": "Има предимство пред описанието на продукта"
+            },
+            "html": {
+              "label": "HTML скрипт",
+              "info": "Има най-висок приоритет"
+            }
+          }
+        },
+        "text": {
+          "name": "Текст",
+          "settings": {
+            "text": {
+              "label": "Текстово описание"
+            }
+          }
+        },
+        "title": {
+          "name": "Заглавие",
+          "settings": {
+            "size": {
+              "label": "Размер на шрифта",
+              "options__1": {
+                "label": "Малък"
+              },
+              "options__2": {
+                "label": "Среден"
+              },
+              "options__3": {
+                "label": "Голям"
+              }
+            },
+            "header_rating": {
+              "content": "Оценка на продукта"
+            },
+            "show_rating": {
+              "label": "Показване на оценка на продукта"
+            },
+            "star_size": {
+              "label": "Размер на звездата",
+              "options__1": {
+                "label": "Малък"
+              },
+              "options__2": {
+                "label": "Среден"
+              },
+              "options__3": {
+                "label": "Голям"
+              }
+            },
+            "star_color": {
+              "label": "Цвят на звездата"
+            },
+            "enable_rating_preview": {
+              "label": "Активиране на режим на предварителен преглед",
+              "info": "Показване на симулирани данни за оценка"
+            },
+            "show_total_count": {
+              "label": "Показване на общия брой отзиви"
+            },
+            "rating_target": {
+              "label": "Идентификатор на целева котва",
+              "info": "Въведете идентификатора на целевата котва, напр. #review-details"
+            },
+            "header_vendor": {
+              "content": "Доставчик на продукта"
+            },
+            "show_vendor": {
+              "label": "Показване на доставчика"
+            }
+          }
+        },
+        "price": {
+          "name": "Цена",
+          "settings": {
+            "show_tax": {
+              "label": "Показване на данъци и информация за доставка"
+            },
+            "show_sale_badge": {
+              "label": "Показване на значка за разпродажба/изчерпана наличност"
+            },
+            "sale_badge_type": {
+              "label": "Тип значка за разпродажба",
+              "info": "Презаписва глобалната настройка за тип значка за разпродажба",
+              "options__1": {
+                "label": "Сума"
+              },
+              "options__2": {
+                "label": "Процент"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "SKU"
+        },
+        "inventory": {
+          "name": "Информация за наличност",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Праг на наличност",
+              "info": "Задайте праг за задействане на предупреждение за ниска наличност"
+            },
+            "low_stock_alert": {
+              "label": "Предупреждение за ниска наличност",
+              "info": "Използвайте [stock], за да покажете текущото количество наличност"
+            },
+            "full_stock_alert": {
+              "label": "Предупреждение за пълна наличност",
+              "info": "Използвайте [stock], за да покажете текущото количество наличност"
+            },
+            "show_percentage_bar": {
+              "label": "Показване на лента за процент"
+            },
+            "low_stock_bar_color": {
+              "label": "Цвят на лентата за ниска наличност"
+            },
+            "full_stock_bar_color": {
+              "label": "Цвят на лентата за пълна наличност"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Избор на вариант",
+          "settings": {
+            "header_default_picker": {
+              "content": "Основен избор"
+            },
+            "picker_type": {
+              "label": "Тип избор",
+              "options__1": {
+                "label": "Падащо меню"
+              },
+              "options__2": {
+                "label": "Бутон"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Скриване на недостъпните варианти"
+            },
+            "auto_dropdown": {
+              "label": "Автоматична смяна на стила",
+              "info": "Автоматично превключва към падащо меню, когато броят на опциите надвиши прага по-долу, като поддържа страницата по-чиста"
+            },
+            "dropdown_threshold": {
+              "label": "Праг на падащото меню"
+            },
+            "header_swatch_picker": {
+              "content": "Избор на мостра"
+            },
+            "enable_first_swatch_image": {
+              "label": "Показване на изображение на варианта",
+              "info": "Показване на изображение на варианта за първата опция за мостра"
+            },
+            "swatch_size": {
+              "label": "Размер на избора",
+              "options__1": {
+                "label": "Малък"
+              },
+              "options__2": {
+                "label": "Среден"
+              },
+              "options__3": {
+                "label": "Голям"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Бутони за покупка",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Показване на селектора за количество"
+            },
+            "is_selector_standalone": {
+              "label": "Показване на селектора за количество на отделен ред",
+              "info": "Автоматично ще се премести на нов ред, ако екранът е тесен"
+            },
+            "show_dynamic_checkout": {
+              "label": "Показване на динамичен бутон за плащане",
+              "info": "Показва бутона за плащане до бутона за добавяне в количката"
+            },
+            "show_notify_form": {
+              "label": "Показване на известие при повторно зареждане на склад",
+              "info": "Показва се, когато продуктът е извън наличност и не е достъпен за предварителна поръчка"
+            },
+            "show_mini_checkout": {
+              "label": "Показване на мини плащане"
+            },
+            "mini_checkout_position": {
+              "label": "Позиция на мини плащането",
+              "options__1": {
+                "label": "Отгоре"
+              },
+              "options__2": {
+                "label": "Отдолу"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Показване на поле за получател на карта за подарък",
+              "info": "Позволява на купувача да изпрати картата за подарък директно на получател"
+            }
+          }
+        },
+        "description": {
+          "name": "Описание на продукта",
+          "settings": {
+            "enable_brief": {
+              "label": "Показване на кратко описание"
+            },
+            "limit": {
+              "label": "Ограничение на знаците за кратко описание"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Разгъващ се раздел",
+          "settings": {
+            "heading": {
+              "label": "Заглавие",
+              "info": "Заглавие на сгъваемия ред."
+            },
+            "show_product_description": {
+              "label": "Показване на описанието на продукта"
+            },
+            "show_in_box_products": {
+              "label": "Показване на продуктите в кутията",
+              "info": "Моля, първо добавете продуктите в кутията. За подробности вижте [Какво има в кутията](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Съдържание"
+            },
+            "page": {
+              "label": "Страница"
+            }
+          }
+        },
+        "popup": {
+          "name": "Изскачащ прозорец",
+          "settings": {
+            "link_label": {
+              "label": "Етикет на връзката за изскачащ прозорец"
+            },
+            "content": {
+              "label": "Съдържание"
+            },
+            "page": {
+              "label": "Страница"
+            },
+            "image": {
+              "info": "Препоръчва се 600 x 600px .jpg"
+            },
+            "bind_size_picker": {
+              "label": "Свързване на избора на размер"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Списък с икони",
+          "settings": {
+            "header_icon_1": {
+              "content": "Икона 1"
+            },
+            "header_icon_2": {
+              "content": "Икона 2"
+            },
+            "header_icon_3": {
+              "content": "Икона 3"
+            },
+            "header_icon_4": {
+              "content": "Икона 4"
+            },
+            "header_icon_5": {
+              "content": "Икона 5"
+            },
+            "image": {
+              "info": "Препоръчва се 50 x 50px .jpg"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Икона с текст"
+        },
+        "custom_attribute": {
+          "name": "Персонализиран атрибут",
+          "settings": {
+            "title": {
+              "label": "Име на атрибута"
+            },
+            "value": {
+              "label": "Стойност на атрибута"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Продукт в кутия",
+          "settings": {
+            "paragraph": {
+              "content": "Това трябва да бъде поставено в разгъващ се раздел за показване. За подробна помощ за използване вижте [Продукт в кутия](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Заглавие на продукта"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Лента за индикатор за производителност",
+          "settings": {
+            "value": {
+              "label": "Стойност на индикатора"
+            },
+            "header_levels": {
+              "label": "Настройка на нивата"
+            },
+            "label_low": {
+              "label": "Нисък етикет"
+            },
+            "color_low": {
+              "label": "Нисък цвят"
+            },
+            "label_medium": {
+              "label": "Среден етикет"
+            },
+            "color_medium": {
+              "label": "Среден цвят"
+            },
+            "label_high": {
+              "label": "Висок етикет"
+            },
+            "color_high": {
+              "label": "Висок цвят"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "Очаквано време за доставка",
+          "settings": {
+            "processing_time": {
+              "label": "Време за обработка"
+            },
+            "time_variance": {
+              "label": "Отклонение във времето"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Сходен продукт",
+          "settings": {
+            "paragraph": {
+              "content": "Сходните продукти от една и съща серия могат да бъдат свързани заедно за показване. За подробни инструкции вижте [Как да създадете сходни продукти](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Име на опцията",
+              "info": "Например Червен, XXL"
+            },
+            "image": {
+              "info": "По подразбиране е избраното изображение на продукта, препоръчва се 300 x 300px .jpg"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Допълващи продукти",
+          "settings": {
+            "paragraph": {
+              "content": "Показване на продукти, които се съчетават добре с текущия продукт."
+            },
+            "top_separator": {
+              "content": "Горна разделителна линия"
+            },
+            "show_separator_line": {
+              "label": "Показване на горна разделителна линия"
+            },
+            "header_title": {
+              "content": "Настройки на заглавието"
+            },
+            "heading": {
+              "label": "Заглавие"
+            },
+            "display_settings": {
+              "content": "Настройки на дисплея"
+            },
+            "product_list_limit": {
+              "label": "Ограничение на списъка с продукти"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Настройки на медията",
+          "info": "Конфигуриране на оформлението и външния вид на медията."
+        },
+        "enable_sticky_media": {
+          "label": "Активиране на фиксирана медия на настолен компютър"
+        },
+        "media_layout": {
+          "label": "Оформление на медията",
+          "options__1": {
+            "label": "Подреждане"
+          },
+          "options__2": {
+            "label": "Карусел с миниатюри отдолу"
+          },
+          "options__3": {
+            "label": "Карусел с миниатюри отляво"
+          },
+          "options__4": {
+            "label": "Карусел с миниатюри отдясно"
+          }
+        },
+        "media_size": {
+          "label": "Размер на медията",
+          "options__1": {
+            "label": "Малък"
+          },
+          "options__2": {
+            "label": "Среден"
+          },
+          "options__3": {
+            "label": "Голям"
+          }
+        },
+        "media_position": {
+          "label": "Позиция на медията",
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Дясно"
+          }
+        },
+        "hide_variants": {
+          "label": "Скриване на други изображения на варианти",
+          "info": "Използвайте атрибута alt, за да групирате изображения по варианти, което ви позволява да показвате подходящи изображения за избрания вариант и да скривате други. За повече подробности, моля, вижте [Страница на продукта](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Активиране на автоматично пускане на видео"
+        },
+        "enable_video_looping": {
+          "label": "Активиране на циклично възпроизвеждане на видео"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Скриване на миниатюри на мобилни устройства",
+          "info": "Ефективно, когато оформлението на медията е зададено на карусел."
+        },
+        "header_tabs": {
+          "content": "Настройки на разделите"
+        },
+        "show_description_tab": {
+          "label": "Показване на раздел с описание на продукта"
+        },
+        "show_description_icon": {
+          "label": "Показване на икона за описание"
+        },
+        "header_others": {
+          "content": "Други настройки"
+        },
+        "enable_share": {
+          "label": "Активиране на споделяне"
+        },
+        "show_category_metafields": {
+          "label": "Показване на таблица с метаполета на категорията",
+          "info": "Можете да се обърнете към [Метаполета на категорията на продукта](https://help.shopify.com/manual/custom-data/metafields/category-metafields) за насоки как да добавите метаполета на категорията към продукт"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Публикация в блог",
+      "settings": {
+        "comments_per_page": {
+          "label": "Коментари на страница",
+          "info": "Ефективно само когато коментарите са активирани"
+        },
+        "aside_position": {
+          "label": "Позиция на свързаното съдържание",
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Дясно"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Свързани продукти",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Активиране на автоматична препоръка",
+              "info": "Автоматично препоръчване на свързани продукти въз основа на таговете на статията"
+            },
+            "products": {
+              "info": "Настройки на продукта за ръчна препоръка"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Свързани статии",
+          "settings": {
+            "paragraph_content": {
+              "content": "Свързаните статии ще показват други статии със същите тагове"
+            },
+            "limit": {
+              "label": "Брой показвани статии"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Реклама",
+          "settings": {
+            "image": {
+              "info": "Препоръчва се 480 x 300px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Публикации в блог",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Показване на филтър за тагове"
+        },
+        "show_tag_count": {
+          "label": "Показване на броя на статиите с тагове",
+          "info": "Включва непубликувани статии"
+        },
+        "header_featured": {
+          "content": "Настройки на препоръчана статия"
+        },
+        "badge_background_color": {
+          "label": "Цвят на фона на значката за препоръчано"
+        },
+        "badge_foreground_color": {
+          "label": "Цвят на предния план на значката за препоръчано"
+        },
+        "featured_image_right": {
+          "label": "Препоръчано изображение отдясно"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Препоръчана статия"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Основна количка"
+    },
+    "main-search": {
+      "name": "Резултати от търсенето",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Настройки на картата на продукта"
+        },
+        "paragraph_card_article": {
+          "content": "+ Настройки на картата на статията"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Колекция",
+      "settings": {
+        "show_collection_description": {
+          "label": "Показване на описанието на колекцията"
+        },
+        "background_image": {
+          "label": "Персонализирано фоново изображение"
+        },
+        "header_filter": {
+          "content": "Филтриране и сортиране"
+        },
+        "enable_sorting": {
+          "label": "Активиране на сортирането"
+        },
+        "enable_filtering": {
+          "label": "Активиране на филтрирането",
+          "info": "Персонализирайте филтрите с приложението Search and Discovery. [Научете повече](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Тип филтър",
+          "options__1": {
+            "label": "Хоризонтален"
+          },
+          "options__2": {
+            "label": "Вертикален"
+          },
+          "options__3": {
+            "label": "Чекмедже"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Настройки на вертикалното оформление"
+        },
+        "enable_sticky_filter": {
+          "label": "Активиране на фиксиран филтър"
+        },
+        "vertical_side": {
+          "label": "Позиция на филтъра",
+          "options__1": {
+            "label": "Ляво"
+          },
+          "options__2": {
+            "label": "Дясно"
+          },
+          "info": "Ефективно, когато типът филтър е зададен на Вертикален."
+        },
+        "default_expand_facets": {
+          "label": "Опции за филтър за разширяване по подразбиране",
+          "info": "Приложимо за вертикално оформление на филтъра",
+          "options__1": {
+            "label": "Няма"
+          },
+          "options__2": {
+            "label": "Разгънете първия"
+          },
+          "options__3": {
+            "label": "Разгънете всички"
+          }
+        },
+        "header_side_menu": {
+          "content": "Странично меню"
+        },
+        "paragraph_side_menu": {
+          "content": "Ефективно на настолен компютър и винаги се показва отстрани"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Реклама",
+          "settings": {
+            "paragraph": {
+              "content": "Рекламата ще се появи в края на продуктовата мрежа, ограничена до една на страница, показана в реда на добавяне"
+            },
+            "image": {
+              "info": "Препоръчва се 300 x 400px .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Подкатегория",
+          "settings": {
+            "heading": {
+              "info": "Оставете празно, за да използвате заглавието на избраната колекция"
+            },
+            "image": {
+              "info": "Препоръчва се 100 x 100px .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Страница със списък на колекциите",
+      "settings": {
+        "sort": {
+          "label": "Сортиране на колекциите по:",
+          "options__1": {
+            "label": "По азбучен ред, А-Я"
+          },
+          "options__2": {
+            "label": "По азбучен ред, Я-А"
+          },
+          "options__3": {
+            "label": "Дата, нови към стари"
+          },
+          "options__4": {
+            "label": "Дата, стари към нови"
+          },
+          "options__5": {
+            "label": "Брой продукти, от висок към нисък"
+          },
+          "options__6": {
+            "label": "Брой продукти, от нисък към висок"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Препоръчана колекция",
+          "settings": {
+            "paragraph": "Препоръчаните категории не могат да бъдат номерирани"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Страница"
+    },
+    "main-password": {
+      "name": "Основна парола"
+    },
+    "main-login": {
+      "name": "Влизане",
+      "settings": {
+        "shop_login_button": {
+          "label": "Активиране на влизане с Shop"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Поръчка"
+    },
+    "main-account": {
+      "name": "Акаунт"
+    },
+    "main-activate-account": {
+      "name": "Активиране на акаунт"
+    },
+    "main-addresses": {
+      "name": "Адреси"
+    },
+    "main-register": {
+      "name": "Регистрация"
+    },
+    "main-reset-password": {
+      "name": "Нулиране на парола"
+    }
+  }
+}

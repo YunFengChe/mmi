@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Elrendezés",
+      "settings": {
+        "enable_rtl": {
+          "label": "RTL engedélyezése",
+          "info": "Váltson jobbról balra irányú elrendezésre olyan nyelvekhez, mint az arab vagy a héber."
+        },
+        "rtl_languages": {
+          "label": "Az RTL-t támogató nyelvek",
+          "info": "Adja meg az [ISO nyelvi kódokat](https://www.loc.gov/standards/iso639-2/php/code_list.php), vesszővel elválasztva. Hagyja üresen, ha minden nyelvre alkalmazni szeretné."
+        },
+        "page_width": {
+          "label": "Oldalszélesség"
+        },
+        "enable_page_full_width": {
+          "label": "Teljes oldalszélesség engedélyezése",
+          "info": "Ha a teljes szélesség engedélyezve van, az oldalszélesség beállításai nem lesznek érvényesek"
+        },
+        "header_style": {
+          "content": "Stílus"
+        },
+        "small_corner_radius": {
+          "label": "Kis saroklekerekítés",
+          "info": "Beállítja a kis lekerekített sarkú elemek saroklekerekítését anélkül, hogy befolyásolná a teljesen kör alakú elemeket.",
+          "options__1": {
+            "label": "Kicsi"
+          },
+          "options__2": {
+            "label": "Közepes"
+          },
+          "options__3": {
+            "label": "Nagy"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Színek",
+      "settings": {
+        "header_background": {
+          "content": "Háttér"
+        },
+        "background": {
+          "label": "Háttérszín"
+        },
+        "background_gradient": {
+          "label": "Színátmenetes háttérszín",
+          "info": "Állítson be színátmenetes háttérszínt a dinamikusabb megjelenés érdekében."
+        },
+        "header_text": {
+          "content": "Szöveg"
+        },
+        "text": {
+          "label": "Szövegszín"
+        },
+        "sale_price": {
+          "label": "Akciós ár színe"
+        },
+        "header_button": {
+          "content": "Gomb"
+        },
+        "button": {
+          "label": "Elsődleges gomb háttérszíne"
+        },
+        "button_label": {
+          "label": "Elsődleges gomb feliratának színe"
+        },
+        "secondary_button_label": {
+          "label": "Másodlagos gomb szegélyének és szövegének színe"
+        },
+        "header_page_scheme": {
+          "content": "Oldal színséma"
+        },
+        "paragraph_page_scheme": {
+          "content": "A weboldalak globális színsémájának konfigurálása"
+        },
+        "header_other_colors": {
+          "content": "Egyéb színmeghatározások"
+        },
+        "color_success": {
+          "label": "Siker szín",
+          "info": "Sikeres műveletet vagy normál állapotot jelez"
+        },
+        "color_error": {
+          "label": "Hiba szín",
+          "info": "Sikertelen műveletet vagy hibaüzenetet jelez"
+        },
+        "color_warning": {
+          "label": "Figyelmeztető szín",
+          "info": "Figyelmezteti a felhasználót valamire, ami figyelmet vagy intézkedést igényel"
+        }
+      }
+    },
+    "typography": {
+      "name": "Tipográfia",
+      "settings": {
+        "font_spacing": {
+          "label": "Betűköz",
+          "options__1": {
+            "label": "Szűk"
+          },
+          "options__2": {
+            "label": "Normál"
+          },
+          "options__3": {
+            "label": "Laza"
+          },
+          "options__4": {
+            "label": "Széles"
+          }
+        },
+        "header_heading": {
+          "content": "Címsor betűtípusa"
+        },
+        "type_header_font": {
+          "label": "Betűtípus",
+          "info": "Más betűtípus kiválasztása befolyásolhatja az üzlet sebességét. [További információ a rendszerbetűtípusokról.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Szövegtörzs betűtípusa"
+        },
+        "type_body_font": {
+          "label": "Betűtípus",
+          "info": "Más betűtípus kiválasztása befolyásolhatja az üzlet sebességét. [További információ a rendszerbetűtípusokról.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Dekoratív betűtípus"
+        },
+        "type_decorative_font": {
+          "label": "Betűtípus",
+          "info": "A művészi betűtípusokat a legjobb szkript vagy nem hagyományos stílusban választani a kreativitás és az egyediség fokozása érdekében a tervezésben."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Morzsamenü",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Morzsamenü engedélyezése"
+        }
+      }
+    },
+    "animations": {
+      "name": "Animációk",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Szekciók megjelenítése görgetéskor"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Képek késleltetett betöltésének engedélyezése"
+        },
+        "lazy_loading_animation": {
+          "label": "Késleltetett betöltés animáció",
+          "options__1": {
+            "label": "Pixel"
+          },
+          "options__2": {
+            "label": "Lélegzés"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Szekciófejléc",
+      "settings": {
+        "section_alignment": {
+          "label": "Tartalom igazítása"
+        },
+        "section_title_size": {
+          "label": "Cím mérete",
+          "options__1": {
+            "label": "Kicsi"
+          },
+          "options__2": {
+            "label": "Közepes"
+          },
+          "options__3": {
+            "label": "Nagy"
+          },
+          "options__4": {
+            "label": "Extra nagy"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Cím nagybetűs"
+        },
+        "section_title_decorative": {
+          "label": "Dekoratív cím"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Alsó vonal megjelenítése"
+        },
+        "section_button_arrow": {
+          "label": "A gomb nyilat mutat"
+        }
+      }
+    },
+    "cards": {
+      "name": "Termékkártyák",
+      "settings": {
+        "header_media": {
+          "content": "Termékkép beállításai"
+        },
+        "card_media_padding": {
+          "label": "Képpadding",
+          "info": "Alkalmas a tartalmat körbefuttató termékkártyákhoz"
+        },
+        "card_media_background_alpha": {
+          "label": "Háttér átlátszósága",
+          "info": "Állítsa be az átlátszó képek hátterének átlátszatlansági szintjét"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Vidd fölé az egérmutatót a második kép megjelenítéséhez"
+        },
+        "card_hover_effect": {
+          "label": "Képátmenet animáció",
+          "options__1": {
+            "label": "Áttűnés"
+          },
+          "options__2": {
+            "label": "Tolás"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Gyártó megjelenítése"
+        },
+        "card_truncate_title": {
+          "label": "Cím hosszának korlátozása"
+        },
+        "card_enable_quick_add": {
+          "label": "Gyors hozzáadás gomb engedélyezése"
+        },
+        "card_quick_add_icon": {
+          "label": "Gyors hozzáadás ikon",
+          "options__1": {
+            "label": "Szem"
+          },
+          "options__2": {
+            "label": "Táska"
+          },
+          "options__3": {
+            "label": "Kosár"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Szín-/Képválasztó beállítások"
+        },
+        "card_enable_color_swatch": {
+          "label": "Szín-/képválasztó engedélyezése"
+        },
+        "card_color_swatch_type": {
+          "label": "Minta előnézeti típusa",
+          "options__1": {
+            "label": "Változat képe"
+          },
+          "options__2": {
+            "label": "Szín"
+          }
+        },
+        "header_card_rating": {
+          "content": "Termékértékelési beállítások"
+        },
+        "card_show_rating": {
+          "label": "Termékértékelés megjelenítése"
+        },
+        "card_star_size": {
+          "label": "Csillag mérete",
+          "options": {
+            "small": "Kicsi",
+            "medium": "Közepes",
+            "large": "Nagy"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Pontszám megjelenítése"
+        },
+        "enable_rating_preview": {
+          "label": "Előnézeti mód engedélyezése",
+          "info": "Szimulált értékelési adatok megjelenítése"
+        }
+      }
+    },
+    "badge": {
+      "name": "Jelvények",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Akciós jelvény beállításai"
+        },
+        "enable_sale_badge": {
+          "label": "Akciós jelvény engedélyezése"
+        },
+        "sale_badge_type": {
+          "label": "Akciós jelvény típusa",
+          "options__1": {
+            "label": "Szöveg"
+          },
+          "options__2": {
+            "label": "Összeg"
+          },
+          "options__3": {
+            "label": "Százalék"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Ajándék jelvény beállításai"
+        },
+        "enable_gift_badge": {
+          "label": "Ajándék jelvény engedélyezése"
+        },
+        "header_new_badge": {
+          "content": "Új jelvény beállításai"
+        },
+        "enable_new_badge": {
+          "label": "Új jelvény engedélyezése"
+        },
+        "new_label_basis": {
+          "label": "Új címke alapja",
+          "options__1": {
+            "label": "Közzétételi napok"
+          },
+          "options__2": {
+            "label": "Címke"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Új jelvény címkéje",
+          "info": "Akkor érvényes, ha az új címke alapja „Címke” értékre van állítva"
+        },
+        "new_product_days": {
+          "label": "Új termék napok",
+          "info": "Állítsa be a napok számát, amennyi idő elteltével egy termék újnak számít. Akkor érvényes, ha az új címke alapja „Közzétételi napok” értékre van állítva. Az ezen az időkereten belül közzétett termékek „Új” jelzéssel lesznek ellátva",
+          "options__1": {
+            "label": "7 nap"
+          },
+          "options__2": {
+            "label": "14 nap"
+          },
+          "options__3": {
+            "label": "30 nap"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Előrendelési jelvény beállításai"
+        },
+        "enable_preorder_badge": {
+          "label": "Előrendelési jelvény engedélyezése",
+          "info": "Ha az előrendelési jelvény engedélyezve van, a termékoldalon az előrendelési gomb is megjelenik (ha a termék megfelel az előrendelési feltételeknek)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Limitált kiadású jelvény beállításai"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Limitált kiadású jelvény engedélyezése"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Limitált kiadású termék címkéje",
+          "info": "Adja meg a termék címkéjét a limitált kiadású jelvény megjelenítéséhez"
+        },
+        "header_custom_badge": {
+          "content": "Egyéni jelvény beállításai"
+        },
+        "paragraph_custom_badge": {
+          "content": "Adjon címkéket a termékekhez _badge_name formátumban"
+        },
+        "enable_custom_badge": {
+          "label": "Egyéni jelvény engedélyezése"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Közösségi média",
+      "settings": {
+        "header_share": {
+          "content": "Közösségi megosztás beállításai"
+        },
+        "enable_share_facebook": {
+          "label": "Megosztás engedélyezése a Facebookon"
+        },
+        "enable_share_twitter": {
+          "label": "Megosztás engedélyezése a Twitteren"
+        },
+        "enable_share_pinterest": {
+          "label": "Megosztás engedélyezése a Pinteresten"
+        },
+        "enable_share_linkedin": {
+          "label": "Megosztás engedélyezése a Linkedinen"
+        },
+        "header_socials": {
+          "content": "Saját közösségi fiókjaim"
+        },
+        "social_twitter_link": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "Tumblr",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "Snapchat",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "Linkedin",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "Reddit",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "Discord",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "BlueSky",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Keresési viselkedés",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Keresési javaslatok engedélyezése"
+        },
+        "search_popular_keywords": {
+          "label": "Népszerű keresési kulcsszavak",
+          "info": "Több kulcsszót vesszővel válassz el"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Pénznem formátuma",
+      "settings": {
+        "content": "Pénznemkódok",
+        "paragraph": "A kosár és a pénztár árai mindig pénznemkódokat mutatnak. Példa: 1,00 USD.",
+        "currency_code_enabled": {
+          "label": "Pénznemkódok megjelenítése"
+        }
+      }
+    },
+    "cart": {
+      "name": "Kosár beállításai",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Buborék stílusa",
+          "options__1": {
+            "label": "Kosár"
+          },
+          "options__2": {
+            "label": "Keret"
+          },
+          "options__3": {
+            "label": "Szöveg"
+          },
+          "options__4": {
+            "label": "Táska"
+          }
+        },
+        "cart_type": {
+          "label": "Kosár típusa",
+          "drawer": {
+            "label": "Fiók"
+          },
+          "page": {
+            "label": "Oldal"
+          }
+        },
+        "show_vendor": {
+          "label": "Gyártó megjelenítése"
+        },
+        "show_cart_note": {
+          "label": "Kosárjegyzet engedélyezése"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Ajándékcsomagolási termék",
+          "info": "Adjon hozzá egy terméket, hogy ajándékcsomagolási lehetőséget biztosítson a kosár oldalon"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Szállítási becslés megjelenítése"
+        },
+        "enable_cart_apply_code": {
+          "label": "Kedvezménykód alkalmazásának engedélyezése"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Ingyenes szállítási folyamatjelző sáv"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Ingyenes szállítási folyamatjelző sáv engedélyezése"
+        },
+        "paragraph_no_free": {
+          "content": "+ Az ingyenes szállítás nem teljesült"
+        },
+        "paragraph_free": {
+          "content": "+ Az ingyenes szállítás teljesült"
+        },
+        "shipping_text_color": {
+          "label": "Sávszöveg színe"
+        },
+        "shipping_bar_color": {
+          "label": "Sáv háttérszíne"
+        },
+        "free_shipping_threshold": {
+          "label": "Ingyenes szállítási küszöbérték",
+          "info": "Adjon meg egy egész számot a bolt alapértelmezett pénznemében; automatikusan átvált más pénznemekre."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Konfetti ünnepi effektus engedélyezése",
+          "info": "A konfetti ünnepi effektus akkor aktiválódik, amikor a kosár eléri az ingyenes szállítási összeget"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Favicon kép",
+          "info": "32 x 32 képpontra lesz kicsinyítve"
+        }
+      }
+    },
+    "others": {
+      "name": "Egyéb",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Cím villogó effektus engedélyezése",
+          "info": "Változtassa meg a böngésző fülének címét, amikor az oldal inaktív, hogy felhívja a figyelmet"
+        },
+        "enable_festival_effect": {
+          "label": "Fesztivál effektus engedélyezése"
+        },
+        "festival": {
+          "label": "Fesztivál",
+          "options__1": {
+            "label": "Karácsony"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Fejléc átfedés engedélyezése"
+        },
+        "header_overlay_position": {
+          "label": "Fejléc átfedés pozíciója",
+          "options__1": {
+            "label": "Felül"
+          },
+          "options__2": {
+            "label": "Alul"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Logó átfedés engedélyezése"
+        },
+        "enable_christmas_snow": {
+          "label": "Karácsonyi hó engedélyezése"
+        },
+        "christmas_snow_duration": {
+          "label": "Hó időtartama"
+        },
+        "enable_footer_overlay": {
+          "label": "Lábléc átfedés engedélyezése"
+        },
+        "cursor_style": {
+          "label": "Kurzor stílusa",
+          "options__1": {
+            "label": "Alapértelmezett"
+          },
+          "options__2": {
+            "label": "Karácsonyi harisnya"
+          },
+          "options__3": {
+            "label": "Mikulás sapka"
+          },
+          "options__4": {
+            "label": "Hópehely"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Termékmegjelenítés",
+        "media-layout": "Média és elrendezés",
+        "content-info": "Tartalom és információ",
+        "forms-interaction": "Űrlapok és interakció",
+        "navigation-search": "Navigáció és keresés",
+        "functional-widgets": "Funkcionális widgetek",
+        "team-social-proof": "Csapat és társadalmi bizonyíték",
+        "custom-advanced": "Egyedi és haladó"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Teljes szélesség engedélyezése"
+        },
+        "grid": {
+          "header_content": "Rács beállításai",
+          "paragraph_content": "+ Rács beállításai",
+          "label": "Rács"
+        },
+        "list": {
+          "header_content": "Lista beállításai",
+          "paragraph_content": "+ Lista beállításai",
+          "label": "Lista"
+        },
+        "slider": {
+          "header_content": "Csúszka beállításai",
+          "paragraph_content": "+ Csúszka beállításai",
+          "label": "Csúszka"
+        },
+        "scroll": {
+          "header_content": "Görgetés beállításai",
+          "paragraph_content": "+ Görgetés beállításai",
+          "label": "Görgetés"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Asztali gépen érvényes"
+        },
+        "show": {
+          "label": "Megjelenítés asztali gépen"
+        }
+      },
+      "mobile": {
+        "header_content": "Mobil beállítások",
+        "hide": {
+          "label": "Elrejtés mobilon"
+        },
+        "show": {
+          "label": "Megjelenítés mobilon"
+        },
+        "effect": {
+          "info": "Mobilon érvényes"
+        },
+        "disable_animation_effect": {
+          "label": "Animáció letiltása mobilon"
+        }
+      },
+      "animation": {
+        "content": "Animációk",
+        "image_behavior": {
+          "label": "Kép viselkedése",
+          "options__1": {
+            "label": "Nincs"
+          },
+          "options__2": {
+            "label": "Környezeti mozgás"
+          },
+          "options__3": {
+            "label": "Rögzített háttérpozíció"
+          },
+          "options__4": {
+            "label": "Nagyítás görgetéskor"
+          },
+          "options__5": {
+            "label": "Parallax görgetés"
+          },
+          "info": "A zoom és a parallax effektusok le vannak tiltva mobilon a teljesítmény javítása érdekében."
+        }
+      },
+      "padding": {
+        "header_content": "Szakasz margója",
+        "padding_top": {
+          "label": "Felső margó"
+        },
+        "padding_bottom": {
+          "label": "Alsó margó"
+        }
+      },
+      "margin": {
+        "header_content": "Szakasz margója",
+        "margin_top": {
+          "label": "Felső margó"
+        },
+        "margin_bottom": {
+          "label": "Alsó margó"
+        }
+      },
+      "spacing": "Térköz",
+      "colors": {
+        "header_content": "Színbeállítások",
+        "scheme": {
+          "label": "Színséma"
+        },
+        "foreground": {
+          "label": "Előtérszín"
+        },
+        "background": {
+          "label": "Háttérszín"
+        },
+        "enable_custom_color": {
+          "label": "Egyéni szín engedélyezése"
+        },
+        "custom_color": {
+          "label": "Egyéni szín"
+        }
+      },
+      "position": {
+        "label": "Pozíció",
+        "options__1": {
+          "label": "Bal felső"
+        },
+        "options__2": {
+          "label": "Középső felső"
+        },
+        "options__3": {
+          "label": "Jobb felső"
+        },
+        "options__4": {
+          "label": "Bal középső"
+        },
+        "options__5": {
+          "label": "Középső középső"
+        },
+        "options__6": {
+          "label": "Középső jobb"
+        },
+        "options__7": {
+          "label": "Bal alsó"
+        },
+        "options__8": {
+          "label": "Középső alsó"
+        },
+        "options__9": {
+          "label": "Jobb alsó"
+        }
+      },
+      "text-alignment": {
+        "label": "Tartalom igazítása"
+      },
+      "text-content": {
+        "header_content": "Címsor és leírás",
+        "caption": {
+          "label": "Felirat"
+        },
+        "heading": {
+          "label": "Címsor",
+          "decorative": {
+            "label": "Dekoratív címsor"
+          },
+          "hollow": {
+            "label": "Üreges betűtípus"
+          },
+          "size": {
+            "label": "Címsor mérete",
+            "options__1": {
+              "label": "Kicsi"
+            },
+            "options__2": {
+              "label": "Közepes"
+            },
+            "options__3": {
+              "label": "Nagy"
+            },
+            "options__4": {
+              "label": "Extra nagy"
+            }
+          },
+          "uppercase": {
+            "label": "Címsor nagybetűs"
+          },
+          "color": {
+            "label": "Címsor színe"
+          }
+        },
+        "description": {
+          "label": "Leírás"
+        },
+        "effect": {
+          "label": "Szövegeffektus",
+          "options__1": {
+            "label": "Nincs"
+          },
+          "options__2": {
+            "label": "Árnyék"
+          },
+          "options__3": {
+            "label": "Háttér"
+          }
+        },
+        "limit_description_height": {
+          "label": "Leírás magasságának korlátozása"
+        }
+      },
+      "content": {
+        "header_content": "Tartalmi beállítások",
+        "content_width": {
+          "label": "Tartalom szélessége",
+          "options__1": {
+            "label": "Keskeny"
+          },
+          "options__2": {
+            "label": "Normál"
+          },
+          "options__3": {
+            "label": "Széles"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Kártya beállítások",
+        "card_size": {
+          "label": "Kártya mérete",
+          "options_1": {
+            "label": "Kicsi"
+          },
+          "options_2": {
+            "label": "Közepes"
+          },
+          "options_3": {
+            "label": "Nagy"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Kártya burkoló megjelenítése"
+        },
+        "card_wrapper_scheme": {
+          "label": "Burkoló színséma"
+        }
+      },
+      "columns": {
+        "label": "Oszlopok száma",
+        "options__1": {
+          "label": "1 oszlop"
+        },
+        "options__2": {
+          "label": "2 oszlop"
+        },
+        "options__3": {
+          "label": "3 oszlop"
+        },
+        "options__4": {
+          "label": "4 oszlop"
+        }
+      },
+      "banner": {
+        "header_content": "Banner beállítások",
+        "top_content": "Felső banner beállítások",
+        "height": {
+          "label": "Banner magassága",
+          "options__1": {
+            "label": "Kicsi",
+            "info": "1800 x 600px .jpg ajánlott"
+          },
+          "options__2": {
+            "label": "Közepes",
+            "info": "1800 x 800px .jpg ajánlott"
+          },
+          "options__3": {
+            "label": "Nagy",
+            "info": "1800 x 1000px .jpg ajánlott"
+          },
+          "options__4": {
+            "label": "Alkalmazkodás"
+          },
+          "options__5": {
+            "label": "Keskeny",
+            "info": "1800 x 300px .jpg ajánlott"
+          }
+        },
+        "height_mobile": {
+          "info": "640 x 960px .jpg ajánlott"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Morzsák megjelenítése"
+        }
+      },
+      "icon": {
+        "label": "Ikon",
+        "groups": {
+          "shop": "Bolt",
+          "shipping": "Szállítás",
+          "order": "Rendelés",
+          "communication": "Kommunikáció",
+          "tech": "Technológia",
+          "food_drink": "Étel és ital",
+          "clothing": "Ruházat",
+          "sports": "Sportok",
+          "others": "Egyéb"
+        },
+        "options__1": {
+          "label": "Nincs"
+        },
+        "options__2": {
+          "label": "Kosár"
+        },
+        "options__3": {
+          "label": "Kívánság"
+        },
+        "options__4": {
+          "label": "Akció"
+        },
+        "options__5": {
+          "label": "Új"
+        },
+        "options__6": {
+          "label": "Népszerű"
+        },
+        "options__7": {
+          "label": "Ajándék"
+        },
+        "options__8": {
+          "label": "Teherautó"
+        },
+        "options__9": {
+          "label": "Repülő"
+        },
+        "options__10": {
+          "label": "Gőzhajó"
+        },
+        "options__11": {
+          "label": "Nyomon követés"
+        },
+        "options__12": {
+          "label": "Visszaküldés"
+        },
+        "options__13": {
+          "label": "Visszatérítés"
+        },
+        "options__14": {
+          "label": "Biztonság"
+        },
+        "options__15": {
+          "label": "Kártya"
+        },
+        "options__16": {
+          "label": "Pénz"
+        },
+        "options__17": {
+          "label": "Telefon"
+        },
+        "options__18": {
+          "label": "E-mail"
+        },
+        "options__19": {
+          "label": "Csevegés"
+        },
+        "options__20": {
+          "label": "24 óra"
+        },
+        "options__21": {
+          "label": "Szolgáltatás"
+        },
+        "options__22": {
+          "label": "Kérdés"
+        },
+        "options__23": {
+          "label": "Küldés"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Kamera"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Nyomtatás"
+        },
+        "options__30": {
+          "label": "Szkennelés"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Alma"
+        },
+        "options__33": {
+          "label": "Répa"
+        },
+        "options__34": {
+          "label": "Citrom"
+        },
+        "options__35": {
+          "label": "Burger"
+        },
+        "options__36": {
+          "label": "Torta"
+        },
+        "options__37": {
+          "label": "Kávé"
+        },
+        "options__38": {
+          "label": "Tej"
+        },
+        "options__39": {
+          "label": "Sör"
+        },
+        "options__40": {
+          "label": "Jégkrém"
+        },
+        "options__41": {
+          "label": "Villa és kanál"
+        },
+        "options__42": {
+          "label": "Gyémánt"
+        },
+        "options__43": {
+          "label": "Óra"
+        },
+        "options__44": {
+          "label": "Vonalzó"
+        },
+        "options__45": {
+          "label": "Szem"
+        },
+        "options__46": {
+          "label": "Csengő"
+        },
+        "options__47": {
+          "label": "Fény"
+        },
+        "options__48": {
+          "label": "Akkumulátor"
+        },
+        "options__49": {
+          "label": "Csillag"
+        },
+        "options__50": {
+          "label": "Könyv"
+        },
+        "options__51": {
+          "label": "Ruha"
+        },
+        "options__52": {
+          "label": "Nadrág"
+        },
+        "options__53": {
+          "label": "Cipő"
+        },
+        "options__54": {
+          "label": "Kalap"
+        },
+        "options__55": {
+          "label": "Szoknya"
+        },
+        "options__56": {
+          "label": "Felsők"
+        },
+        "options__57": {
+          "label": "Rövidnadrág"
+        },
+        "options__58": {
+          "label": "Zokni"
+        },
+        "options__59": {
+          "label": "Táska"
+        },
+        "options__60": {
+          "label": "Futás"
+        },
+        "options__61": {
+          "label": "Súlyemelés"
+        },
+        "options__62": {
+          "label": "Úszás"
+        },
+        "options__63": {
+          "label": "Kerékpározás"
+        },
+        "options__64": {
+          "label": "Jóga"
+        },
+        "options__65": {
+          "label": "Síelés"
+        },
+        "options__66": {
+          "label": "Naptár"
+        }
+      },
+      "media": {
+        "header_content": "Média beállítások",
+        "media_fit": {
+          "label": "Média illesztése",
+          "options__1": {
+            "label": "Kitöltés"
+          },
+          "options__2": {
+            "label": "Tartalmazás"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Kép beállítások",
+        "image_picker": {
+          "label": "Kép kiválasztása"
+        },
+        "show_image": {
+          "label": "Kép megjelenítése"
+        },
+        "show_background_image": {
+          "label": "Háttérkép megjelenítése"
+        },
+        "background_image_picker": {
+          "label": "Háttérkép"
+        },
+        "image_fixed": {
+          "label": "Rögzített kép pozíció"
+        },
+        "image_opacity": {
+          "label": "Kép átlátszósága"
+        },
+        "image_blur": {
+          "label": "Kép elmosása"
+        },
+        "image_overlay_opacity": {
+          "label": "Képfedvény átlátszósága"
+        },
+        "image_width": {
+          "label": "Kép szélessége",
+          "options__1": {
+            "label": "Kicsi"
+          },
+          "options__2": {
+            "label": "Közepes"
+          },
+          "options__3": {
+            "label": "Nagy"
+          }
+        },
+        "image_height": {
+          "label": "Kép magassága",
+          "options__1": {
+            "label": "Kicsi"
+          },
+          "options__2": {
+            "label": "Közepes"
+          },
+          "options__3": {
+            "label": "Nagy"
+          },
+          "options__4": {
+            "label": "Alkalmazkodás"
+          }
+        },
+        "image_ratio": {
+          "label": "Kép aránya",
+          "options__1": {
+            "label": "Négyzet (1:1)"
+          },
+          "options__2": {
+            "label": "Álló (4:5)"
+          },
+          "options__3": {
+            "label": "Fekvő (8:5)"
+          },
+          "options__4": {
+            "label": "Panoráma (16:9)"
+          },
+          "options__5": {
+            "label": "Keskeny (20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Videó beállítások",
+        "video": {
+          "label": "Videó",
+          "info": "Javasoljuk, hogy 10-15 másodperces rövid videókat töltsön fel a betöltési sebesség és a felhasználói élmény optimalizálása érdekében."
+        },
+        "video_url": {
+          "label": "Videó URL beágyazása",
+          "info": "Használjon YouTube vagy Vimeo URL-t"
+        },
+        "enable_controls": {
+          "label": "Videóvezérlők engedélyezése"
+        },
+        "enable_autoload": {
+          "label": "Videó automatikus betöltésének engedélyezése",
+          "info": "Érdemes letiltani a SEO javítása érdekében, ha a videó az első képernyő fő területén található."
+        },
+        "enable_looping": {
+          "label": "Videó ismétlésének engedélyezése"
+        },
+        "cover_image": {
+          "label": "Borítókép"
+        },
+        "video_overlay_opacity": {
+          "label": "Videófedvény átlátszósága"
+        },
+        "video_width": {
+          "label": "Videó szélessége"
+        },
+        "video_height": {
+          "label": "Videó magassága"
+        }
+      },
+      "seo": {
+        "header_content": "SEO optimalizálás",
+        "seo_title": {
+          "label": "Szekció címe",
+          "info": "Segít az eszközöknek leírni ezt a szekciót, javítva a SEO pontszámokat"
+        },
+        "if_as_main_area": {
+          "label": "Fő területként az első képernyőn",
+          "info": "Ha a hajtás feletti fő területként van beállítva, akkor optimalizálva lesz a SEO pontszám javítása érdekében. Tudjon meg többet a [LCP](https://web.dev/articles/lcp) témáról"
+        }
+      },
+      "collection": {
+        "label": "Termékkollekció kiválasztása"
+      },
+      "url": {
+        "label": "Hivatkozás kiválasztása"
+      },
+      "link-list": {
+        "label": "Menü"
+      },
+      "social-list": {
+        "header_content": "Közösségi beállítások",
+        "show_social": {
+          "label": "Közösségi megjelenítése"
+        },
+        "social_style": {
+          "label": "Közösségi stílus",
+          "options__1": {
+            "label": "Ikon"
+          },
+          "options__2": {
+            "label": "Szegély"
+          },
+          "options__3": {
+            "label": "Burkolat"
+          }
+        },
+        "social_type": {
+          "label": "Közösségi típus"
+        }
+      },
+      "product-list": {
+        "label": "Terméklista kiválasztása"
+      },
+      "product": {
+        "label": "Termék kiválasztása"
+      },
+      "article": {
+        "label": "Cikk kiválasztása"
+      },
+      "blog": {
+        "label": "Blog kiválasztása"
+      },
+      "slider": {
+        "header_content": "Csúszka beállításai",
+        "paragraph_content": "+ Csúszka beállításai",
+        "enable_desktop_slider": {
+          "label": "Csúszka engedélyezése asztali gépen"
+        },
+        "enable_mobile_slider": {
+          "label": "Csúszka engedélyezése mobilon"
+        },
+        "enable_slider_overlay": {
+          "label": "Csúszka fedvény engedélyezése"
+        },
+        "auto_rotate": {
+          "label": "Automatikus lejátszás engedélyezése"
+        },
+        "change_slides_speed": {
+          "label": "Automatikus lejátszási időköz"
+        },
+        "show_nav_buttons": {
+          "label": "Navigációs gombok megjelenítése"
+        },
+        "nav_button_style": {
+          "label": "Navigációs gomb stílusa",
+          "options__1": {
+            "label": "Egyszerű"
+          },
+          "options__2": {
+            "label": "Szegély"
+          },
+          "options__3": {
+            "label": "Tömör"
+          },
+          "options__4": {
+            "label": "Lebegő"
+          }
+        },
+        "show_page_dots": {
+          "label": "Oldaltöréspontok megjelenítése"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Oldaltörés stílusa",
+          "options__1": {
+            "label": "Oldaltörő"
+          },
+          "options__2": {
+            "label": "További betöltése"
+          },
+          "options__3": {
+            "label": "Végtelen betöltés"
+          }
+        },
+        "items_per_page": {
+          "label": "Elemek oldalanként"
+        }
+      },
+      "button": {
+        "header_content": "Gomb beállításai",
+        "header_primary_content": "Elsődleges gomb",
+        "header_secondary_content": "Másodlagos gomb",
+        "show_button": {
+          "label": "Gomb megjelenítése"
+        },
+        "button_label": {
+          "label": "Gombfelirat",
+          "info": "Hagyja üresen a gomb elrejtéséhez"
+        },
+        "button_link": {
+          "label": "Gomb hivatkozása"
+        },
+        "button_style": {
+          "label": "Gomb stílusa",
+          "options__1": {
+            "label": "Elsődleges"
+          },
+          "options__2": {
+            "label": "Másodlagos"
+          }
+        },
+        "button_arrow": {
+          "label": "A gomb nyilat mutat"
+        }
+      },
+      "newsletter": {
+        "header_content": "Hírlevél",
+        "show_newsletter": {
+          "label": "Hírlevél megjelenítése",
+          "info": "Minden feliratkozás létrehoz egy ügyfelet az áruházában."
+        },
+        "input_style": {
+          "label": "Bemeneti stílus",
+          "options__1": {
+            "label": "Normál"
+          },
+          "options__2": {
+            "label": "Vonal"
+          },
+          "options__3": {
+            "label": "Különálló"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Szerző",
+        "name": {
+          "label": "Szerző neve"
+        },
+        "avatar": {
+          "label": "Szerző avatárja"
+        },
+        "show_verified": {
+          "label": "Ellenőrzött megjelenítése"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Kedvezménykód"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Alapértelmezett kibontás"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Ajánlott termékek megjelenítése"
+        },
+        "type": {
+          "label": "Ajánlási módszer",
+          "info": "Az intelligens ajánlások automatikusan kapcsolódó termékeket javasolnak a legutóbbi böngészési előzmények alapján",
+          "options__1": {
+            "label": "Intelligens"
+          },
+          "options__2": {
+            "label": "Kézi"
+          }
+        },
+        "header_auto": {
+          "content": "Intelligens ajánlási beállítások"
+        },
+        "paragraph_auto": {
+          "content": "+ Intelligens ajánlási beállítások"
+        },
+        "auto_limit": {
+          "label": "A megjelenítendő termékek maximális száma"
+        },
+        "header_manual": {
+          "content": "Kézi ajánlási beállítások"
+        },
+        "paragraph_manual": {
+          "content": "+ Kézi ajánlási beállítások"
+        }
+      }
+    },
+    "apps": {
+      "name": "Alkalmazások",
+      "settings": {
+        "include_margins": {
+          "label": "A szakasz margói legyenek azonosak a témával"
+        }
+      },
+      "presets": {
+        "name": "Alkalmazások"
+      }
+    },
+    "breadcrumb": {
+      "name": "Morzsamenü"
+    },
+    "announcement-bar": {
+      "name": "Értesítési sáv",
+      "settings": {
+        "social_media": {
+          "content": "Közösségi média"
+        },
+        "show_social": {
+          "label": "Közösségi média megjelenítése"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Értesítés",
+          "settings": {
+            "content": {
+              "label": "Értesítés"
+            },
+            "link": {
+              "label": "Hivatkozás"
+            }
+          }
+        },
+        "link": {
+          "name": "Gyorshivatkozás",
+          "settings": {
+            "text": {
+              "label": "Szöveg"
+            },
+            "link": {
+              "label": "Hivatkozás"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Értesítési sáv"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Zökkenőmentes görgetés",
+      "settings": {
+        "direction": {
+          "label": "Görgetés iránya",
+          "options__1": {
+            "label": "Balra"
+          },
+          "options__2": {
+            "label": "Jobbra"
+          }
+        },
+        "gap": {
+          "label": "Cellatávolság"
+        },
+        "speed": {
+          "label": "Sebesség",
+          "info": "A másodpercenként megtett távolság px-ben"
+        },
+        "display_border_blur": {
+          "label": "Szegély elmosódásának megjelenítése"
+        },
+        "enable_scroll_synergy": {
+          "label": "Görgetési szinergia engedélyezése"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Szöveg",
+          "settings": {
+            "content": {
+              "label": "Tartalom"
+            },
+            "font_size": {
+              "label": "Betűméret"
+            },
+            "font_weight": {
+              "label": "Betűvastagság",
+              "options__1": {
+                "label": "Vékony"
+              },
+              "options__2": {
+                "label": "Világos"
+              },
+              "options__3": {
+                "label": "Normál"
+              },
+              "options__4": {
+                "label": "Félkövér"
+              },
+              "options__5": {
+                "label": "Fekete"
+              },
+              "info": "A betűvastagság beállításai a kiválasztott betűcsaládtól függenek; néhány kevesebb vastagságot támogat"
+            },
+            "header_custom_color": {
+              "content": "Egyéni színbeállítások"
+            }
+          }
+        },
+        "icon": {
+          "name": "Ikon",
+          "settings": {
+            "icon_size": {
+              "label": "Ikonméret"
+            },
+            "header_custom_color": {
+              "content": "Egyéni színbeállítások"
+            }
+          }
+        },
+        "image": {
+          "name": "Kép",
+          "settings": {
+            "image": {
+              "info": "100 x 100 képpontos .jpg ajánlott"
+            },
+            "image_size": {
+              "label": "Képméret"
+            },
+            "image_rotate": {
+              "label": "Képelforgatási szög"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Távtartó",
+          "settings": {
+            "width": {
+              "label": "Távtartó szélessége"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Zökkenőmentes görgetés"
+      }
+    },
+    "countdown": {
+      "name": "Visszaszámláló",
+      "settings": {
+        "show": {
+          "label": "Visszaszámláló megjelenítése"
+        },
+        "simple_style": {
+          "label": "Egyszerű stílus engedélyezése"
+        },
+        "countdown_header": {
+          "content": "Visszaszámláló beállításai"
+        },
+        "end_time": {
+          "label": "Befejezési idő",
+          "info": "Befejezési idő formátuma: éééé-hh-nn óó:pp, pl. 2024-05-01 12:25, az áruház időzóna beállításait használja, [Áruház időzónájának módosítása](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Üzenet a befejezés után"
+        },
+        "hide_when_end": {
+          "label": "Visszaszámláló elrejtése a befejezés után"
+        },
+        "timer_background_color": {
+          "label": "Időzítő háttérszíne"
+        },
+        "timer_foreground_color": {
+          "label": "Időzítő szövegszíne"
+        }
+      },
+      "presets": {
+        "name": "Visszaszámláló"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Kollekció bélyegképei",
+      "settings": {
+        "style": {
+          "label": "Elrendezés stílusa",
+          "options__1": {
+            "label": "Vízszintes"
+          },
+          "options__2": {
+            "label": "Függőleges"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Alkalmazkodás átlátszó képhez",
+          "info": "Ha a kollekció képe átlátszó háttérrel rendelkezik, ajánlott engedélyezni ezt az opciót az optimális megjelenítés érdekében."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kollekció",
+          "settings": {
+            "heading": {
+              "info": "Hagyja üresen a kiválasztott kollekció címének használatához"
+            },
+            "image": {
+              "info": "200 x 200px .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kollekció bélyegképek"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Keskeny banner kép",
+      "settings": {
+        "image_mobile": {
+          "info": "640 x 150px .jpg ajánlott"
+        }
+      },
+      "presets": {
+        "name": "Keskeny banner kép"
+      }
+    },
+    "drawer": {
+      "name": "Oldalsó fiók"
+    },
+    "cart-drawer": {
+      "name": "Kosár fiók",
+      "settings": {
+        "paragraph": {
+          "content": "A kosár fiók megjelenítéséhez kérjük, lépjen a [Sablon beállításai](/editor?context=theme&category=cart) oldalra, és válassza a \"Fiók\" lehetőséget a kosár típusaként a kosár beállításaiban."
+        },
+        "header_empty": {
+          "content": "Üres kosár beállításai"
+        },
+        "header_not_empty": {
+          "content": "Nem üres kosár beállításai"
+        },
+        "show_complementary_products": {
+          "label": "Kiegészítő termékek megjelenítése",
+          "info": "A legutóbb hozzáadott kosár tételhez kapcsolódó termékek megjelenítése. Először adjon hozzá kiegészítő termékeket a tételekhez"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Régió és nyelv",
+      "settings": {
+        "show_filter": {
+          "label": "Keresés megjelenítése"
+        },
+        "show_regions": {
+          "label": "Régiók megjelenítése"
+        },
+        "show_languages": {
+          "label": "Nyelvek megjelenítése"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Kereső fiók"
+    },
+    "quick-add-drawer": {
+      "name": "Gyors vásárlás fiók",
+      "settings": {
+        "product": {
+          "label": "Termék előnézete",
+          "info": "Kérjük, vegye figyelembe, hogy a termék előnézete csak az elrendezés és a stílus tesztelésére szolgál"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Termék összehasonlító táblázat",
+      "settings": {
+        "header_content": {
+          "content": "Táblázat beállításai"
+        },
+        "show_variant_options": {
+          "label": "Változat opciók megjelenítése",
+          "info": "Meghatározza, hogy a termékváltozat attribútumai (például szín, méret stb.) megjelenjenek-e az összehasonlító táblázatban"
+        },
+        "show_weight": {
+          "label": "Termék súlyának megjelenítése"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Kategória meta mező",
+          "settings": {
+            "key": {
+              "label": "Attribútum kulcs"
+            },
+            "label": {
+              "label": "Attribútum címke",
+              "info": "Testreszabható címke érték"
+            },
+            "paragraph__1": {
+              "content": "A meta mezők kulcsértéke a Shopify adminisztrációs felületén a 'Beállítások' > 'Meta mezők' területen állítható be és tekinthető meg. További részletekért tekintse meg az [Egyéni Meta mezők](https://help.shopify.com/en/manual/custom-data/metafields) oldalt."
+            },
+            "paragraph__2": {
+              "content": "A kategória meta mezők a Shopify beépített meta mezői a 'shopify' névtérrel. További részletekért tekintse meg a [Kategória Meta mezők](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields) oldalt."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Egyéni meta mező",
+          "settings": {
+            "key": {
+              "label": "Attribútum kulcs"
+            },
+            "label": {
+              "label": "Attribútum címke"
+            },
+            "paragraph": {
+              "content": "A meta mezők kulcsértéke beállítható és megtekinthető a Shopify adminisztrációs felületén a 'Beállítások' > 'Meta mezők' területen. További részletekért lásd az [Egyéni meta mezőket](https://help.shopify.com/en/manual/custom-data/metafields). A támogatott értéktípusok közé tartozik a Dátum, Pénz, Súly, Dátum és idő, Értékelés, Szín, Egysoros szöveg, Egész szám, Tizedes tört, Méret, és Térfogat. Az értékek listája nem támogatott."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Termék összehasonlító táblázat"
+      }
+    },
+    "testimonial": {
+      "name": "Vélemények",
+      "settings": {
+        "paragraph": {
+          "content": "Adjon hozzá elegendő blokkot a görgetés engedélyezéséhez"
+        },
+        "direction": {
+          "label": "Görgetés iránya",
+          "options__1": {
+            "label": "Ugyanaz"
+          },
+          "options__2": {
+            "label": "Ellentétes"
+          }
+        },
+        "speed": {
+          "label": "Sebesség",
+          "info": "A másodpercenként megtett távolság, px-ben"
+        },
+        "star_color": {
+          "label": "Csillag színe"
+        },
+        "enlarge_first_letter": {
+          "label": "Nagyítsa fel az első betűt"
+        },
+        "image": {
+          "info": "800 x 600px .jpg ajánlott"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Vevői vélemény",
+          "settings": {
+            "rating": {
+              "label": "Értékelés"
+            },
+            "content": {
+              "label": "Vélemény tartalma"
+            },
+            "author_avatar": {
+              "info": "50 x 50px .jpg ajánlott"
+            }
+          }
+        },
+        "image": {
+          "name": "Kép",
+          "settings": {
+            "image": {
+              "info": "400 x 300px .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Vélemények"
+      }
+    },
+    "custom-section-header": {
+      "name": "Egyéni szakaszfejléc",
+      "settings": {
+        "header_header": {
+          "content": "Szakaszfejléc beállításai"
+        },
+        "show_section_header": {
+          "label": "Szakaszfejléc megjelenítése"
+        },
+        "water_text": {
+          "label": "Vízjel háttérszöveg"
+        },
+        "show_title_bottom_line": {
+          "label": "Alsó vonal megjelenítése"
+        }
+      },
+      "presets": {
+        "name": "Egyéni szakaszfejléc"
+      }
+    },
+    "custom-liquid": {
+      "name": "Egyéni Liquid",
+      "settings": {
+        "custom_liquid": {
+          "label": "Liquid kód",
+          "info": "Adjon hozzá alkalmazáskódrészleteket vagy más kódot a speciális testreszabások létrehozásához. [További információ](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Egyéni Liquid"
+      }
+    },
+    "contact-form": {
+      "name": "Kapcsolatfelvételi űrlap",
+      "settings": {
+        "heading": {
+          "label": "Űrlap címe"
+        },
+        "description": {
+          "label": "Űrlap leírása"
+        },
+        "show_form_phone": {
+          "label": "Telefonszám mező megjelenítése"
+        },
+        "form_first": {
+          "label": "Az űrlap legyen az első"
+        },
+        "header_more": {
+          "content": "További elérhetőségi adatok"
+        },
+        "show_more_contact": {
+          "label": "További elérhetőségi adatok megjelenítése"
+        },
+        "more_address": {
+          "label": "Kapcsolattartási cím"
+        },
+        "more_phone": {
+          "label": "Kapcsolattartási telefonszám"
+        },
+        "more_email": {
+          "label": "Kapcsolattartási e-mail"
+        },
+        "more_business_hours": {
+          "label": "Nyitvatartás"
+        }
+      },
+      "presets": {
+        "name": "Kapcsolatfelvételi űrlap"
+      }
+    },
+    "popup": {
+      "name": "Felugró riasztás"
+    },
+    "popup-newsletter": {
+      "name": "Esemény felugró ablak",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Letiltás bejelentkezett felhasználók számára",
+          "info": "Nem érvényes, ha a téma szerkesztési módban van."
+        },
+        "delay": {
+          "label": "Késleltetési idő",
+          "info": "A késleltetés nem érvényes, ha a téma szerkesztési módban van."
+        },
+        "frequency": {
+          "label": "Megjelenítési gyakoriság"
+        },
+        "image": {
+          "info": "360 x 480px .jpg ajánlott. Nem jelenik meg mobilon, hogy megfeleljen a Google közbeiktatott hirdetésekre vonatkozó irányelveinek a jobb SEO érdekében"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Cím"
+        },
+        "text": {
+          "name": "Szöveg"
+        },
+        "newsletter": {
+          "name": "Feliratkozási űrlap"
+        },
+        "buttons": {
+          "name": "Gombok"
+        },
+        "social_list": {
+          "name": "Közösségi lista"
+        },
+        "discount": {
+          "name": "Kedvezmény"
+        },
+        "countdown": {
+          "name": "Visszaszámlálás"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Életkor-ellenőrző felugró ablak",
+      "settings": {
+        "debug_mode": {
+          "label": "Hibakeresési mód engedélyezése",
+          "info": "Kényszerítse az életkor-ellenőrző felugró ablak megjelenítését minden frissítéskor, kizárólag szerkesztési célokra. Ügyeljen arra, hogy a bolt elindításakor tiltsa le a [hibakeresési módot]."
+        },
+        "header_background": {
+          "content": "Háttérbeállítások"
+        },
+        "paragraph_message": {
+          "content": "+ Kiskorúaknak szóló üzenet"
+        },
+        "declined_heading": {
+          "label": "Elutasított cím"
+        },
+        "declined_description": {
+          "label": "Elutasított leírás"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Eszköztár",
+      "settings": {
+        "position": {
+          "label": "Megjelenítési pozíció",
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Jobb"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Keresés"
+        },
+        "global": {
+          "name": "Nyelv és régió"
+        },
+        "phone": {
+          "name": "Telefon",
+          "settings": {
+            "phone": {
+              "label": "Telefon"
+            }
+          }
+        },
+        "email": {
+          "name": "E-mail",
+          "settings": {
+            "email": {
+              "label": "E-mail"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Esemény felugró ablak",
+          "settings": {
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "E-mail"
+              },
+              "options__2": {
+                "label": "Ajándék"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Logólista",
+      "settings": {
+        "enable_gray": {
+          "label": "Szürkeárnyalat engedélyezése"
+        },
+        "enable_chaser_light": {
+          "label": "Üldöző fényhatás engedélyezése",
+          "info": "A futófény effektus csak akkor érhető el, ha a szürkeárnyalat engedélyezve van"
+        },
+        "interval": {
+          "label": "Világítási intervallum"
+        },
+        "new_tab_open": {
+          "label": "Megnyitás új lapon",
+          "info": "A hivatkozás megnyitása új lapon, külső hivatkozások esetén alkalmazható"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logó",
+          "settings": {
+            "image": {
+              "info": "300 x 300 képpontos .png ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Logólista"
+      }
+    },
+    "text-with-icons": {
+      "name": "Szöveg ikonokkal",
+      "settings": {
+        "icon_size": {
+          "label": "Ikonméret",
+          "options__1": {
+            "label": "Kicsi"
+          },
+          "options__2": {
+            "label": "Közepes"
+          },
+          "options__3": {
+            "label": "Nagy"
+          }
+        },
+        "hide_description": {
+          "label": "Leírás elrejtése mobilon",
+          "info": "A mobil elrendezés tömörebbé tétele érdekében elrejtheti a leírást"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Ikon szöveg",
+          "settings": {
+            "image": {
+              "info": "100 x 100 képpontos .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Szöveg ikonokkal"
+      }
+    },
+    "video-banner": {
+      "name": "Videó banner",
+      "settings": {
+        "video_height": {
+          "label": "Videó magassága",
+          "options__1": {
+            "label": "Alkalmazkodás"
+          },
+          "options__2": {
+            "label": "Kicsi"
+          },
+          "options__3": {
+            "label": "Közepes"
+          },
+          "options__4": {
+            "label": "Nagy"
+          }
+        }
+      },
+      "presets": {
+        "name": "Videó banner"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Képösszehasonlító banner",
+      "settings": {
+        "comparison_direction": {
+          "label": "Összehasonlítás iránya",
+          "options__1": {
+            "label": "Vízszintes összehasonlítás"
+          },
+          "options__2": {
+            "label": "Függőleges összehasonlítás"
+          }
+        },
+        "header_before": {
+          "content": "Beállítások előtte"
+        },
+        "before_image": {
+          "label": "Kép előtte"
+        },
+        "before_heading": {
+          "label": "Címsor előtte"
+        },
+        "before_heading_color": {
+          "label": "Címsor színe előtte"
+        },
+        "header_after": {
+          "content": "Beállítások utána"
+        },
+        "after_image": {
+          "label": "Kép utána"
+        },
+        "after_heading": {
+          "label": "Címsor utána"
+        },
+        "after_heading_color": {
+          "label": "Címsor színe utána"
+        }
+      },
+      "presets": {
+        "name": "Képösszehasonlító banner"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Képpontok banner",
+      "settings": {
+        "enable_open_first": {
+          "label": "Az első hotspot alapértelmezett megnyitása"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Hotspot",
+          "settings": {
+            "vertical_position": {
+              "label": "Függőleges pozíció"
+            },
+            "horizontal_position": {
+              "label": "Vízszintes pozíció"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Képpontok banner"
+      }
+    },
+    "image-text-list": {
+      "name": "Kép-szöveg lista",
+      "blocks": {
+        "image_text": {
+          "name": "Kép-szöveg",
+          "settings": {
+            "image": {
+              "info": "500 x 500 képpontos .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kép-szöveg lista"
+      }
+    },
+    "map-banner": {
+      "name": "Térkép",
+      "settings": {
+        "map_image": {
+          "label": "Térkép kép",
+          "info": "Ha nincs térképkód hozzáadva, ez a kép jelenik meg. 1800 x 800 képpontos .jpg ajánlott"
+        },
+        "map_iframe": {
+          "label": "Google Térképek beágyazási kód",
+          "info": "Használja az <iframe></iframe> formátumot. Részletes útmutatásért tekintse meg a [Hogyan szerezzünk be beágyazott térképkódot](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content) című részt."
+        }
+      },
+      "presets": {
+        "name": "Térkép"
+      }
+    },
+    "image-gallery": {
+      "name": "Képgaléria",
+      "blocks": {
+        "image": {
+          "name": "Kép",
+          "settings": {
+            "columns": {
+              "label": "Szélesség"
+            },
+            "rows": {
+              "label": "Magasság"
+            },
+            "header_title": {
+              "content": "Címsor beállításai"
+            },
+            "mobile_columns": {
+              "label": "Szélesség"
+            },
+            "mobile_rows": {
+              "label": "Magasság"
+            },
+            "image": {
+              "info": "A minimális egység ajánlott mérete 400 x 300 képpontos .jpg, [lásd a részleteket](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "A minimális egység ajánlott mérete 320 x 240 képpontos .jpg, [lásd a részleteket](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Címsor pozíciója"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Képgaléria"
+      }
+    },
+    "composite-display": {
+      "name": "Összetett kijelző",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Oszlopszélesség",
+            "options__1": {
+              "label": "Kicsi"
+            },
+            "options__2": {
+              "label": "Közepes"
+            },
+            "options__3": {
+              "label": "Nagy"
+            }
+          }
+        },
+        "image": {
+          "name": "Kép",
+          "settings": {
+            "image": {
+              "info": "640 x 480 képpontos .jpg ajánlott"
+            }
+          }
+        },
+        "video": {
+          "name": "Videó"
+        },
+        "content": {
+          "name": "Tartalom"
+        },
+        "product": {
+          "name": "Termék"
+        }
+      },
+      "presets": {
+        "name": "Összetett kijelző"
+      }
+    },
+    "search-banner": {
+      "name": "Keresési banner",
+      "presets": {
+        "name": "Keresési banner"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Ragasztott képi kártyák",
+      "blocks": {
+        "image_card": {
+          "name": "Képi kártya",
+          "settings": {
+            "image": {
+              "info": "800 x 600 képpontos .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Ragasztott képi kártyák"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Szöveglencse zoom",
+      "settings": {
+        "paragraph": {
+          "content": "A mobil simaságának javítása érdekében a szöveg zoom effektus nem érhető el mobilon"
+        },
+        "heading": {
+          "info": "Hosszú tartalom nem ajánlott"
+        }
+      },
+      "presets": {
+        "name": "Szöveglencse zoom"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Görgetéses képkibontás",
+      "settings": {
+        "image_original_size": {
+          "label": "Kezdeti képméret",
+          "options__1": {
+            "label": "Kicsi"
+          },
+          "options__2": {
+            "label": "Közepes"
+          },
+          "options__3": {
+            "label": "Nagy"
+          }
+        },
+        "heading": {
+          "label": "Címsor"
+        },
+        "description": {
+          "label": "Leírás"
+        }
+      },
+      "presets": {
+        "name": "Görgetéses képkibontás"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Konfetti indító",
+      "settings": {
+        "trigger_position": {
+          "label": "Aktiválási pozíció",
+          "info": "Válaszd ki, hogy az oldalon hol aktiválódjon a konfetti effektus.",
+          "options__1": {
+            "label": "Az oldal tetején"
+          },
+          "options__2": {
+            "label": "Az oldal közepén"
+          },
+          "options__3": {
+            "label": "Az oldal alján"
+          }
+        },
+        "effect": {
+          "label": "Effektus",
+          "options__1": {
+            "label": "Ágyú"
+          },
+          "options__2": {
+            "label": "Tűzijáték"
+          },
+          "options__3": {
+            "label": "Egyetemi ünnepség"
+          },
+          "options__4": {
+            "label": "Hulló szalagok"
+          }
+        },
+        "trigger_once": {
+          "label": "Csak egyszer aktiválódjon"
+        }
+      },
+      "presets": {
+        "name": "Konfetti aktiváló"
+      }
+    },
+    "multicolumn": {
+      "name": "Többoszlopos",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Gomb igazításának megtartása",
+          "info": "Ez befolyásolja a kép oldalarányát"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Oszlop",
+          "settings": {
+            "image": {
+              "info": "500 x 500px .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Többoszlopos"
+      }
+    },
+    "collection-list": {
+      "name": "Kollekciólista",
+      "settings": {
+        "background_alpha": {
+          "label": "Háttér átlátszósága",
+          "info": "Nincs hatása, ha a háttér színátmenetes"
+        },
+        "enable_background_blur": {
+          "label": "Háttér elmosásának engedélyezése"
+        },
+        "show_count": {
+          "label": "Termékek számának megjelenítése"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Kollekció",
+          "settings": {
+            "heading": {
+              "info": "Hagyd üresen a kiválasztott kollekció címének használatához"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kollekciólista"
+      }
+    },
+    "featured-collection": {
+      "name": "Kiemelt kollekció",
+      "settings": {
+        "header_collection_image": {
+          "content": "Kollekció kép beállításai"
+        },
+        "show_collection_image": {
+          "label": "Kollekció képének megjelenítése"
+        },
+        "collection_image_position": {
+          "label": "Kép pozíciója",
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Jobb"
+          }
+        },
+        "feature_image": {
+          "info": "Alapértelmezés szerint a kollekció képe, 600 x 800px .jpg ajánlott"
+        },
+        "feature_image_mobile": {
+          "info": "640 x 640px .jpg ajánlott"
+        },
+        "collection_title": {
+          "info": "Alapértelmezés szerint a kollekció címe"
+        },
+        "products_to_show": {
+          "label": "Megjelenítendő termékek száma"
+        }
+      },
+      "presets": {
+        "name": "Kiemelt kollekció"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Kiemelt kollekció fülek",
+      "settings": {
+        "tab_style": {
+          "label": "Fül stílusa",
+          "options__1": {
+            "label": "Tabletta"
+          },
+          "options__2": {
+            "label": "Aláhúzás"
+          },
+          "options__3": {
+            "label": "Áttűnés"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kollekció",
+          "settings": {
+            "header_tab": {
+              "content": "Fül beállításai"
+            },
+            "heading": {
+              "info": "Hagyd üresen a kiválasztott kollekció címének használatához"
+            },
+            "header_collection": {
+              "content": "Kollekció beállításai"
+            },
+            "products_to_show": {
+              "label": "Megjelenítendő termékek"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kiemelt kollekció fülek"
+      }
+    },
+    "featured-product": {
+      "name": "Kiemelt termék",
+      "presets": {
+        "name": "Kiemelt termék"
+      }
+    },
+    "featured-blog": {
+      "name": "Kiemelt blog",
+      "settings": {
+        "blog": {
+          "label": "Blog kiválasztása"
+        },
+        "articles_to_show": {
+          "label": "Megjelenítendő cikkek száma"
+        },
+        "show_tags": {
+          "label": "Címkék megjelenítése"
+        },
+        "show_date": {
+          "label": "Dátum megjelenítése"
+        },
+        "show_author": {
+          "label": "Szerző megjelenítése"
+        },
+        "show_excerpt": {
+          "label": "Kivonat megjelenítése"
+        }
+      },
+      "presets": {
+        "name": "Kiemelt blog"
+      }
+    },
+    "rich-text": {
+      "name": "Szöveges tartalom",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Középre"
+          },
+          "options__3": {
+            "label": "Jobb"
+          },
+          "label": "Asztali tartalom pozíciója",
+          "info": "A pozíció automatikusan optimalizálva van mobilra."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Középre"
+          },
+          "options__3": {
+            "label": "Jobb"
+          },
+          "label": "Tartalom igazítása"
+        },
+        "full_width": {
+          "label": "Szekció teljes szélességűvé tétele"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Felirat"
+        },
+        "heading": {
+          "name": "Címsor"
+        },
+        "text": {
+          "name": "Szöveges tartalom"
+        },
+        "buttons": {
+          "name": "Gombok"
+        },
+        "highlight_stats": {
+          "name": "Kiemelt statisztikák",
+          "settings": {
+            "header_stats_1": {
+              "content": "Statisztika 1"
+            },
+            "stats": {
+              "label": "Statisztika értéke",
+              "info": "Hagyd üresen az elrejtéshez"
+            },
+            "description": {
+              "label": "Statisztika leírása"
+            },
+            "header_stats_2": {
+              "content": "Statisztika 2"
+            },
+            "header_stats_3": {
+              "content": "Statisztika 3"
+            },
+            "header_stats_4": {
+              "content": "Statisztika 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Szöveges tartalom"
+      }
+    },
+    "slideshow": {
+      "name": "Diavetítés",
+      "settings": {
+        "slide_height": {
+          "label": "Dia magassága",
+          "options__1": {
+            "label": "Alkalmazkodás"
+          },
+          "options__2": {
+            "label": "Kicsi"
+          },
+          "options__3": {
+            "label": "Közepes"
+          },
+          "options__4": {
+            "label": "Nagy"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Alkalmazkodás az átlátszó fejléchez",
+          "info": "Ha az átlátszó fejléc engedélyezve van, az ahhoz való alkalmazkodás felső margót adhat hozzá a tartalom átfedésének megakadályozása érdekében."
+        },
+        "controller_color": {
+          "label": "Vezérlő színe",
+          "info": "Szín a navigációs nyilakhoz és az oldalszámozó pontokhoz"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Kép dia"
+        },
+        "video_slide": {
+          "name": "Videó dia"
+        }
+      },
+      "presets": {
+        "name": "Diavetítés"
+      }
+    },
+    "faq": {
+      "name": "GYIK",
+      "settings": {
+        "image": {
+          "info": "640 x 480px .jpg ajánlott"
+        },
+        "open_first": {
+          "label": "Első GYIK elem megnyitása"
+        },
+        "show_order_number": {
+          "label": "Sorszám megjelenítése"
+        },
+        "enable_structured_data": {
+          "label": "Strukturált adatok engedélyezése",
+          "info": "Ugyanazon az oldalon csak egy engedélyezhető"
+        },
+        "button_link": {
+          "info": "Használj tel:(000)1244567 telefonszám linkekhez és mailto:support@example.com e-mail linkekhez."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Kategória címe"
+        },
+        "faq_item": {
+          "name": "GYIK elem",
+          "settings": {
+            "question": {
+              "label": "Kérdés"
+            },
+            "answer": {
+              "label": "Válasz"
+            },
+            "page": {
+              "label": "Oldal tartalma",
+              "info": "A megjelenített tartalom prioritást élvez"
+            },
+            "image": {
+              "info": "800 x 600px .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "GYIK"
+      }
+    },
+    "footer": {
+      "name": "Lábléc",
+      "settings": {
+        "show_border_top": {
+          "label": "Felső szegély megjelenítése"
+        },
+        "heading_uppercase": {
+          "label": "Címsor nagybetűs"
+        },
+        "header_background": {
+          "content": "Háttér beállítások"
+        },
+        "background_image": {
+          "label": "Háttérkép"
+        },
+        "background_alpha": {
+          "label": "Háttérkép átlátszósága"
+        },
+        "enable_background_fixed": {
+          "label": "Háttérkép rögzítése"
+        },
+        "header_follow_on_shop": {
+          "content": "Követés a Shopon",
+          "info": "Ahhoz, hogy az ügyfelek követhessék az üzletedet a Shop alkalmazásban a webáruházadból, engedélyezni kell a Shop Pay-t. [További információ](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Követés megjelenítése a Shopon"
+        },
+        "header_trust_badge": {
+          "content": "Shopify megbízhatósági jelvény"
+        },
+        "show_trust_badge": {
+          "label": "Megbízhatósági jelvény megjelenítése"
+        },
+        "header_localization": {
+          "content": "Nyelv- és országválasztó",
+          "info": "Nyelv hozzáadásához lépj a [nyelvi beállításokhoz.](/admin/settings/languages)"
+        },
+        "enable_localization_selector": {
+          "label": "Nyelv- és országválasztó megjelenítése"
+        },
+        "header_payment": {
+          "content": "Fizetési módok"
+        },
+        "payment_enable": {
+          "label": "Fizetési ikonok megjelenítése"
+        },
+        "header_policy": {
+          "content": "Szabályzat linkek",
+          "info": "Áruházi szabályzatok hozzáadásához lépj a [szabályzat beállításokhoz](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Szabályzat linkek megjelenítése"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Menü",
+          "settings": {
+            "menu": {
+              "label": "Menü",
+              "info": "Csak a legfelső szintű menüpontokat jeleníti meg."
+            },
+            "padding_left": {
+              "label": "Bal oldali margó"
+            }
+          }
+        },
+        "social": {
+          "name": "Közösségi média",
+          "settings": {
+            "paragraph": {
+              "content": "A közösségi média fiókjaid megjelenítéséhez add hozzá a linkjeiket a [Téma beállítások](/editor?context=theme&category=social%20media) részben."
+            }
+          }
+        },
+        "brand": {
+          "name": "Márka információ",
+          "settings": {
+            "email": {
+              "label": "E-mail"
+            },
+            "phone": {
+              "label": "Telefon"
+            },
+            "introduction": {
+              "label": "Márka bemutatása"
+            },
+            "apple_download_link": {
+              "label": "Apple alkalmazás letöltési link"
+            },
+            "android_download_link": {
+              "label": "Android alkalmazás letöltési link"
+            }
+          }
+        },
+        "text": {
+          "name": "Szöveg"
+        },
+        "image": {
+          "name": "Kép",
+          "settings": {
+            "image": {
+              "info": "300 x 300px .jpg ajánlott"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Hírlevél"
+        },
+        "rating": {
+          "name": "Bolt értékelése",
+          "settings": {
+            "rating": {
+              "label": "Értékelés",
+              "info": "Értékelés 5-ből"
+            },
+            "total": {
+              "label": "Összes vélemény"
+            },
+            "link": {
+              "label": "Vélemények oldal linkje"
+            },
+            "star_color": {
+              "label": "Csillag színe"
+            },
+            "bar_color": {
+              "label": "Csillag sáv színe"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Fejléc",
+      "settings": {
+        "header_logo": {
+          "content": "Logó beállítások"
+        },
+        "logo": {
+          "label": "Logó"
+        },
+        "logo_width": {
+          "label": "Logó szélessége"
+        },
+        "logo_position": {
+          "label": "Logó pozíciója",
+          "info": "Válaszd ki, hogy a logó hol helyezkedjen el a menühöz képest",
+          "options__1": {
+            "label": "Logó balra, menü balra"
+          },
+          "options__2": {
+            "label": "Logó balra, menü középre"
+          },
+          "options__3": {
+            "label": "Logó balra, alsó menü"
+          },
+          "options__4": {
+            "label": "Logó középre, menü balra"
+          },
+          "options__5": {
+            "label": "Logó középre, alsó menü"
+          }
+        },
+        "header_menu": {
+          "content": "Menü beállítások"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Első szintű menü nagybetűs"
+        },
+        "menu_type_desktop": {
+          "label": "Menü típusa",
+          "info": "Válaszd ki, hogyan jelenjen meg a menü asztali gépen",
+          "options__1": {
+            "label": "Legördülő"
+          },
+          "options__2": {
+            "label": "Fiók"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Engedélyezd a menü megnyitását rámutatással"
+        },
+        "sticky_header_type": {
+          "label": "Ragasztós fejléc típusa",
+          "options__1": {
+            "label": "Nincs"
+          },
+          "options__2": {
+            "label": "Görgetéskor felfelé"
+          },
+          "options__3": {
+            "label": "Mindig"
+          },
+          "options__4": {
+            "label": "Logó méretének csökkentése"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Átlátszó fejléc beállítások"
+        },
+        "paragraph_transparent_header": {
+          "content": "Az átlátszó fejléc csak a kezdőlapon érvényes"
+        },
+        "enable_transparent_header": {
+          "label": "Átlátszó fejléc engedélyezése"
+        },
+        "transparent_foreground_color": {
+          "label": "Szöveg színe"
+        },
+        "hide_transparent_border": {
+          "label": "Alsó vonal elrejtése"
+        },
+        "header_phone": {
+          "content": "Kapcsolattartó telefon beállítások"
+        },
+        "show_phone_on_desktop": {
+          "label": "Akkor hatékony, ha a menü alul van"
+        },
+        "header_account": {
+          "content": "Fiók beállítások"
+        },
+        "login_method": {
+          "label": "Bejelentkezési módszer",
+          "info": "A felugró mód a Shopify fiókkomponenst használja, és támogatja a jelszó nélküli bejelentkezést.",
+          "options": {
+            "page": "Link a fiók oldalára",
+            "popup": "Felugró ablak (Shopify fiók)"
+          }
+        },
+        "account_menu": {
+          "label": "Fiók menü",
+          "info": "A fiók felugró ablakban jelenik meg. Alapértelmezés szerint az ügyfélfiók főmenüje."
+        },
+        "header_others": {
+          "content": "Egyéb beállítások"
+        },
+        "enable_localization_selector": {
+          "label": "Területi és nyelvválasztó megjelenítése"
+        },
+        "show_localization_flag": {
+          "label": "Aktuális régió zászlajának megjelenítése"
+        },
+        "logo_width_mobile": {
+          "label": "logó szélessége"
+        },
+        "logo_position_mobile": {
+          "label": "Logó pozíciója",
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Középen"
+          },
+          "options__3": {
+            "label": "Jobb"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Lebegő keresősáv engedélyezése",
+          "info": "Csak a kezdőlapon érvényes"
+        },
+        "phone": {
+          "label": "Telefonszám"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Hozzárendelés a főmenühöz",
+            "info": "Ezzel a beállítással adhatja meg, hogy a Mega Menü melyik pozícióban jelenjen meg a főmenüben. A számozás 1-től kezdődik, ami a balról jobbra történő sorrendet jelöli."
+          },
+          "heading": {
+            "label": "Fejléc"
+          },
+          "column": {
+            "label": "Szélesség",
+            "options__1": {
+              "label": "1/5 oszlop"
+            },
+            "options__2": {
+              "label": "2/5 oszlop"
+            },
+            "options__3": {
+              "label": "3/5 oszlop"
+            },
+            "options__4": {
+              "label": "4/5 oszlop"
+            },
+            "options__5": {
+              "label": "5/5 oszlop"
+            }
+          },
+          "paragraph_mega": {
+            "content": "A Mega Menü csak az asztali gépen jelenik meg, míg a mobil és a fiók menük automatikusan igazodnak és optimalizálódnak."
+          }
+        },
+        "mega_image": {
+          "name": "Mega Menü – kiemelt kép",
+          "settings": {
+            "header_image_title": {
+              "content": "Kép címe"
+            },
+            "title": {
+              "label": "Cím szövege"
+            },
+            "title_size": {
+              "label": "Cím mérete",
+              "options__1": {
+                "label": "Kicsi"
+              },
+              "options__2": {
+                "label": "Közepes"
+              },
+              "options__3": {
+                "label": "Nagy"
+              }
+            },
+            "title_position": {
+              "label": "Cím pozíciója"
+            },
+            "image": {
+              "info": "600 x 600px .jpg ajánlott"
+            },
+            "image_mobile": {
+              "info": "460 x 320px .jpg ajánlott"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "Mega Menü – kiemelt kép (alsó szöveg)"
+        },
+        "mega_links": {
+          "name": "Mega Menü – egyéni menü",
+          "settings": {
+            "heading": {
+              "info": "Hagyja üresen a kiválasztott menü címének használatához"
+            },
+            "image": {
+              "info": "320 x 200px .jpg ajánlott"
+            },
+            "image_mobile": {
+              "info": "50 x 50px .jpg ajánlott"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "Mega Menü – terméklista",
+          "settings": {
+            "show_number": {
+              "label": "Termékek számának megjelenítése"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "Mega Menü – ciklista",
+          "settings": {
+            "show_number": {
+              "label": "Cikkek számának megjelenítése"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Buborék",
+          "settings": {
+            "text": {
+              "label": "Buborék szövege"
+            },
+            "icon": {
+              "label": "Buborék ikon"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Kép banner",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Alkalmazkodás az átlátszó fejléchez",
+          "info": "Engedélyezze ezt a felső margó hozzáadásához az átlátszó fejlécekhez."
+        },
+        "show_text_box": {
+          "label": "Tartalomdoboz megjelenítése"
+        },
+        "text_box_opacity": {
+          "label": "Tartalomdoboz átlátszósága"
+        },
+        "enabled_blur_effect": {
+          "label": "Háttér elmosódás effektus engedélyezése",
+          "info": "Csak akkor hatékony, ha a tartalomdoboz megjelenítése engedélyezve van"
+        },
+        "header_animation": {
+          "content": "Animációs beállítások"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Felirat"
+        },
+        "heading": {
+          "name": "Fejléc"
+        },
+        "description": {
+          "name": "Leírás"
+        },
+        "button": {
+          "name": "Gomb"
+        }
+      },
+      "presets": {
+        "name": "Kép banner"
+      }
+    },
+    "image-with-text": {
+      "name": "Kép szöveggel",
+      "settings": {
+        "paragraph_image": {
+          "content": "Ajánlott: Használjon egyetlen 800 × 600px .jpg képet vagy két 400 × 600px .jpg képet"
+        },
+        "image": {
+          "label": "Első kép"
+        },
+        "image_secondary": {
+          "label": "Másodlagos kép"
+        },
+        "image_first": {
+          "label": "A bal oldalon megjelenített kép"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Fejléc"
+        },
+        "caption": {
+          "name": "Felirat"
+        },
+        "text": {
+          "name": "Szöveg"
+        },
+        "button": {
+          "name": "Gombok"
+        },
+        "social_list": {
+          "name": "Közösségi lista"
+        }
+      },
+      "presets": {
+        "name": "Kép szöveggel"
+      }
+    },
+    "video-with-text": {
+      "name": "Videó szöveggel",
+      "settings": {
+        "video_first": {
+          "label": "Videó megjelenítése a bal oldalon"
+        }
+      },
+      "presets": {
+        "name": "Videó szöveggel"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Kép-szöveg fülek",
+      "settings": {
+        "switch_type": {
+          "label": "Váltás típusa",
+          "options__1": {
+            "label": "Rámutatás"
+          },
+          "options__2": {
+            "label": "Kattintás"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Kép-szöveg",
+          "settings": {
+            "image": {
+              "info": "900 x 600px .jpg ajánlott"
+            },
+            "header_products": {
+              "content": "Kapcsolódó termékek"
+            },
+            "product_list": {
+              "info": "Legfeljebb 5 terméket adhat hozzá."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kép-szöveg fülek"
+      }
+    },
+    "collage-with-text": {
+      "name": "Kollázs szöveggel",
+      "setting": {
+        "angle_style": {
+          "label": "Szög stílusa",
+          "options_1": {
+            "label": "Tiszta"
+          },
+          "options_2": {
+            "label": "Szórt"
+          },
+          "options_3": {
+            "label": "Balra dől"
+          },
+          "options_4": {
+            "label": "Jobbra dől"
+          }
+        },
+        "show_image_frame": {
+          "label": "Képkeret megjelenítése"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Kép"
+        }
+      },
+      "presets": {
+        "name": "Kollázs szöveggel"
+      }
+    },
+    "newsletter": {
+      "name": "Hírlevél",
+      "blocks": {
+        "email_form": {
+          "name": "E-mail űrlap"
+        },
+        "social_list": {
+          "name": "Közösségi lista"
+        }
+      },
+      "presets": {
+        "name": "Hírlevél"
+      }
+    },
+    "related-products": {
+      "name": "Kapcsolódó termékek",
+      "settings": {
+        "products_to_show": {
+          "label": "Megjelenítendő termékek maximális száma"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Nemrég megtekintett termékek",
+      "presets": {
+        "name": "Nemrég megtekintett termékek"
+      }
+    },
+    "quote": {
+      "name": "Idézet",
+      "settings": {
+        "icon_color": {
+          "label": "Ikon színe"
+        },
+        "content": {
+          "label": "Idézet tartalma"
+        },
+        "author_name": {
+          "label": "Szerző neve"
+        },
+        "author_role": {
+          "label": "Szerző szerepe"
+        },
+        "author_image": {
+          "label": "Szerző képe",
+          "info": "50 x 50px .jpg ajánlott"
+        }
+      },
+      "presets": {
+        "name": "Idézet"
+      }
+    },
+    "team": {
+      "name": "Csapat",
+      "blocks": {
+        "member": {
+          "name": "Tag",
+          "settings": {
+            "member_image": {
+              "label": "Tag képe",
+              "info": "200 x 200px .jpg ajánlott"
+            },
+            "member_name": {
+              "label": "Tag neve"
+            },
+            "member_role": {
+              "label": "Tag szerepe"
+            },
+            "header_social": {
+              "content": "Közösségi profilok"
+            },
+            "member_facebook": {
+              "label": "Facebook profil URL"
+            },
+            "member_instagram": {
+              "label": "Instagram profil URL"
+            },
+            "member_linkedin": {
+              "label": "LinkedIn profil URL"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Csapat"
+      }
+    },
+    "milestones": {
+      "name": "Mérföldkövek",
+      "settings": {
+        "spot_color": {
+          "label": "Spot szín"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Lépés",
+          "settings": {
+            "year": {
+              "label": "Év"
+            },
+            "content": {
+              "label": "Leírás"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Mérföldkövek"
+      }
+    },
+    "highlight-features": {
+      "name": "Kiemelt funkciók",
+      "settings": {
+        "image": {
+          "info": "600 x 600px .jpg ajánlott"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Kiemelés",
+          "settings": {
+            "vertical_position": {
+              "label": "Függőleges pozíció"
+            },
+            "horizontal_position": {
+              "label": "Vízszintes pozíció"
+            },
+            "position": {
+              "label": "Pozíció",
+              "options__1": {
+                "label": "Bal"
+              },
+              "options__2": {
+                "label": "Jobb"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kiemelt funkciók"
+      }
+    },
+    "steps": {
+      "name": "Lépések",
+      "blocks": {
+        "step": {
+          "name": "Lépés",
+          "settings": {
+            "image": {
+              "info": "200 x 200px .jpg ajánlott"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Lépések"
+      }
+    },
+    "media-wall": {
+      "name": "Médiafal",
+      "blocks": {
+        "image": {
+          "name": "Kép",
+          "settings": {
+            "image": {
+              "info": "480 x 640px .jpg ajánlott"
+            }
+          }
+        },
+        "video": {
+          "name": "Videó"
+        }
+      },
+      "presets": {
+        "name": "Médiafal"
+      }
+    },
+    "download-list": {
+      "name": "Letöltési lista",
+      "blocks": {
+        "file": {
+          "name": "Fájl",
+          "settings": {
+            "image": {
+              "info": "100 x 100px .jpg ajánlott"
+            },
+            "name": {
+              "label": "Fájlnév"
+            },
+            "link": {
+              "info": "Adja meg a fájl link címét"
+            },
+            "size": {
+              "label": "Fájlméret",
+              "info": "Egység: MB"
+            },
+            "update": {
+              "label": "Frissítés dátuma",
+              "info": "Például: 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Letöltési lista"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Beágyazott kép címmel",
+      "presets": {
+        "name": "Beágyazott kép címmel"
+      }
+    },
+    "flexible-images": {
+      "name": "Rugalmas képek",
+      "blocks": {
+        "image": {
+          "name": "Kép"
+        }
+      },
+      "presets": {
+        "name": "Rugalmas képek"
+      }
+    },
+    "reading-text": {
+      "name": "Szöveg olvasása",
+      "settings": {
+        "heading": {
+          "info": "Ez a tartalom animációhoz lesz használva"
+        },
+        "header_animation": {
+          "content": "Animációs effekt beállítások"
+        },
+        "animation": {
+          "label": "Animációs effekt",
+          "options__1": {
+            "label": "Lebegés"
+          },
+          "options__2": {
+            "label": "Mélyítés"
+          },
+          "options__3": {
+            "label": "Színváltás"
+          },
+          "options__4": {
+            "label": "Kivágás"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Színváltás effekt beállítások"
+        },
+        "color_before": {
+          "label": "Eredeti szín"
+        },
+        "color_after": {
+          "label": "Effekt szín"
+        }
+      },
+      "presets": {
+        "name": "Szöveg olvasása"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Vásároljon a hírfolyamból",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Lebegő ablak engedélyezése"
+        },
+        "floating_window_position": {
+          "label": "Lebegő ablak pozíciója",
+          "options__1": {
+            "label": "Bal alsó"
+          },
+          "options__2": {
+            "label": "Jobb alsó"
+          }
+        },
+        "header_social_info": {
+          "content": "Közösségi információk"
+        },
+        "show_social_info": {
+          "label": "Közösségi információk megjelenítése"
+        },
+        "social_avatar": {
+          "label": "Közösségi avatár"
+        },
+        "social_nickname": {
+          "label": "Becenév"
+        },
+        "social_username": {
+          "label": "Felhasználónév"
+        },
+        "header_follow_button": {
+          "content": "Követés gomb beállításai"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Hírfolyam",
+          "settings": {
+            "product": {
+              "info": "Akkor hatékony, ha a lebegő ablak engedélyezve van"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Vásároljon a hírfolyamból"
+      }
+    },
+    "main-product": {
+      "name": "Termékinformáció",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Átvételi lehetőség"
+        },
+        "gift": {
+          "name": "Ajándék",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Hogyan adjunk hozzá ajándékot"
+            },
+            "paragraph_how_to_add": {
+              "content": "Ajándékokat adhat a termékekhez vagy termékváltozatokhoz. Termékenként vagy változatonként legfeljebb 6 ajándék adható hozzá. Az ajándékokat a meta mezőkön keresztül kell hozzáadni. További részletekért tekintse meg a [dokumentációt](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Felső elválasztó vonal"
+            },
+            "show_separator_line": {
+              "label": "Felső elválasztó vonal megjelenítése"
+            },
+            "header_title_settings": {
+              "content": "Cím beállításai"
+            },
+            "block_heading": {
+              "label": "Címsor"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Visszaszámlálás"
+        },
+        "payment-security": {
+          "name": "Fizetés és biztonság",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Shopify bizalmi jelvény megjelenítése"
+            },
+            "show_payment_icons": {
+              "label": "Fizetési ikonok megjelenítése"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Kapcsolódó kategóriák",
+          "settings": {
+            "paragraph": {
+              "content": "A termékhez kapcsolódó összes kategória megjelenítése"
+            },
+            "max_to_show": {
+              "label": "Maximálisan megjelenítendő szám"
+            }
+          }
+        },
+        "image": {
+          "name": "Kép",
+          "settings": {
+            "paragraph": {
+              "content": "A kereskedők megjeleníthetnek általános bizalmi jelvényeket vagy promóciós képeket, hogy növeljék a vásárlók bizalmát és kiemeljék a különleges ajánlatokat"
+            },
+            "image": {
+              "info": "600 x 300px .jpg ajánlott"
+            }
+          }
+        },
+        "separator": {
+          "name": "Elválasztó",
+          "settings": {
+            "margin_top": {
+              "label": "Felső margó"
+            },
+            "margin_bottom": {
+              "label": "Alsó margó"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Egyéni fül",
+          "settings": {
+            "tab_title": {
+              "label": "Fül címe"
+            },
+            "content": {
+              "label": "Egyéni tartalom"
+            },
+            "page": {
+              "label": "Oldal",
+              "info": "Elsőbbséget élvez a termékleírással szemben"
+            },
+            "html": {
+              "label": "HTML script",
+              "info": "A legmagasabb prioritással rendelkezik"
+            }
+          }
+        },
+        "text": {
+          "name": "Szöveg",
+          "settings": {
+            "text": {
+              "label": "Szöveges leírás"
+            }
+          }
+        },
+        "title": {
+          "name": "Cím",
+          "settings": {
+            "size": {
+              "label": "Betűméret",
+              "options__1": {
+                "label": "Kicsi"
+              },
+              "options__2": {
+                "label": "Közepes"
+              },
+              "options__3": {
+                "label": "Nagy"
+              }
+            },
+            "header_rating": {
+              "content": "Termékértékelés"
+            },
+            "show_rating": {
+              "label": "Termékértékelés megjelenítése"
+            },
+            "star_size": {
+              "label": "Csillag mérete",
+              "options__1": {
+                "label": "Kicsi"
+              },
+              "options__2": {
+                "label": "Közepes"
+              },
+              "options__3": {
+                "label": "Nagy"
+              }
+            },
+            "star_color": {
+              "label": "Csillag színe"
+            },
+            "enable_rating_preview": {
+              "label": "Előnézeti mód engedélyezése",
+              "info": "Szimulált értékelési adatok megjelenítése"
+            },
+            "show_total_count": {
+              "label": "Teljes véleményszám megjelenítése"
+            },
+            "rating_target": {
+              "label": "Cél horgonyazonosító",
+              "info": "Adja meg a cél horgonyazonosítóját, pl. #review-details"
+            },
+            "header_vendor": {
+              "content": "Termék gyártója"
+            },
+            "show_vendor": {
+              "label": "Gyártó megjelenítése"
+            }
+          }
+        },
+        "price": {
+          "name": "Ár",
+          "settings": {
+            "show_tax": {
+              "label": "Adó- és szállítási információk megjelenítése"
+            },
+            "show_sale_badge": {
+              "label": "Akciós/készlethiány jelvény megjelenítése"
+            },
+            "sale_badge_type": {
+              "label": "Akciós jelvény típusa",
+              "info": "Felülírja a globális akciós jelvény típus beállítását",
+              "options__1": {
+                "label": "Összeg"
+              },
+              "options__2": {
+                "label": "Százalék"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "SKU"
+        },
+        "inventory": {
+          "name": "Készlet értesítés",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Készletküszöb",
+              "info": "Állítsa be a küszöböt az alacsony készletre vonatkozó figyelmeztetés aktiválásához"
+            },
+            "low_stock_alert": {
+              "label": "Alacsony készletre vonatkozó figyelmeztetés",
+              "info": "Használja a [stock] elemet az aktuális készletmennyiség megjelenítéséhez"
+            },
+            "full_stock_alert": {
+              "label": "Teljes készletre vonatkozó figyelmeztetés",
+              "info": "Használja a [stock] elemet az aktuális készletmennyiség megjelenítéséhez"
+            },
+            "show_percentage_bar": {
+              "label": "Százalékos sáv megjelenítése"
+            },
+            "low_stock_bar_color": {
+              "label": "Alacsony készlet sáv színe"
+            },
+            "full_stock_bar_color": {
+              "label": "Teljes készlet sáv színe"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Változatválasztó",
+          "settings": {
+            "header_default_picker": {
+              "content": "Alap választó"
+            },
+            "picker_type": {
+              "label": "Választó típusa",
+              "options__1": {
+                "label": "Legördülő"
+              },
+              "options__2": {
+                "label": "Gomb"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Nem elérhető változatok elrejtése"
+            },
+            "auto_dropdown": {
+              "label": "Automatikus stílusváltás",
+              "info": "Automatikusan legördülő választóra vált, ha a beállítások száma meghaladja az alábbi küszöbértéket, így tisztább marad az oldal"
+            },
+            "dropdown_threshold": {
+              "label": "Legördülő küszöbérték"
+            },
+            "header_swatch_picker": {
+              "content": "Színminta választó"
+            },
+            "enable_first_swatch_image": {
+              "label": "Változat képének megjelenítése",
+              "info": "Változat képének megjelenítése az első színminta opcióhoz"
+            },
+            "swatch_size": {
+              "label": "Választó mérete",
+              "options__1": {
+                "label": "Kicsi"
+              },
+              "options__2": {
+                "label": "Közepes"
+              },
+              "options__3": {
+                "label": "Nagy"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Vásárlás gombok",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Mennyiségválasztó megjelenítése"
+            },
+            "is_selector_standalone": {
+              "label": "Mennyiségválasztó külön sorban jelenjen meg",
+              "info": "Keskeny képernyő esetén automatikusan körbefuttatja"
+            },
+            "show_dynamic_checkout": {
+              "label": "Dinamikus fizetés gomb megjelenítése",
+              "info": "A fizetés gombot a kosárba helyezés gomb mellett jeleníti meg"
+            },
+            "show_notify_form": {
+              "label": "Értesítés megjelenítése, ha újra van készleten",
+              "info": "Akkor jelenik meg, ha a termék nincs készleten, és nem rendelhető elő"
+            },
+            "show_mini_checkout": {
+              "label": "Mini fizetés megjelenítése"
+            },
+            "mini_checkout_position": {
+              "label": "Mini fizetés pozíciója",
+              "options__1": {
+                "label": "Felül"
+              },
+              "options__2": {
+                "label": "Alul"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Ajándékkártya címzett mezőjének megjelenítése",
+              "info": "Lehetővé teszi a vásárló számára, hogy az ajándékkártyát közvetlenül a címzettnek küldje el"
+            }
+          }
+        },
+        "description": {
+          "name": "Termékleírás",
+          "settings": {
+            "enable_brief": {
+              "label": "Rövid leírás megjelenítése"
+            },
+            "limit": {
+              "label": "Karakterkorlát a rövid leíráshoz"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Összecsukható fül",
+          "settings": {
+            "heading": {
+              "label": "Fejléc",
+              "info": "Az összecsukható sor címe."
+            },
+            "show_product_description": {
+              "label": "Termékleírás megjelenítése"
+            },
+            "show_in_box_products": {
+              "label": "Termékek megjelenítése a dobozban",
+              "info": "Kérjük, először adja hozzá a termékeket a dobozhoz. A részletekért lásd: [Mi van a dobozban](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Tartalom"
+            },
+            "page": {
+              "label": "Oldal"
+            }
+          }
+        },
+        "popup": {
+          "name": "Felugró ablak",
+          "settings": {
+            "link_label": {
+              "label": "Felugró hivatkozás címkéje"
+            },
+            "content": {
+              "label": "Tartalom"
+            },
+            "page": {
+              "label": "Oldal"
+            },
+            "image": {
+              "info": "600 x 600px .jpg ajánlott"
+            },
+            "bind_size_picker": {
+              "label": "Méretválasztó összekapcsolása"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Ikonlista",
+          "settings": {
+            "header_icon_1": {
+              "content": "1. ikon"
+            },
+            "header_icon_2": {
+              "content": "2. ikon"
+            },
+            "header_icon_3": {
+              "content": "3. ikon"
+            },
+            "header_icon_4": {
+              "content": "4. ikon"
+            },
+            "header_icon_5": {
+              "content": "5. ikon"
+            },
+            "image": {
+              "info": "50 x 50px .jpg ajánlott"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Ikon szöveggel"
+        },
+        "custom_attribute": {
+          "name": "Egyéni attribútum",
+          "settings": {
+            "title": {
+              "label": "Attribútum neve"
+            },
+            "value": {
+              "label": "Attribútum értéke"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Termék a dobozban",
+          "settings": {
+            "paragraph": {
+              "content": "Ezt egy összecsukható fülbe kell helyezni a megjelenítéshez. A részletes használati útmutatót lásd: [Termék a dobozban](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Termék címe"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Teljesítménymutató sáv",
+          "settings": {
+            "value": {
+              "label": "Mutató értéke"
+            },
+            "header_levels": {
+              "label": "Szintek beállítása"
+            },
+            "label_low": {
+              "label": "Alacsony címke"
+            },
+            "color_low": {
+              "label": "Alacsony szín"
+            },
+            "label_medium": {
+              "label": "Közepes címke"
+            },
+            "color_medium": {
+              "label": "Közepes szín"
+            },
+            "label_high": {
+              "label": "Magas címke"
+            },
+            "color_high": {
+              "label": "Magas szín"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "Szállítási ETA",
+          "settings": {
+            "processing_time": {
+              "label": "Feldolgozási idő"
+            },
+            "time_variance": {
+              "label": "Időeltérés"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Testvér termék",
+          "settings": {
+            "paragraph": {
+              "content": "Azonos sorozatú testvértermékek összekapcsolhatók a megjelenítéshez. Részletes útmutatásért lásd: [Hogyan hozzunk létre testvértermékeket](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Opció neve",
+              "info": "Például Piros, XXL"
+            },
+            "image": {
+              "info": "Alapértelmezés szerint a kiválasztott termékkép，300 x 300px .jpg ajánlott"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Kiegészítő termékek",
+          "settings": {
+            "paragraph": {
+              "content": "Jelenítse meg azokat a termékeket, amelyek jól illenek az aktuális termékhez."
+            },
+            "top_separator": {
+              "content": "Felső elválasztó vonal"
+            },
+            "show_separator_line": {
+              "label": "Felső elválasztó vonal megjelenítése"
+            },
+            "header_title": {
+              "content": "Cím beállítások"
+            },
+            "heading": {
+              "label": "Fejléc"
+            },
+            "display_settings": {
+              "content": "Megjelenítési beállítások"
+            },
+            "product_list_limit": {
+              "label": "Terméklista limit"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Média beállítások",
+          "info": "Konfigurálja a média elrendezését és megjelenését."
+        },
+        "enable_sticky_media": {
+          "label": "Rögzített média engedélyezése asztali gépen"
+        },
+        "media_layout": {
+          "label": "Média elrendezése",
+          "options__1": {
+            "label": "Verem"
+          },
+          "options__2": {
+            "label": "Körhinta bélyegképekkel alul"
+          },
+          "options__3": {
+            "label": "Körhinta bélyegképekkel bal oldalon"
+          },
+          "options__4": {
+            "label": "Körhinta bélyegképekkel jobb oldalon"
+          }
+        },
+        "media_size": {
+          "label": "Média mérete",
+          "options__1": {
+            "label": "Kicsi"
+          },
+          "options__2": {
+            "label": "Közepes"
+          },
+          "options__3": {
+            "label": "Nagy"
+          }
+        },
+        "media_position": {
+          "label": "Média pozíciója",
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Jobb"
+          }
+        },
+        "hide_variants": {
+          "label": "Más változatok képeinek elrejtése",
+          "info": "Használja az alt attribútumot a képek változatok szerinti csoportosításához, lehetővé téve a releváns képek megjelenítését a kiválasztott változathoz, a többi elrejtésével. További részletekért tekintse meg a [Termékoldalt](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Videó automatikus lejátszásának engedélyezése"
+        },
+        "enable_video_looping": {
+          "label": "Videó ismétlésének engedélyezése"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Bélyegképek elrejtése mobilon",
+          "info": "Akkor hatékony, ha a média elrendezése körhintára van állítva."
+        },
+        "header_tabs": {
+          "content": "Fül beállítások"
+        },
+        "show_description_tab": {
+          "label": "Termékleírás fül megjelenítése"
+        },
+        "show_description_icon": {
+          "label": "Leírás ikon megjelenítése"
+        },
+        "header_others": {
+          "content": "Egyéb beállítások"
+        },
+        "enable_share": {
+          "label": "Megosztás engedélyezése"
+        },
+        "show_category_metafields": {
+          "label": "Kategória meta mezők táblázatának megjelenítése",
+          "info": "A termékhez tartozó kategória meta mezők hozzáadásával kapcsolatban lásd a [Termékkategória meta mezőket](https://help.shopify.com/manual/custom-data/metafields/category-metafields)"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Blogbejegyzés",
+      "settings": {
+        "comments_per_page": {
+          "label": "Hozzászólások oldalanként",
+          "info": "Csak akkor hatékony, ha a hozzászólások engedélyezve vannak"
+        },
+        "aside_position": {
+          "label": "Kapcsolódó tartalom pozíciója",
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Jobb"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Kapcsolódó termékek",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Automatikus ajánlás engedélyezése",
+              "info": "Automatikusan ajánljon kapcsolódó termékeket a cikk címkéi alapján"
+            },
+            "products": {
+              "info": "Manuális ajánlás termék beállítások"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Kapcsolódó cikkek",
+          "settings": {
+            "paragraph_content": {
+              "content": "A kapcsolódó cikkek más, azonos címkével rendelkező cikkeket jelenítenek meg"
+            },
+            "limit": {
+              "label": "Megjelenített cikkek száma"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Hirdetés",
+          "settings": {
+            "image": {
+              "info": "480 x 300px .jpg ajánlott"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Blogbejegyzések",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Címkék szűrőjének megjelenítése"
+        },
+        "show_tag_count": {
+          "label": "Címke cikk számának megjelenítése",
+          "info": "A nem közzétett cikkeket is tartalmazza"
+        },
+        "header_featured": {
+          "content": "Kiemelt cikk beállításai"
+        },
+        "badge_background_color": {
+          "label": "Kiemelt jelvény háttérszíne"
+        },
+        "badge_foreground_color": {
+          "label": "Kiemelt jelvény előtérszíne"
+        },
+        "featured_image_right": {
+          "label": "Kiemelt kép a jobb oldalon"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Kiemelt cikk"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Fő kosár"
+    },
+    "main-search": {
+      "name": "Keresési eredmények",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Termékkártya beállításai"
+        },
+        "paragraph_card_article": {
+          "content": "+ Cikk kártya beállításai"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Kollekció",
+      "settings": {
+        "show_collection_description": {
+          "label": "Kollekció leírásának megjelenítése"
+        },
+        "background_image": {
+          "label": "Egyéni háttérkép"
+        },
+        "header_filter": {
+          "content": "Szűrés és rendezés"
+        },
+        "enable_sorting": {
+          "label": "Rendezés engedélyezése"
+        },
+        "enable_filtering": {
+          "label": "Szűrés engedélyezése",
+          "info": "Szabja testre a szűrőket a Keresés és felfedezés alkalmazással. [További információ](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Szűrő típusa",
+          "options__1": {
+            "label": "Vízszintes"
+          },
+          "options__2": {
+            "label": "Függőleges"
+          },
+          "options__3": {
+            "label": "Fiók"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Függőleges elrendezés beállításai"
+        },
+        "enable_sticky_filter": {
+          "label": "Rögzített szűrő engedélyezése"
+        },
+        "vertical_side": {
+          "label": "Szűrő pozíciója",
+          "options__1": {
+            "label": "Bal"
+          },
+          "options__2": {
+            "label": "Jobb"
+          },
+          "info": "Akkor hatékony, ha a szűrő típusa Függőlegesre van állítva."
+        },
+        "default_expand_facets": {
+          "label": "Alapértelmezett szűrőopciók kibontása",
+          "info": "Függőleges szűrőelrendezésre alkalmazható",
+          "options__1": {
+            "label": "Egyik sem"
+          },
+          "options__2": {
+            "label": "Az első kibontása"
+          },
+          "options__3": {
+            "label": "Összes kibontása"
+          }
+        },
+        "header_side_menu": {
+          "content": "Oldalsó menü"
+        },
+        "paragraph_side_menu": {
+          "content": "Asztali gépen hatékony, és mindig az oldalon jelenik meg"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Hirdetés",
+          "settings": {
+            "paragraph": {
+              "content": "A hirdetés a termékrács végén jelenik meg, oldalanként egyre korlátozva, a hozzáadás sorrendjében jelenik meg"
+            },
+            "image": {
+              "info": "300 x 400px .jpg ajánlott"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Alkategória",
+          "settings": {
+            "heading": {
+              "info": "Hagyja üresen a kiválasztott kollekció címének használatához"
+            },
+            "image": {
+              "info": "100 x 100px .jpg ajánlott"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Kollekciók listázó oldala",
+      "settings": {
+        "sort": {
+          "label": "Kollekciók rendezése:",
+          "options__1": {
+            "label": "Betűrendben, A-Z"
+          },
+          "options__2": {
+            "label": "Betűrendben, Z-A"
+          },
+          "options__3": {
+            "label": "Dátum, újtól régig"
+          },
+          "options__4": {
+            "label": "Dátum, régitől újig"
+          },
+          "options__5": {
+            "label": "Termékszám, magasról alacsonyra"
+          },
+          "options__6": {
+            "label": "Termékszám, alacsonyról magasra"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kiemelt kollekció",
+          "settings": {
+            "paragraph": "A kiemelt kategóriák nem lapozhatók"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Oldal"
+    },
+    "main-password": {
+      "name": "Fő jelszó"
+    },
+    "main-login": {
+      "name": "Bejelentkezés",
+      "settings": {
+        "shop_login_button": {
+          "label": "Bejelentkezés engedélyezése a Shoppal"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Rendelés"
+    },
+    "main-account": {
+      "name": "Fiók"
+    },
+    "main-activate-account": {
+      "name": "Fiók aktiválása"
+    },
+    "main-addresses": {
+      "name": "Címek"
+    },
+    "main-register": {
+      "name": "Regisztráció"
+    },
+    "main-reset-password": {
+      "name": "Jelszó visszaállítása"
+    }
+  }
+}

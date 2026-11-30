@@ -1,0 +1,31 @@
+{% comment %}
+  Stock Location Badge
+{% endcomment %}
+
+{% if product.tags contains 'US In-Stock' or product.tags contains 'EU In-Stock' %}
+
+<div class="stock-location-badge">
+
+  {% if product.tags contains 'US In-Stock' %}
+    <img
+      class="stock-badge-icon"
+      src="{{ 'NORTH_AMERICA_IN_STOCK_100.png' | asset_url }}"
+      alt="North America In Stock"
+      loading="lazy"
+      width="50"
+      height="50">
+  {% endif %}
+
+  {% if product.tags contains 'EU In-Stock' %}
+    <img
+      class="stock-badge-icon"
+      src="{{ 'EUROPE_IN_STOCK_100.png' | asset_url }}"
+      alt="Europe In Stock"
+      loading="lazy"
+      width="50"
+      height="50">
+  {% endif %}
+
+</div>
+
+{% endif %}

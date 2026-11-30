@@ -1,0 +1,4334 @@
+{
+  "settings_schema": {
+    "layout": {
+      "name": "Išdėstymas",
+      "settings": {
+        "enable_rtl": {
+          "label": "Įgalinti RTL",
+          "info": "Perjunkite išdėstymo kryptį iš dešinės į kairę kalboms, tokioms kaip arabų ar hebrajų."
+        },
+        "rtl_languages": {
+          "label": "Kalbos, palaikančios RTL",
+          "info": "Įveskite [ISO kalbų kodus](https://www.loc.gov/standards/iso639-2/php/code_list.php), atskirtus kableliais. Palikite tuščią, kad pritaikytumėte visoms kalboms."
+        },
+        "page_width": {
+          "label": "Puslapio plotis"
+        },
+        "enable_page_full_width": {
+          "label": "Įgalinti viso puslapio plotį",
+          "info": "Kai įgalintas visas plotis, puslapio pločio nustatymai nebegalios"
+        },
+        "header_style": {
+          "content": "Stilius"
+        },
+        "small_corner_radius": {
+          "label": "Mažas kampų apvalinimas",
+          "info": "Koreguoja elementų su mažais apvalintais kampais kampų apvalinimą, nedarant įtakos visiškai apvaliems elementams.",
+          "options__1": {
+            "label": "Mažas"
+          },
+          "options__2": {
+            "label": "Vidutinis"
+          },
+          "options__3": {
+            "label": "Didelis"
+          }
+        }
+      }
+    },
+    "colors": {
+      "name": "Spalvos",
+      "settings": {
+        "header_background": {
+          "content": "Fonas"
+        },
+        "background": {
+          "label": "Fono spalva"
+        },
+        "background_gradient": {
+          "label": "Gradiento fono spalva",
+          "info": "Nustatykite gradiento fono spalvą, kad vaizdai būtų dinamiškesni."
+        },
+        "header_text": {
+          "content": "Tekstas"
+        },
+        "text": {
+          "label": "Teksto spalva"
+        },
+        "sale_price": {
+          "label": "Išpardavimo kainos spalva"
+        },
+        "header_button": {
+          "content": "Mygtukas"
+        },
+        "button": {
+          "label": "Pagrindinio mygtuko fono spalva"
+        },
+        "button_label": {
+          "label": "Pagrindinio mygtuko etiketės spalva"
+        },
+        "secondary_button_label": {
+          "label": "Antrinio mygtuko kraštinės ir teksto spalva"
+        },
+        "header_page_scheme": {
+          "content": "Puslapio spalvų schema"
+        },
+        "paragraph_page_scheme": {
+          "content": "Konfigūruokite visuotinę svetainės puslapių spalvų schemą"
+        },
+        "header_other_colors": {
+          "content": "Kitos spalvų apibrėžtys"
+        },
+        "color_success": {
+          "label": "Sėkmės spalva",
+          "info": "Nurodo sėkmingą operaciją arba normalią būseną"
+        },
+        "color_error": {
+          "label": "Klaidos spalva",
+          "info": "Nurodo nepavykusią operaciją arba klaidos pranešimą"
+        },
+        "color_warning": {
+          "label": "Įspėjimo spalva",
+          "info": "Įspėja vartotoją apie ką nors, kas reikalauja dėmesio ar veiksmo"
+        }
+      }
+    },
+    "typography": {
+      "name": "Šriftas",
+      "settings": {
+        "font_spacing": {
+          "label": "Šrifto raidžių tarpai",
+          "options__1": {
+            "label": "Glaustas"
+          },
+          "options__2": {
+            "label": "Standartinis"
+          },
+          "options__3": {
+            "label": "Retas"
+          },
+          "options__4": {
+            "label": "Platus"
+          }
+        },
+        "header_heading": {
+          "content": "Antraštės šriftas"
+        },
+        "type_header_font": {
+          "label": "Šriftas",
+          "info": "Pasirinkus kitą šriftą, gali pasikeisti jūsų parduotuvės greitis. [Sužinokite daugiau apie sistemos šriftus.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_body": {
+          "content": "Pagrindinis šriftas"
+        },
+        "type_body_font": {
+          "label": "Šriftas",
+          "info": "Pasirinkus kitą šriftą, gali pasikeisti jūsų parduotuvės greitis. [Sužinokite daugiau apie sistemos šriftus.](https://help.shopify.com/manual/online-store/os/store-speed/improving-speed#fonts)"
+        },
+        "header_decorative": {
+          "content": "Dekoratyvinis šriftas"
+        },
+        "type_decorative_font": {
+          "label": "Šriftas",
+          "info": "Meninius šriftus geriausia rinktis rašytinius arba netradicinius stilius, kad dizainas būtų kūrybiškesnis ir unikalesnis."
+        }
+      }
+    },
+    "breadcrumb": {
+      "name": "Navigacijos grandinė",
+      "settings": {
+        "enable_breadcrumb": {
+          "label": "Įgalinti navigacijos grandinę"
+        }
+      }
+    },
+    "animations": {
+      "name": "Animacijos",
+      "settings": {
+        "animations_reveal_on_scroll": {
+          "label": "Atskleisti skiltis slenkant"
+        },
+        "animations_enable_image_lazy_loading": {
+          "label": "Įgalinti tingų vaizdų įkėlimą"
+        },
+        "lazy_loading_animation": {
+          "label": "Tingaus įkėlimo animacija",
+          "options__1": {
+            "label": "Pikselis"
+          },
+          "options__2": {
+            "label": "Kvėpavimas"
+          }
+        }
+      }
+    },
+    "section-header": {
+      "name": "Skilties antraštė",
+      "settings": {
+        "section_alignment": {
+          "label": "Turinio lygiavimas"
+        },
+        "section_title_size": {
+          "label": "Antraštės dydis",
+          "options__1": {
+            "label": "Mažas"
+          },
+          "options__2": {
+            "label": "Vidutinis"
+          },
+          "options__3": {
+            "label": "Didelis"
+          },
+          "options__4": {
+            "label": "Labai didelis"
+          }
+        },
+        "section_title_uppercase": {
+          "label": "Didžiosios antraštės raidės"
+        },
+        "section_title_decorative": {
+          "label": "Dekoratyvinė antraštė"
+        },
+        "section_show_title_bottom_line": {
+          "label": "Rodyti apatinę liniją"
+        },
+        "section_button_arrow": {
+          "label": "Mygtukas rodo rodyklę"
+        }
+      }
+    },
+    "cards": {
+      "name": "Produktų kortelės",
+      "settings": {
+        "header_media": {
+          "content": "Produkto vaizdo nustatymai"
+        },
+        "card_media_padding": {
+          "label": "Vaizdo užpildymas",
+          "info": "Tinka produktų kortelėms, rodančioms turinio apvyniojimą"
+        },
+        "card_media_background_alpha": {
+          "label": "Fono nepermatomumas",
+          "info": "Nustatykite skaidrių vaizdų fono nepermatomumo lygį"
+        },
+        "card_hover_show_secondary_image": {
+          "label": "Užvedus pelės žymeklį, rodyti antrą vaizdą"
+        },
+        "card_hover_effect": {
+          "label": "Vaizdo perėjimo animacija",
+          "options__1": {
+            "label": "Išnykimas"
+          },
+          "options__2": {
+            "label": "Stūmimas"
+          }
+        },
+        "card_show_vendor": {
+          "label": "Rodyti tiekėją"
+        },
+        "card_truncate_title": {
+          "label": "Riboti pavadinimo ilgį"
+        },
+        "card_enable_quick_add": {
+          "label": "Įgalinti greitojo pridėjimo mygtuką"
+        },
+        "card_quick_add_icon": {
+          "label": "Greitojo pridėjimo piktograma",
+          "options__1": {
+            "label": "Akis"
+          },
+          "options__2": {
+            "label": "Krepšys"
+          },
+          "options__3": {
+            "label": "Krepšelis"
+          }
+        },
+        "header_color_swatch": {
+          "content": "Spalvų / vaizdų pavyzdžių nustatymai"
+        },
+        "card_enable_color_swatch": {
+          "label": "Įgalinti spalvų / vaizdų pavyzdžius"
+        },
+        "card_color_swatch_type": {
+          "label": "Pavyzdžio peržiūros tipas",
+          "options__1": {
+            "label": "Varianto vaizdas"
+          },
+          "options__2": {
+            "label": "Spalva"
+          }
+        },
+        "header_card_rating": {
+          "content": "Produkto įvertinimo nustatymai"
+        },
+        "card_show_rating": {
+          "label": "Rodyti produkto įvertinimą"
+        },
+        "card_star_size": {
+          "label": "Žvaigždutės dydis",
+          "options": {
+            "small": "Mažas",
+            "medium": "Vidutinis",
+            "large": "Didelis"
+          }
+        },
+        "card_rating_show_score": {
+          "label": "Rodyti balą"
+        },
+        "enable_rating_preview": {
+          "label": "Įgalinti peržiūros režimą",
+          "info": "Rodyti imituotus įvertinimo duomenis"
+        }
+      }
+    },
+    "badge": {
+      "name": "Ženkliukai",
+      "settings": {
+        "header_sale_badge": {
+          "content": "Išpardavimo ženkliuko nustatymai"
+        },
+        "enable_sale_badge": {
+          "label": "Įgalinti išpardavimo ženkliuką"
+        },
+        "sale_badge_type": {
+          "label": "Išpardavimo ženkliuko tipas",
+          "options__1": {
+            "label": "Tekstas"
+          },
+          "options__2": {
+            "label": "Suma"
+          },
+          "options__3": {
+            "label": "Procentas"
+          }
+        },
+        "header_gift_badge": {
+          "content": "Dovanos ženkliuko nustatymai"
+        },
+        "enable_gift_badge": {
+          "label": "Įgalinti dovanos ženkliuką"
+        },
+        "header_new_badge": {
+          "content": "Naujo ženkliuko nustatymai"
+        },
+        "enable_new_badge": {
+          "label": "Įgalinti naują ženkliuką"
+        },
+        "new_label_basis": {
+          "label": "Naujo ženklo pagrindas",
+          "options__1": {
+            "label": "Paskelbimo dienos"
+          },
+          "options__2": {
+            "label": "Žyma"
+          }
+        },
+        "new_badge_tag": {
+          "label": "Naujo ženkliuko žyma",
+          "info": "Veiksminga, kai naujo ženklo pagrindas nustatytas kaip „Žyma“"
+        },
+        "new_product_days": {
+          "label": "Naujo produkto dienos",
+          "info": "Nustatykite dienų skaičių, po kurio produktas laikomas nauju. Veiksminga, kai naujo ženklo pagrindas nustatytas kaip „Paskelbimo dienos“. Produktai, paskelbti per šį laikotarpį, bus pažymėti kaip „Nauji“",
+          "options__1": {
+            "label": "7 dienos"
+          },
+          "options__2": {
+            "label": "14 dienų"
+          },
+          "options__3": {
+            "label": "30 dienų"
+          }
+        },
+        "header_preorder_badge": {
+          "content": "Išankstinio užsakymo ženkliuko nustatymai"
+        },
+        "enable_preorder_badge": {
+          "label": "Įgalinti išankstinio užsakymo ženkliuką",
+          "info": "Kai įgalintas išankstinio užsakymo ženkliukas, produkto puslapyje taip pat bus rodomas išankstinio užsakymo mygtukas (jei produktas atitinka išankstinio užsakymo sąlygas)"
+        },
+        "header_limited_edition_badge": {
+          "content": "Riboto leidimo ženkliuko nustatymai"
+        },
+        "enable_limit_edition_badge": {
+          "label": "Įgalinti riboto leidimo ženkliuką"
+        },
+        "limit_edition_badge_tag": {
+          "label": "Riboto leidimo produkto žyma",
+          "info": "Nurodykite produkto žymą, kad būtų rodomas riboto leidimo ženkliukas"
+        },
+        "header_custom_badge": {
+          "content": "Individualūs ženkliukų nustatymai"
+        },
+        "paragraph_custom_badge": {
+          "content": "Pridėkite žymas prie produktų formatu _badge_name"
+        },
+        "enable_custom_badge": {
+          "label": "Įgalinti individualų ženkliuką"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Socialinė žiniasklaida",
+      "settings": {
+        "header_share": {
+          "content": "Socialinio dalinimosi nustatymai"
+        },
+        "enable_share_facebook": {
+          "label": "Įgalinti dalinimąsi „Facebook“"
+        },
+        "enable_share_twitter": {
+          "label": "Įgalinti dalinimąsi „Twitter“"
+        },
+        "enable_share_pinterest": {
+          "label": "Įgalinti dalinimąsi „Pinterest“"
+        },
+        "enable_share_linkedin": {
+          "label": "Įgalinti dalinimąsi „Linkedin“"
+        },
+        "header_socials": {
+          "content": "Mano socialinės paskyros"
+        },
+        "social_twitter_link": {
+          "label": "„Twitter“",
+          "info": "https://twitter.com/shopify"
+        },
+        "social_facebook_link": {
+          "label": "„Facebook“",
+          "info": "https://facebook.com/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "„Pinterest“",
+          "info": "https://pinterest.com/shopify"
+        },
+        "social_instagram_link": {
+          "label": "„Instagram“",
+          "info": "https://instagram.com/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "„TikTok“",
+          "info": "https://tiktok.com/@shopify"
+        },
+        "social_tumblr_link": {
+          "label": "„Tumblr“",
+          "info": "https://shopify.tumblr.com"
+        },
+        "social_snapchat_link": {
+          "label": "„Snapchat“",
+          "info": "https://www.snapchat.com/add/shopify"
+        },
+        "social_youtube_link": {
+          "label": "„YouTube“",
+          "info": "https://www.youtube.com/shopify"
+        },
+        "social_vimeo_link": {
+          "label": "„Vimeo“",
+          "info": "https://vimeo.com/shopify"
+        },
+        "social_linkedin_link": {
+          "label": "„Linkedin“",
+          "info": "https://linkedin.com/shopify"
+        },
+        "social_whatsapp_link": {
+          "label": "„Whatsapp“",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "social_reddit_link": {
+          "label": "„Reddit“",
+          "info": "https://reddit.com/shopify"
+        },
+        "social_discord_link": {
+          "label": "„Discord“",
+          "info": "https://discord.gg/shopify"
+        },
+        "social_bluesky_link": {
+          "label": "„BlueSky“",
+          "info": "https://bsky.app/profile/shopify.bsky.social"
+        }
+      }
+    },
+    "search-input": {
+      "name": "Paieškos elgsena",
+      "settings": {
+        "predictive_search_enabled": {
+          "label": "Įgalinti paieškos pasiūlymus"
+        },
+        "search_popular_keywords": {
+          "label": "Populiarūs paieškos raktažodžiai",
+          "info": "Atskirkite kelis raktažodžius kableliu"
+        }
+      }
+    },
+    "currency-format": {
+      "name": "Valiutos formatas",
+      "settings": {
+        "content": "Valiutų kodai",
+        "paragraph": "Krepšelio ir atsiskaitymo kainos visada rodo valiutų kodus. Pavyzdys: $1.00 USD.",
+        "currency_code_enabled": {
+          "label": "Rodyti valiutų kodus"
+        }
+      }
+    },
+    "cart": {
+      "name": "Krepšelio nustatymai",
+      "settings": {
+        "cart_bubble_style": {
+          "label": "Burbulo stilius",
+          "options__1": {
+            "label": "Krepšelis"
+          },
+          "options__2": {
+            "label": "Rėmelis"
+          },
+          "options__3": {
+            "label": "Tekstas"
+          },
+          "options__4": {
+            "label": "Krepšys"
+          }
+        },
+        "cart_type": {
+          "label": "Krepšelio tipas",
+          "drawer": {
+            "label": "Ištraukiamas"
+          },
+          "page": {
+            "label": "Puslapis"
+          }
+        },
+        "show_vendor": {
+          "label": "Rodyti tiekėją"
+        },
+        "show_cart_note": {
+          "label": "Įjungti krepšelio pastabą"
+        },
+        "cart_gift_wrapping_product": {
+          "label": "Dovanų pakavimo produktas",
+          "info": "Pridėkite produktą, kad krepšelio puslapyje būtų galima pasirinkti dovanų pakavimą"
+        },
+        "enable_cart_shipping_estimate": {
+          "label": "Rodyti pristatymo įvertinimą"
+        },
+        "enable_cart_apply_code": {
+          "label": "Įjungti nuolaidos kodo taikymą"
+        },
+        "header_free_shipping_progress_bar": {
+          "content": "Nemokamo pristatymo eigos juosta"
+        },
+        "enable_free_shipping_progress_bar": {
+          "label": "Įjungti nemokamo pristatymo eigos juostą"
+        },
+        "paragraph_no_free": {
+          "content": "+ Nemokamas pristatymas nepasiektas"
+        },
+        "paragraph_free": {
+          "content": "+ Nemokamas pristatymas pasiektas"
+        },
+        "shipping_text_color": {
+          "label": "Juostos teksto spalva"
+        },
+        "shipping_bar_color": {
+          "label": "Juostos fono spalva"
+        },
+        "free_shipping_threshold": {
+          "label": "Nemokamo pristatymo riba",
+          "info": "Įveskite sveiką sumą numatytąja parduotuvės valiuta; automatiškai konvertuojama į kitas valiutas."
+        },
+        "enable_free_shipping_confetti": {
+          "label": "Įjungti konfeti šventės efektą",
+          "info": "Konfeti šventės efektas bus suaktyvintas, kai krepšelis pasieks nemokamo pristatymo sumą"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Favicon paveikslėlis",
+          "info": "Bus sumažintas iki 32 x 32 pikselių"
+        }
+      }
+    },
+    "others": {
+      "name": "Kita",
+      "settings": {
+        "enable_browser_tab_title_flash": {
+          "label": "Įjungti skirtuko pavadinimo mirksėjimo efektą",
+          "info": "Perjunkite naršyklės skirtuko pavadinimą, kai puslapis neaktyvus, kad atkreiptumėte dėmesį"
+        },
+        "enable_festival_effect": {
+          "label": "Įjungti festivalio efektą"
+        },
+        "festival": {
+          "label": "Festivalis",
+          "options__1": {
+            "label": "Kalėdos"
+          }
+        },
+        "enable_header_overlay": {
+          "label": "Įjungti antraštės perdangą"
+        },
+        "header_overlay_position": {
+          "label": "Antraštės perdangos pozicija",
+          "options__1": {
+            "label": "Viršuje"
+          },
+          "options__2": {
+            "label": "Apačioje"
+          }
+        },
+        "enable_logo_overlay": {
+          "label": "Įjungti logotipo perdangą"
+        },
+        "enable_christmas_snow": {
+          "label": "Įjungti kalėdinį sniegą"
+        },
+        "christmas_snow_duration": {
+          "label": "Sniego trukmė"
+        },
+        "enable_footer_overlay": {
+          "label": "Įjungti poraštės perdangą"
+        },
+        "cursor_style": {
+          "label": "Žymeklio stilius",
+          "options__1": {
+            "label": "Numatytasis"
+          },
+          "options__2": {
+            "label": "Kalėdinė kojinė"
+          },
+          "options__3": {
+            "label": "Kalėdų senelio kepurė"
+          },
+          "options__4": {
+            "label": "Snaigė"
+          }
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "category": {
+        "product-display": "Produktų rodymas",
+        "media-layout": "Medija ir išdėstymas",
+        "content-info": "Turinys ir informacija",
+        "forms-interaction": "Formos ir sąveika",
+        "navigation-search": "Navigacija ir paieška",
+        "functional-widgets": "Funkcionalūs valdikliai",
+        "team-social-proof": "Komanda ir socialinis įrodymas",
+        "custom-advanced": "Individualus ir išplėstinis"
+      },
+      "layout": {
+        "enable_full_width": {
+          "label": "Įjungti visą plotį"
+        },
+        "grid": {
+          "header_content": "Tinklelio nustatymai",
+          "paragraph_content": "+ Tinklelio nustatymai",
+          "label": "Tinklelis"
+        },
+        "list": {
+          "header_content": "Sąrašo nustatymai",
+          "paragraph_content": "+ Sąrašo nustatymai",
+          "label": "Sąrašas"
+        },
+        "slider": {
+          "header_content": "Skaidrių juostos nustatymai",
+          "paragraph_content": "+ Skaidrių juostos nustatymai",
+          "label": "Skaidrių juosta"
+        },
+        "scroll": {
+          "header_content": "Slinkties nustatymai",
+          "paragraph_content": "+ Slinkties nustatymai",
+          "label": "Slinktis"
+        }
+      },
+      "desktop": {
+        "effect": {
+          "info": "Veiksminga kompiuteryje"
+        },
+        "show": {
+          "label": "Rodyti kompiuteryje"
+        }
+      },
+      "mobile": {
+        "header_content": "Mobilieji nustatymai",
+        "hide": {
+          "label": "Slėpti mobiliajame įrenginyje"
+        },
+        "show": {
+          "label": "Rodyti mobiliajame įrenginyje"
+        },
+        "effect": {
+          "info": "Veiksminga mobiliajame įrenginyje"
+        },
+        "disable_animation_effect": {
+          "label": "Išjungti animaciją mobiliajame įrenginyje"
+        }
+      },
+      "animation": {
+        "content": "Animacijos",
+        "image_behavior": {
+          "label": "Vaizdo elgsena",
+          "options__1": {
+            "label": "Nėra"
+          },
+          "options__2": {
+            "label": "Aplinkos judėjimas"
+          },
+          "options__3": {
+            "label": "Fiksuota fono pozicija"
+          },
+          "options__4": {
+            "label": "Priartinti slenkant"
+          },
+          "options__5": {
+            "label": "Paralaksinis slinkimas"
+          },
+          "info": "Priartinimo ir paralakso efektai yra išjungti mobiliajame įrenginyje, kad pagerėtų našumas."
+        }
+      },
+      "padding": {
+        "header_content": "Sekcijos atstumas",
+        "padding_top": {
+          "label": "Viršutinis atstumas"
+        },
+        "padding_bottom": {
+          "label": "Apatinis atstumas"
+        }
+      },
+      "margin": {
+        "header_content": "Sekcijos paraštė",
+        "margin_top": {
+          "label": "Viršutinė paraštė"
+        },
+        "margin_bottom": {
+          "label": "Apatinė paraštė"
+        }
+      },
+      "spacing": "Atstumas",
+      "colors": {
+        "header_content": "Spalvų nustatymai",
+        "scheme": {
+          "label": "Spalvų schema"
+        },
+        "foreground": {
+          "label": "Priekinio plano spalva"
+        },
+        "background": {
+          "label": "Fono spalva"
+        },
+        "enable_custom_color": {
+          "label": "Įjungti pasirinktinę spalvą"
+        },
+        "custom_color": {
+          "label": "Pasirinktinė spalva"
+        }
+      },
+      "position": {
+        "label": "Pozicija",
+        "options__1": {
+          "label": "Viršuje kairėje"
+        },
+        "options__2": {
+          "label": "Viršuje centre"
+        },
+        "options__3": {
+          "label": "Viršuje dešinėje"
+        },
+        "options__4": {
+          "label": "Viduryje kairėje"
+        },
+        "options__5": {
+          "label": "Viduryje centre"
+        },
+        "options__6": {
+          "label": "Vidurinis dešinys"
+        },
+        "options__7": {
+          "label": "Apatinis kairys"
+        },
+        "options__8": {
+          "label": "Apatinis centras"
+        },
+        "options__9": {
+          "label": "Apatinis dešinys"
+        }
+      },
+      "text-alignment": {
+        "label": "Turinio lygiavimas"
+      },
+      "text-content": {
+        "header_content": "Antraštė ir aprašymas",
+        "caption": {
+          "label": "Antraštė"
+        },
+        "heading": {
+          "label": "Antraštė",
+          "decorative": {
+            "label": "Dekoratyvinė antraštė"
+          },
+          "hollow": {
+            "label": "Tuščiaviduris šriftas"
+          },
+          "size": {
+            "label": "Antraštės dydis",
+            "options__1": {
+              "label": "Mažas"
+            },
+            "options__2": {
+              "label": "Vidutinis"
+            },
+            "options__3": {
+              "label": "Didelis"
+            },
+            "options__4": {
+              "label": "Ypač didelis"
+            }
+          },
+          "uppercase": {
+            "label": "Antraštė didžiosiomis raidėmis"
+          },
+          "color": {
+            "label": "Antraštės spalva"
+          }
+        },
+        "description": {
+          "label": "Aprašymas"
+        },
+        "effect": {
+          "label": "Teksto efektas",
+          "options__1": {
+            "label": "Nėra"
+          },
+          "options__2": {
+            "label": "Šešėlis"
+          },
+          "options__3": {
+            "label": "Fonas"
+          }
+        },
+        "limit_description_height": {
+          "label": "Apriboti aprašymo aukštį"
+        }
+      },
+      "content": {
+        "header_content": "Turinio nustatymai",
+        "content_width": {
+          "label": "Turinio plotis",
+          "options__1": {
+            "label": "Siauras"
+          },
+          "options__2": {
+            "label": "Normalus"
+          },
+          "options__3": {
+            "label": "Platus"
+          }
+        }
+      },
+      "card": {
+        "header_content": "Kortelės nustatymai",
+        "card_size": {
+          "label": "Kortelės dydis",
+          "options_1": {
+            "label": "Mažas"
+          },
+          "options_2": {
+            "label": "Vidutinis"
+          },
+          "options_3": {
+            "label": "Didelis"
+          }
+        },
+        "show_card_wrapper": {
+          "label": "Rodyti kortelės apvalkalą"
+        },
+        "card_wrapper_scheme": {
+          "label": "Apvalkalo spalvų schema"
+        }
+      },
+      "columns": {
+        "label": "Stulpelių skaičius",
+        "options__1": {
+          "label": "1 stulpelis"
+        },
+        "options__2": {
+          "label": "2 stulpeliai"
+        },
+        "options__3": {
+          "label": "3 stulpeliai"
+        },
+        "options__4": {
+          "label": "4 stulpeliai"
+        }
+      },
+      "banner": {
+        "header_content": "Banerio nustatymai",
+        "top_content": "Viršutinio banerio nustatymai",
+        "height": {
+          "label": "Banerio aukštis",
+          "options__1": {
+            "label": "Mažas",
+            "info": "Rekomenduojama 1800 x 600 pikselių .jpg"
+          },
+          "options__2": {
+            "label": "Vidutinis",
+            "info": "Rekomenduojama 1800 x 800 pikselių .jpg"
+          },
+          "options__3": {
+            "label": "Didelis",
+            "info": "Rekomenduojama 1800 x 1000 pikselių .jpg"
+          },
+          "options__4": {
+            "label": "Prisitaikyti"
+          },
+          "options__5": {
+            "label": "Siauras",
+            "info": "Rekomenduojama 1800 x 300 pikselių .jpg"
+          }
+        },
+        "height_mobile": {
+          "info": "Rekomenduojama 640 x 960 pikselių .jpg"
+        }
+      },
+      "breadcrumb": {
+        "show": {
+          "label": "Rodyti navigacijos schemą"
+        }
+      },
+      "icon": {
+        "label": "Piktograma",
+        "groups": {
+          "shop": "Parduotuvė",
+          "shipping": "Pristatymas",
+          "order": "Užsakymas",
+          "communication": "Komunikacija",
+          "tech": "Technologijos",
+          "food_drink": "Maistas ir gėrimai",
+          "clothing": "Drabužiai",
+          "sports": "Sportas",
+          "others": "Kita"
+        },
+        "options__1": {
+          "label": "Nėra"
+        },
+        "options__2": {
+          "label": "Krepšelis"
+        },
+        "options__3": {
+          "label": "Noras"
+        },
+        "options__4": {
+          "label": "Išpardavimas"
+        },
+        "options__5": {
+          "label": "Naujas"
+        },
+        "options__6": {
+          "label": "Karšta"
+        },
+        "options__7": {
+          "label": "Dovana"
+        },
+        "options__8": {
+          "label": "Sunkvežimis"
+        },
+        "options__9": {
+          "label": "Lėktuvas"
+        },
+        "options__10": {
+          "label": "Garlaivis"
+        },
+        "options__11": {
+          "label": "Sekti"
+        },
+        "options__12": {
+          "label": "Grąžinimas"
+        },
+        "options__13": {
+          "label": "Grąžinti pinigus"
+        },
+        "options__14": {
+          "label": "Saugumas"
+        },
+        "options__15": {
+          "label": "Kortelė"
+        },
+        "options__16": {
+          "label": "Pinigai"
+        },
+        "options__17": {
+          "label": "Telefonas"
+        },
+        "options__18": {
+          "label": "El. paštas"
+        },
+        "options__19": {
+          "label": "Pokalbis"
+        },
+        "options__20": {
+          "label": "24 val."
+        },
+        "options__21": {
+          "label": "Aptarnavimas"
+        },
+        "options__22": {
+          "label": "Klausimas"
+        },
+        "options__23": {
+          "label": "Siųsti"
+        },
+        "options__24": {
+          "label": "WIFI"
+        },
+        "options__25": {
+          "label": "Bluetooth"
+        },
+        "options__26": {
+          "label": "Kamera"
+        },
+        "options__27": {
+          "label": "AR"
+        },
+        "options__28": {
+          "label": "VR"
+        },
+        "options__29": {
+          "label": "Spausdinti"
+        },
+        "options__30": {
+          "label": "Nuskaityti"
+        },
+        "options__31": {
+          "label": "3D"
+        },
+        "options__32": {
+          "label": "Apple"
+        },
+        "options__33": {
+          "label": "Morka"
+        },
+        "options__34": {
+          "label": "Citrina"
+        },
+        "options__35": {
+          "label": "Mėsainis"
+        },
+        "options__36": {
+          "label": "Tortas"
+        },
+        "options__37": {
+          "label": "Kava"
+        },
+        "options__38": {
+          "label": "Pienas"
+        },
+        "options__39": {
+          "label": "Alus"
+        },
+        "options__40": {
+          "label": "Ledai"
+        },
+        "options__41": {
+          "label": "Šakutė ir šaukštas"
+        },
+        "options__42": {
+          "label": "Deimantas"
+        },
+        "options__43": {
+          "label": "Laikrodis"
+        },
+        "options__44": {
+          "label": "Liniuotė"
+        },
+        "options__45": {
+          "label": "Akis"
+        },
+        "options__46": {
+          "label": "Varpo skambutis"
+        },
+        "options__47": {
+          "label": "Šviesa"
+        },
+        "options__48": {
+          "label": "Baterija"
+        },
+        "options__49": {
+          "label": "Žvaigždė"
+        },
+        "options__50": {
+          "label": "Knyga"
+        },
+        "options__51": {
+          "label": "Suknelė"
+        },
+        "options__52": {
+          "label": "Kelnės"
+        },
+        "options__53": {
+          "label": "Batas"
+        },
+        "options__54": {
+          "label": "Kepurė"
+        },
+        "options__55": {
+          "label": "Sijonas"
+        },
+        "options__56": {
+          "label": "Viršūnės"
+        },
+        "options__57": {
+          "label": "Šortai"
+        },
+        "options__58": {
+          "label": "Kojinės"
+        },
+        "options__59": {
+          "label": "Krepšys"
+        },
+        "options__60": {
+          "label": "Bėgimas"
+        },
+        "options__61": {
+          "label": "Svorio kilnojimas"
+        },
+        "options__62": {
+          "label": "Plaukimas"
+        },
+        "options__63": {
+          "label": "Važiavimas dviračiu"
+        },
+        "options__64": {
+          "label": "Joga"
+        },
+        "options__65": {
+          "label": "Slidinėjimas"
+        },
+        "options__66": {
+          "label": "Kalendorius"
+        }
+      },
+      "media": {
+        "header_content": "Medijos nustatymai",
+        "media_fit": {
+          "label": "Medijos pritaikymas",
+          "options__1": {
+            "label": "Užpildyti"
+          },
+          "options__2": {
+            "label": "Talpinti"
+          }
+        }
+      },
+      "image": {
+        "header_content": "Vaizdo nustatymai",
+        "image_picker": {
+          "label": "Pasirinkti vaizdą"
+        },
+        "show_image": {
+          "label": "Rodyti vaizdą"
+        },
+        "show_background_image": {
+          "label": "Rodyti fono vaizdą"
+        },
+        "background_image_picker": {
+          "label": "Fono vaizdas"
+        },
+        "image_fixed": {
+          "label": "Fiksuota vaizdo pozicija"
+        },
+        "image_opacity": {
+          "label": "Vaizdo nepermatomumas"
+        },
+        "image_blur": {
+          "label": "Vaizdo suliejimas"
+        },
+        "image_overlay_opacity": {
+          "label": "Vaizdo perdangos nepermatomumas"
+        },
+        "image_width": {
+          "label": "Vaizdo plotis",
+          "options__1": {
+            "label": "Mažas"
+          },
+          "options__2": {
+            "label": "Vidutinis"
+          },
+          "options__3": {
+            "label": "Didelis"
+          }
+        },
+        "image_height": {
+          "label": "Vaizdo aukštis",
+          "options__1": {
+            "label": "Mažas"
+          },
+          "options__2": {
+            "label": "Vidutinis"
+          },
+          "options__3": {
+            "label": "Didelis"
+          },
+          "options__4": {
+            "label": "Prisitaikyti"
+          }
+        },
+        "image_ratio": {
+          "label": "Vaizdo santykis",
+          "options__1": {
+            "label": "Kvadratas (1:1)"
+          },
+          "options__2": {
+            "label": "Portretas (4:5)"
+          },
+          "options__3": {
+            "label": "Kraštovaizdis (8:5)"
+          },
+          "options__4": {
+            "label": "Panoraminis (16:9)"
+          },
+          "options__5": {
+            "label": "Siauras (20:9)"
+          }
+        }
+      },
+      "video": {
+        "header_content": "Vaizdo įrašo nustatymai",
+        "video": {
+          "label": "Vaizdo įrašas",
+          "info": "Rekomenduojama įkelti 10–15 sekundžių trukmės trumpus vaizdo įrašus, kad optimizuotumėte įkėlimo greitį ir patirtį."
+        },
+        "video_url": {
+          "label": "Įterpti vaizdo įrašo URL",
+          "info": "Naudokite „YouTube“ arba „Vimeo“ URL"
+        },
+        "enable_controls": {
+          "label": "Įgalinti vaizdo įrašo valdiklius"
+        },
+        "enable_autoload": {
+          "label": "Įgalinti automatinį vaizdo įrašo įkėlimą",
+          "info": "Apsvarstykite galimybę išjungti, kad pagerintumėte SEO, kai vaizdo įrašas yra pagrindinėje pirmojo ekrano srityje."
+        },
+        "enable_looping": {
+          "label": "Įgalinti vaizdo įrašo kartojimą"
+        },
+        "cover_image": {
+          "label": "Viršelio vaizdas"
+        },
+        "video_overlay_opacity": {
+          "label": "Vaizdo įrašo perdangos nepermatomumas"
+        },
+        "video_width": {
+          "label": "Vaizdo įrašo plotis"
+        },
+        "video_height": {
+          "label": "Vaizdo įrašo aukštis"
+        }
+      },
+      "seo": {
+        "header_content": "SEO optimizavimas",
+        "seo_title": {
+          "label": "Skyriaus pavadinimas",
+          "info": "Padeda įrenginiams apibūdinti šį skyrių, pagerinant SEO balus"
+        },
+        "if_as_main_area": {
+          "label": "Kaip pagrindinė sritis pirmame ekrane",
+          "info": "Jei nustatyta kaip pagrindinė sritis viršutinėje dalyje, ji bus optimizuota siekiant pagerinti SEO balą. Sužinokite daugiau apie [LCP](https://web.dev/articles/lcp)"
+        }
+      },
+      "collection": {
+        "label": "Pasirinkite produktų rinkinį"
+      },
+      "url": {
+        "label": "Pasirinkite nuorodą"
+      },
+      "link-list": {
+        "label": "Meniu"
+      },
+      "social-list": {
+        "header_content": "Socialiniai nustatymai",
+        "show_social": {
+          "label": "Rodyti socialinius tinklus"
+        },
+        "social_style": {
+          "label": "Socialinis stilius",
+          "options__1": {
+            "label": "Piktograma"
+          },
+          "options__2": {
+            "label": "Rėmelis"
+          },
+          "options__3": {
+            "label": "Įvyniojimas"
+          }
+        },
+        "social_type": {
+          "label": "Socialinis tipas"
+        }
+      },
+      "product-list": {
+        "label": "Pasirinkite produktų sąrašą"
+      },
+      "product": {
+        "label": "Pasirinkite produktą"
+      },
+      "article": {
+        "label": "Pasirinkite straipsnį"
+      },
+      "blog": {
+        "label": "Pasirinkite tinklaraštį"
+      },
+      "slider": {
+        "header_content": "Skaidrių juostos nustatymai",
+        "paragraph_content": "+ Skaidrių juostos nustatymai",
+        "enable_desktop_slider": {
+          "label": "Įgalinti skaidrių juostą kompiuteryje"
+        },
+        "enable_mobile_slider": {
+          "label": "Įgalinti skaidrių juostą mobiliajame įrenginyje"
+        },
+        "enable_slider_overlay": {
+          "label": "Įgalinti skaidrių juostos perdangą"
+        },
+        "auto_rotate": {
+          "label": "Įgalinti automatinį paleidimą"
+        },
+        "change_slides_speed": {
+          "label": "Automatinio paleidimo intervalas"
+        },
+        "show_nav_buttons": {
+          "label": "Rodyti naršymo mygtukus"
+        },
+        "nav_button_style": {
+          "label": "Naršymo mygtuko stilius",
+          "options__1": {
+            "label": "Paprastas"
+          },
+          "options__2": {
+            "label": "Rėmelis"
+          },
+          "options__3": {
+            "label": "Vientisas"
+          },
+          "options__4": {
+            "label": "Plaukiojantis"
+          }
+        },
+        "show_page_dots": {
+          "label": "Rodyti puslapiavimo taškus"
+        }
+      },
+      "pagination": {
+        "style": {
+          "label": "Puslapiavimo stilius",
+          "options__1": {
+            "label": "Puslapių numeravimas"
+          },
+          "options__2": {
+            "label": "Įkelti daugiau"
+          },
+          "options__3": {
+            "label": "Neribotas įkėlimas"
+          }
+        },
+        "items_per_page": {
+          "label": "Elementų viename puslapyje"
+        }
+      },
+      "button": {
+        "header_content": "Mygtuko nustatymai",
+        "header_primary_content": "Pagrindinis mygtukas",
+        "header_secondary_content": "Antrinis mygtukas",
+        "show_button": {
+          "label": "Rodyti mygtuką"
+        },
+        "button_label": {
+          "label": "Mygtuko etiketė",
+          "info": "Palikite tuščią, kad paslėptumėte mygtuką"
+        },
+        "button_link": {
+          "label": "Mygtuko nuoroda"
+        },
+        "button_style": {
+          "label": "Mygtuko stilius",
+          "options__1": {
+            "label": "Pagrindinis"
+          },
+          "options__2": {
+            "label": "Antrinis"
+          }
+        },
+        "button_arrow": {
+          "label": "Mygtukas rodo rodyklę"
+        }
+      },
+      "newsletter": {
+        "header_content": "Naujienlaiškis",
+        "show_newsletter": {
+          "label": "Rodyti naujienlaiškį",
+          "info": "Kiekvienas prisiregistravimas sukurs klientą jūsų parduotuvėje."
+        },
+        "input_style": {
+          "label": "Įvesties stilius",
+          "options__1": {
+            "label": "Normalus"
+          },
+          "options__2": {
+            "label": "Linija"
+          },
+          "options__3": {
+            "label": "Atskiras"
+          }
+        }
+      },
+      "author": {
+        "header_content": "Autorius",
+        "name": {
+          "label": "Autoriaus vardas"
+        },
+        "avatar": {
+          "label": "Autoriaus avataras"
+        },
+        "show_verified": {
+          "label": "Rodyti patvirtintą"
+        }
+      },
+      "discount": {
+        "code": {
+          "label": "Nuolaidos kodas"
+        }
+      },
+      "collapse": {
+        "default_expand": {
+          "label": "Numatytasis išplėtimas"
+        }
+      },
+      "recommendation_products": {
+        "show": {
+          "label": "Rodyti rekomenduojamus produktus"
+        },
+        "type": {
+          "label": "Rekomendacijos metodas",
+          "info": "Išmaniosios rekomendacijos automatiškai pasiūlys susijusius produktus, atsižvelgiant į naujausią naršymo istoriją",
+          "options__1": {
+            "label": "Išmanus"
+          },
+          "options__2": {
+            "label": "Rankinis"
+          }
+        },
+        "header_auto": {
+          "content": "Išmaniosios rekomendacijos nustatymai"
+        },
+        "paragraph_auto": {
+          "content": "+ Išmaniosios rekomendacijos nustatymai"
+        },
+        "auto_limit": {
+          "label": "Didžiausias rodomų produktų skaičius"
+        },
+        "header_manual": {
+          "content": "Rankinės rekomendacijos nustatymai"
+        },
+        "paragraph_manual": {
+          "content": "+ Rankinės rekomendacijos nustatymai"
+        }
+      }
+    },
+    "apps": {
+      "name": "Programėlės",
+      "settings": {
+        "include_margins": {
+          "label": "Padaryti sekcijos paraštes tokias pačias kaip temos"
+        }
+      },
+      "presets": {
+        "name": "Programėlės"
+      }
+    },
+    "breadcrumb": {
+      "name": "Navigacijos grandinė"
+    },
+    "announcement-bar": {
+      "name": "Skelbimų juosta",
+      "settings": {
+        "social_media": {
+          "content": "Socialinė žiniasklaida"
+        },
+        "show_social": {
+          "label": "Rodyti socialinę žiniasklaidą"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Skelbimas",
+          "settings": {
+            "content": {
+              "label": "Skelbimas"
+            },
+            "link": {
+              "label": "Nuoroda"
+            }
+          }
+        },
+        "link": {
+          "name": "Greita nuoroda",
+          "settings": {
+            "text": {
+              "label": "Tekstas"
+            },
+            "link": {
+              "label": "Nuoroda"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Skelbimų juosta"
+      }
+    },
+    "seamless-scroll": {
+      "name": "Besisukantis tekstas",
+      "settings": {
+        "direction": {
+          "label": "Slinkimo kryptis",
+          "options__1": {
+            "label": "Į kairę"
+          },
+          "options__2": {
+            "label": "Į dešinę"
+          }
+        },
+        "gap": {
+          "label": "Tarpas tarp langelių"
+        },
+        "speed": {
+          "label": "Greitis",
+          "info": "Atstumas, įveikiamas per sekundę, px"
+        },
+        "display_border_blur": {
+          "label": "Rodyti kraštinės suliejimą"
+        },
+        "enable_scroll_synergy": {
+          "label": "Įgalinti slinkimo sinergiją"
+        }
+      },
+      "blocks": {
+        "text": {
+          "name": "Tekstas",
+          "settings": {
+            "content": {
+              "label": "Turinys"
+            },
+            "font_size": {
+              "label": "Šrifto dydis"
+            },
+            "font_weight": {
+              "label": "Šrifto storis",
+              "options__1": {
+                "label": "Plonas"
+              },
+              "options__2": {
+                "label": "Lengvas"
+              },
+              "options__3": {
+                "label": "Įprastas"
+              },
+              "options__4": {
+                "label": "Paryškintas"
+              },
+              "options__5": {
+                "label": "Juodas"
+              },
+              "info": "Šrifto storio parinktys priklauso nuo pasirinktos šrifto šeimos; kai kurios palaiko mažiau storių"
+            },
+            "header_custom_color": {
+              "content": "Individualūs spalvų nustatymai"
+            }
+          }
+        },
+        "icon": {
+          "name": "Piktograma",
+          "settings": {
+            "icon_size": {
+              "label": "Piktogramos dydis"
+            },
+            "header_custom_color": {
+              "content": "Individualūs spalvų nustatymai"
+            }
+          }
+        },
+        "image": {
+          "name": "Vaizdas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojama 100 x 100 pikselių .jpg"
+            },
+            "image_size": {
+              "label": "Vaizdo dydis"
+            },
+            "image_rotate": {
+              "label": "Vaizdo pasukimo kampas"
+            }
+          }
+        },
+        "spacer": {
+          "name": "Tarpiklis",
+          "settings": {
+            "width": {
+              "label": "Tarpiklio plotis"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Besisukantis tekstas"
+      }
+    },
+    "countdown": {
+      "name": "Atgalinis skaičiavimas",
+      "settings": {
+        "show": {
+          "label": "Rodyti atgalinį skaičiavimą"
+        },
+        "simple_style": {
+          "label": "Įgalinti paprastą stilių"
+        },
+        "countdown_header": {
+          "content": "Atgalinio skaičiavimo nustatymai"
+        },
+        "end_time": {
+          "label": "Pabaigos laikas",
+          "info": "Pabaigos laiko formatas: yyyy-mm-dd hh:mm, pvz., 2024-05-01 12:25, naudoja parduotuvės laiko juostos nustatymus, [Keisti parduotuvės laiko juostą](/admin/settings/general)"
+        },
+        "end_text": {
+          "label": "Pranešimas pasibaigus"
+        },
+        "hide_when_end": {
+          "label": "Slėpti atgalinį skaičiavimą pasibaigus"
+        },
+        "timer_background_color": {
+          "label": "Laikmačio fono spalva"
+        },
+        "timer_foreground_color": {
+          "label": "Laikmačio teksto spalva"
+        }
+      },
+      "presets": {
+        "name": "Atgalinis skaičiavimas"
+      }
+    },
+    "collection-thumbnails": {
+      "name": "Rinkinio miniatiūros",
+      "settings": {
+        "style": {
+          "label": "Išdėstymo stilius",
+          "options__1": {
+            "label": "Horizontalus"
+          },
+          "options__2": {
+            "label": "Vertikalus"
+          }
+        },
+        "adapt_transparent_image": {
+          "label": "Pritaikyti skaidriam vaizdui",
+          "info": "Jei kolekcijos vaizdas turi skaidrų foną, rekomenduojama įjungti šią parinktį, kad būtų užtikrintas optimalus rodymas."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kolekcija",
+          "settings": {
+            "heading": {
+              "info": "Palikite tuščią, kad būtų naudojamas pasirinktos kolekcijos pavadinimas"
+            },
+            "image": {
+              "info": "Rekomenduojamas 200 x 200 pikselių .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kolekcijos miniatiūros"
+      }
+    },
+    "narrow-banner-image": {
+      "name": "Siauras reklamjuostės vaizdas",
+      "settings": {
+        "image_mobile": {
+          "info": "Rekomenduojamas 640 x 150 pikselių .jpg"
+        }
+      },
+      "presets": {
+        "name": "Siauras reklamjuostės vaizdas"
+      }
+    },
+    "drawer": {
+      "name": "Šoninis stalčius"
+    },
+    "cart-drawer": {
+      "name": "Pirkinių krepšelio stalčius",
+      "settings": {
+        "paragraph": {
+          "content": "Norėdami rodyti pirkinių krepšelio stalčių, eikite į [Šablono nustatymai](/editor?context=theme&category=cart) ir pirkinių krepšelio nustatymuose pasirinkite „Stalčius“ kaip pirkinių krepšelio tipą."
+        },
+        "header_empty": {
+          "content": "Tuščio krepšelio nustatymai"
+        },
+        "header_not_empty": {
+          "content": "Ne tuščio krepšelio nustatymai"
+        },
+        "show_complementary_products": {
+          "label": "Rodyti papildomus produktus",
+          "info": "Rodyti produktus, susijusius su paskutiniu į krepšelį įdėtu produktu. Pirmiausia pridėkite papildomų produktų prie prekių"
+        }
+      }
+    },
+    "localization-drawer": {
+      "name": "Regionas ir kalba",
+      "settings": {
+        "show_filter": {
+          "label": "Rodyti paiešką"
+        },
+        "show_regions": {
+          "label": "Rodyti regionus"
+        },
+        "show_languages": {
+          "label": "Rodyti kalbas"
+        }
+      }
+    },
+    "search-drawer": {
+      "name": "Paieškos stalčius"
+    },
+    "quick-add-drawer": {
+      "name": "Greito pirkimo stalčius",
+      "settings": {
+        "product": {
+          "label": "Peržiūros produktas",
+          "info": "Atkreipkite dėmesį, kad peržiūros produktas skirtas tik išdėstymo ir stiliaus testavimui"
+        }
+      }
+    },
+    "product-compare-table": {
+      "name": "Produktų palyginimo lentelė",
+      "settings": {
+        "header_content": {
+          "content": "Lentelės nustatymai"
+        },
+        "show_variant_options": {
+          "label": "Rodyti varianto parinktis",
+          "info": "Valdo, ar palyginimo lentelėje rodyti produkto varianto atributus (pvz., spalvą, dydį ir t. t.)"
+        },
+        "show_weight": {
+          "label": "Rodyti produkto svorį"
+        }
+      },
+      "blocks": {
+        "shopify_metafield": {
+          "name": "Kategorijos meta laukas",
+          "settings": {
+            "key": {
+              "label": "Atributo raktas"
+            },
+            "label": {
+              "label": "Atributo etiketė",
+              "info": "Pritaikoma etiketės reikšmė"
+            },
+            "paragraph__1": {
+              "content": "Meta laukų rakto reikšmę galima nustatyti ir peržiūrėti Shopify administratoriaus srityje „Nustatymai“ > „Meta laukai“. Norėdami gauti daugiau informacijos, žr. [Individualūs meta laukai](https://help.shopify.com/en/manual/custom-data/metafields)."
+            },
+            "paragraph__2": {
+              "content": "Kategorijos meta laukai yra integruoti Shopify meta laukai su vardų sritimi „shopify“. Norėdami gauti daugiau informacijos, žr. [Kategorijos meta laukai](https://help.shopify.com/en/manual/custom-data/metafields/category-metafields)."
+            }
+          }
+        },
+        "custom_metafield": {
+          "name": "Individualus meta laukas",
+          "settings": {
+            "key": {
+              "label": "Atributo raktas"
+            },
+            "label": {
+              "label": "Atributo etiketė"
+            },
+            "paragraph": {
+              "content": "Metafield reikšmės raktą galima nustatyti ir peržiūrėti Shopify administratoriaus srityje „Nustatymai“ > „Metafield“. Norėdami gauti daugiau informacijos, žr. [Individualūs Metafield](https://help.shopify.com/en/manual/custom-data/metafields). Palaikomi reikšmių tipai: data, pinigai, svoris, data ir laikas, įvertinimas, spalva, vienos eilutės tekstas, sveikasis skaičius, dešimtainis skaičius, matmuo ir tūris. Reikšmių sąrašas nepalaikomas."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Produktų palyginimo lentelė"
+      }
+    },
+    "testimonial": {
+      "name": "Atsiliepimai",
+      "settings": {
+        "paragraph": {
+          "content": "Pridėkite pakankamai blokų, kad įgalintumėte slinkimą"
+        },
+        "direction": {
+          "label": "Slinkimo kryptis",
+          "options__1": {
+            "label": "Ta pati"
+          },
+          "options__2": {
+            "label": "Priešinga"
+          }
+        },
+        "speed": {
+          "label": "Greitis",
+          "info": "Atstumas, įveikiamas per sekundę, px"
+        },
+        "star_color": {
+          "label": "Žvaigždės spalva"
+        },
+        "enlarge_first_letter": {
+          "label": "Padidinti pirmąją raidę"
+        },
+        "image": {
+          "info": "Rekomenduojamas 800 x 600 px .jpg formatas"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Kliento atsiliepimas",
+          "settings": {
+            "rating": {
+              "label": "Įvertinimas"
+            },
+            "content": {
+              "label": "Atsiliepimo turinys"
+            },
+            "author_avatar": {
+              "info": "Rekomenduojamas 50 x 50 px .jpg formatas"
+            }
+          }
+        },
+        "image": {
+          "name": "Vaizdas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojamas 400 x 300 px .jpg formatas"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Atsiliepimai"
+      }
+    },
+    "custom-section-header": {
+      "name": "Individuali skilties antraštė",
+      "settings": {
+        "header_header": {
+          "content": "Skilties antraštės nustatymai"
+        },
+        "show_section_header": {
+          "label": "Rodyti skilties antraštę"
+        },
+        "water_text": {
+          "label": "Vandens ženklo fono tekstas"
+        },
+        "show_title_bottom_line": {
+          "label": "Rodyti apatinę liniją"
+        }
+      },
+      "presets": {
+        "name": "Individuali skilties antraštė"
+      }
+    },
+    "custom-liquid": {
+      "name": "Individualus Liquid",
+      "settings": {
+        "custom_liquid": {
+          "label": "Liquid kodas",
+          "info": "Pridėkite programos fragmentų arba kito kodo, kad sukurtumėte išplėstinius tinkinimus. [Sužinokite daugiau](https://shopify.dev/docs/api/liquid)"
+        }
+      },
+      "presets": {
+        "name": "Individualus Liquid"
+      }
+    },
+    "contact-form": {
+      "name": "Kontaktinė forma",
+      "settings": {
+        "heading": {
+          "label": "Formos antraštė"
+        },
+        "description": {
+          "label": "Formos aprašymas"
+        },
+        "show_form_phone": {
+          "label": "Rodyti telefono numerio lauką"
+        },
+        "form_first": {
+          "label": "Forma pateikiama pirma"
+        },
+        "header_more": {
+          "content": "Daugiau kontaktinės informacijos"
+        },
+        "show_more_contact": {
+          "label": "Rodyti daugiau kontaktinės informacijos"
+        },
+        "more_address": {
+          "label": "Kontaktinis adresas"
+        },
+        "more_phone": {
+          "label": "Kontaktinis telefono numeris"
+        },
+        "more_email": {
+          "label": "Kontaktinis el. paštas"
+        },
+        "more_business_hours": {
+          "label": "Darbo valandos"
+        }
+      },
+      "presets": {
+        "name": "Kontaktinė forma"
+      }
+    },
+    "popup": {
+      "name": "Iššokantis įspėjimas"
+    },
+    "popup-newsletter": {
+      "name": "Iššokantis įvykis",
+      "settings": {
+        "disable_for_holder": {
+          "label": "Išjungti prisijungusiems vartotojams",
+          "info": "Netaikoma, kai tema yra redagavimo režime."
+        },
+        "delay": {
+          "label": "Delso laikas",
+          "info": "Delsimas netaikomas, kai tema yra redagavimo režime."
+        },
+        "frequency": {
+          "label": "Rodymo dažnumas"
+        },
+        "image": {
+          "info": "Rekomenduojamas 360 x 480 px .jpg formatas. Nerodomas mobiliajame įrenginyje, kad atitiktų Google tarpinio puslapio gaires, siekiant pagerinti SEO"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Antraštė"
+        },
+        "text": {
+          "name": "Tekstas"
+        },
+        "newsletter": {
+          "name": "Prenumeratos forma"
+        },
+        "buttons": {
+          "name": "Mygtukai"
+        },
+        "social_list": {
+          "name": "Socialinis sąrašas"
+        },
+        "discount": {
+          "name": "Nuolaida"
+        },
+        "countdown": {
+          "name": "Atgalinis skaičiavimas"
+        }
+      }
+    },
+    "popup-age-verify": {
+      "name": "Amžiaus patvirtinimo iššokantis langas",
+      "settings": {
+        "debug_mode": {
+          "label": "Įgalinti derinimo režimą",
+          "info": "Priverstinai rodyti amžiaus patvirtinimo iššokantį langą kiekvieną kartą atnaujinant tik redagavimo tikslais. Paleisdami savo parduotuvę būtinai išjunkite [derinimo režimą]."
+        },
+        "header_background": {
+          "content": "Fono nustatymai"
+        },
+        "paragraph_message": {
+          "content": "+ Pranešimas nepilnamečiams"
+        },
+        "declined_heading": {
+          "label": "Atmesta antraštė"
+        },
+        "declined_description": {
+          "label": "Atmestas aprašymas"
+        }
+      }
+    },
+    "tool-bar": {
+      "name": "Įrankių juosta",
+      "settings": {
+        "position": {
+          "label": "Rodymo pozicija",
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Dešinėje"
+          }
+        }
+      },
+      "blocks": {
+        "search": {
+          "name": "Paieška"
+        },
+        "global": {
+          "name": "Kalba ir regionas"
+        },
+        "phone": {
+          "name": "Telefonas",
+          "settings": {
+            "phone": {
+              "label": "Telefonas"
+            }
+          }
+        },
+        "email": {
+          "name": "El. paštas",
+          "settings": {
+            "email": {
+              "label": "El. paštas"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Iššokantis įvykis",
+          "settings": {
+            "icon": {
+              "label": "Piktograma",
+              "options__1": {
+                "label": "El. paštas"
+              },
+              "options__2": {
+                "label": "Dovana"
+              }
+            }
+          }
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Logotipų sąrašas",
+      "settings": {
+        "enable_gray": {
+          "label": "Įgalinti pilkos spalvos atspalvius"
+        },
+        "enable_chaser_light": {
+          "label": "Įgalinti persekiojančios šviesos efektą",
+          "info": "Šviesos persekiojimo efektas galimas tik tada, kai įjungtas pilkos spalvos režimas"
+        },
+        "interval": {
+          "label": "Apšvietimo intervalas"
+        },
+        "new_tab_open": {
+          "label": "Atidaryti naujame skirtuke",
+          "info": "Atidarykite nuorodą naujame skirtuke, taikoma išorinėms nuorodoms"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logotipas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojamas 300 x 300 pikselių .png"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Logotipų sąrašas"
+      }
+    },
+    "text-with-icons": {
+      "name": "Tekstas su piktogramomis",
+      "settings": {
+        "icon_size": {
+          "label": "Piktogramos dydis",
+          "options__1": {
+            "label": "Mažas"
+          },
+          "options__2": {
+            "label": "Vidutinis"
+          },
+          "options__3": {
+            "label": "Didelis"
+          }
+        },
+        "hide_description": {
+          "label": "Slėpti aprašymą mobiliajame įrenginyje",
+          "info": "Kad mobiliojo įrenginio išdėstymas būtų kompaktiškesnis, galite pasirinkti slėpti aprašymą"
+        }
+      },
+      "blocks": {
+        "icon_text": {
+          "name": "Piktogramos tekstas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojamas 100 x 100 pikselių .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Tekstas su piktogramomis"
+      }
+    },
+    "video-banner": {
+      "name": "Vaizdo įrašo antraštė",
+      "settings": {
+        "video_height": {
+          "label": "Vaizdo įrašo aukštis",
+          "options__1": {
+            "label": "Prisitaikyti"
+          },
+          "options__2": {
+            "label": "Mažas"
+          },
+          "options__3": {
+            "label": "Vidutinis"
+          },
+          "options__4": {
+            "label": "Didelis"
+          }
+        }
+      },
+      "presets": {
+        "name": "Vaizdo įrašo antraštė"
+      }
+    },
+    "image-comparison-banner": {
+      "name": "Vaizdų palyginimo antraštė",
+      "settings": {
+        "comparison_direction": {
+          "label": "Palyginimo kryptis",
+          "options__1": {
+            "label": "Horizontalus palyginimas"
+          },
+          "options__2": {
+            "label": "Vertikalus palyginimas"
+          }
+        },
+        "header_before": {
+          "content": "Ankstesni nustatymai"
+        },
+        "before_image": {
+          "label": "Ankstesnis vaizdas"
+        },
+        "before_heading": {
+          "label": "Ankstesnė antraštė"
+        },
+        "before_heading_color": {
+          "label": "Ankstesnės antraštės spalva"
+        },
+        "header_after": {
+          "content": "Vėlesni nustatymai"
+        },
+        "after_image": {
+          "label": "Vėlesnis vaizdas"
+        },
+        "after_heading": {
+          "label": "Vėlesnė antraštė"
+        },
+        "after_heading_color": {
+          "label": "Vėlesnės antraštės spalva"
+        }
+      },
+      "presets": {
+        "name": "Vaizdų palyginimo antraštė"
+      }
+    },
+    "image-hotspots-banner": {
+      "name": "Vaizdo karštųjų taškų antraštė",
+      "settings": {
+        "enable_open_first": {
+          "label": "Pagal numatytuosius nustatymus atidaryti pirmąjį karštąjį tašką"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Karštasis taškas",
+          "settings": {
+            "vertical_position": {
+              "label": "Vertikali padėtis"
+            },
+            "horizontal_position": {
+              "label": "Horizontali padėtis"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Vaizdo karštųjų taškų antraštė"
+      }
+    },
+    "image-text-list": {
+      "name": "Vaizdo ir teksto sąrašas",
+      "blocks": {
+        "image_text": {
+          "name": "Vaizdas ir tekstas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojamas 500 x 500 pikselių .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Vaizdo ir teksto sąrašas"
+      }
+    },
+    "map-banner": {
+      "name": "Žemėlapis",
+      "settings": {
+        "map_image": {
+          "label": "Žemėlapio vaizdas",
+          "info": "Jei nepridėtas žemėlapio kodas, bus rodomas šis vaizdas. Rekomenduojamas 1800 x 800 pikselių .jpg"
+        },
+        "map_iframe": {
+          "label": "„Google Maps“ įterpimo kodas",
+          "info": "Naudokite formatą <iframe></iframe>. Išsamias instrukcijas rasite [Kaip gauti įterpto žemėlapio kodą](https://help.shopify.com/zh-CN/manual/online-store/themes/theme-structure/pages#add-content)."
+        }
+      },
+      "presets": {
+        "name": "Žemėlapis"
+      }
+    },
+    "image-gallery": {
+      "name": "Vaizdų galerija",
+      "blocks": {
+        "image": {
+          "name": "Vaizdas",
+          "settings": {
+            "columns": {
+              "label": "Plotis"
+            },
+            "rows": {
+              "label": "Aukštis"
+            },
+            "header_title": {
+              "content": "Antraštės nustatymai"
+            },
+            "mobile_columns": {
+              "label": "Plotis"
+            },
+            "mobile_rows": {
+              "label": "Aukštis"
+            },
+            "image": {
+              "info": "Minimalus rekomenduojamas vieneto dydis yra 400 x 300 pikselių .jpg, [žiūrėkite išsamią informaciją](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "image_mobile": {
+              "info": "Minimalus rekomenduojamas vieneto dydis yra 320 x 240 pikselių .jpg, [žiūrėkite išsamią informaciją](https://ascent.webvista.studio/sections/image-gallery#image-size-recommendations)"
+            },
+            "heading_position": {
+              "label": "Antraštės padėtis"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Vaizdų galerija"
+      }
+    },
+    "composite-display": {
+      "name": "Sudėtinis ekranas",
+      "blocks": {
+        "all": {
+          "column_width": {
+            "label": "Stulpelio plotis",
+            "options__1": {
+              "label": "Mažas"
+            },
+            "options__2": {
+              "label": "Vidutinis"
+            },
+            "options__3": {
+              "label": "Didelis"
+            }
+          }
+        },
+        "image": {
+          "name": "Vaizdas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojamas 640 x 480 pikselių .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Vaizdo įrašas"
+        },
+        "content": {
+          "name": "Turinys"
+        },
+        "product": {
+          "name": "Produktas"
+        }
+      },
+      "presets": {
+        "name": "Sudėtinis ekranas"
+      }
+    },
+    "search-banner": {
+      "name": "Paieškos antraštė",
+      "presets": {
+        "name": "Paieškos antraštė"
+      }
+    },
+    "sticky-image-cards": {
+      "name": "Lipnios vaizdo kortelės",
+      "blocks": {
+        "image_card": {
+          "name": "Vaizdo kortelė",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojamas 800 x 600 pikselių .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Lipnios vaizdo kortelės"
+      }
+    },
+    "text-lens-zoom": {
+      "name": "Teksto lęšio priartinimas",
+      "settings": {
+        "paragraph": {
+          "content": "Siekiant pagerinti mobiliojo įrenginio sklandumą, teksto priartinimo efektas mobiliajame įrenginyje negalimas"
+        },
+        "heading": {
+          "info": "Ilgas turinys nerekomenduojamas"
+        }
+      },
+      "presets": {
+        "name": "Teksto lęšio priartinimas"
+      }
+    },
+    "scroll-image-expand": {
+      "name": "Slinkties vaizdo išplėtimas",
+      "settings": {
+        "image_original_size": {
+          "label": "Pradinis vaizdo dydis",
+          "options__1": {
+            "label": "Mažas"
+          },
+          "options__2": {
+            "label": "Vidutinis"
+          },
+          "options__3": {
+            "label": "Didelis"
+          }
+        },
+        "heading": {
+          "label": "Antraštė"
+        },
+        "description": {
+          "label": "Aprašymas"
+        }
+      },
+      "presets": {
+        "name": "Slinkties vaizdo išplėtimas"
+      }
+    },
+    "confetti-trigger": {
+      "name": "Konfeti paleidiklis",
+      "settings": {
+        "trigger_position": {
+          "label": "Paleidimo pozicija",
+          "info": "Pasirinkite, kur puslapyje turėtų būti paleistas konfeti efektas.",
+          "options__1": {
+            "label": "Puslapio viršuje"
+          },
+          "options__2": {
+            "label": "Puslapio centre"
+          },
+          "options__3": {
+            "label": "Puslapio apačioje"
+          }
+        },
+        "effect": {
+          "label": "Efektas",
+          "options__1": {
+            "label": "Patranka"
+          },
+          "options__2": {
+            "label": "Fejerverkas"
+          },
+          "options__3": {
+            "label": "Universiteto šventė"
+          },
+          "options__4": {
+            "label": "Krintantys kaspinai"
+          }
+        },
+        "trigger_once": {
+          "label": "Paleisti tik vieną kartą"
+        }
+      },
+      "presets": {
+        "name": "Konfeti paleidiklis"
+      }
+    },
+    "multicolumn": {
+      "name": "Daugiastulpelis",
+      "settings": {
+        "keep_button_aligned": {
+          "label": "Laikyti mygtuką sulygiuotą",
+          "info": "Tai paveiks vaizdo formato santykį"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Stulpelis",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojama 500 x 500 pikselių .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Daugiastulpelis"
+      }
+    },
+    "collection-list": {
+      "name": "Kolekcijų sąrašas",
+      "settings": {
+        "background_alpha": {
+          "label": "Fono nepermatomumas",
+          "info": "Neturi jokio poveikio, jei fonas yra gradientas"
+        },
+        "enable_background_blur": {
+          "label": "Įgalinti fono suliejimą"
+        },
+        "show_count": {
+          "label": "Rodyti produktų skaičių"
+        }
+      },
+      "blocks": {
+        "featured_collection": {
+          "name": "Kolekcija",
+          "settings": {
+            "heading": {
+              "info": "Palikite tuščią, kad naudotumėte pasirinktos kolekcijos pavadinimą"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kolekcijų sąrašas"
+      }
+    },
+    "featured-collection": {
+      "name": "Pristatoma kolekcija",
+      "settings": {
+        "header_collection_image": {
+          "content": "Kolekcijos vaizdo nustatymai"
+        },
+        "show_collection_image": {
+          "label": "Rodyti kolekcijos vaizdą"
+        },
+        "collection_image_position": {
+          "label": "Vaizdo pozicija",
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Dešinėje"
+          }
+        },
+        "feature_image": {
+          "info": "Numatytasis yra kolekcijos vaizdas, rekomenduojama 600 x 800 pikselių .jpg"
+        },
+        "feature_image_mobile": {
+          "info": "Rekomenduojama 640 x 640 pikselių .jpg"
+        },
+        "collection_title": {
+          "info": "Numatytasis yra kolekcijos pavadinimas"
+        },
+        "products_to_show": {
+          "label": "Produktų, kuriuos reikia rodyti, skaičius"
+        }
+      },
+      "presets": {
+        "name": "Pristatoma kolekcija"
+      }
+    },
+    "featured-collection-tabs": {
+      "name": "Pristatomos kolekcijos skirtukai",
+      "settings": {
+        "tab_style": {
+          "label": "Skirtuko stilius",
+          "options__1": {
+            "label": "Tabletė"
+          },
+          "options__2": {
+            "label": "Pabraukimas"
+          },
+          "options__3": {
+            "label": "Išnykimas"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kolekcija",
+          "settings": {
+            "header_tab": {
+              "content": "Skirtuko nustatymai"
+            },
+            "heading": {
+              "info": "Palikite tuščią, kad naudotumėte pasirinktos kolekcijos pavadinimą"
+            },
+            "header_collection": {
+              "content": "Kolekcijos nustatymai"
+            },
+            "products_to_show": {
+              "label": "Produktų, kuriuos reikia rodyti"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Pristatomos kolekcijos skirtukai"
+      }
+    },
+    "featured-product": {
+      "name": "Pristatomas produktas",
+      "presets": {
+        "name": "Pristatomas produktas"
+      }
+    },
+    "featured-blog": {
+      "name": "Pristatomas tinklaraštis",
+      "settings": {
+        "blog": {
+          "label": "Pasirinkite tinklaraštį"
+        },
+        "articles_to_show": {
+          "label": "Straipsnių, kuriuos reikia rodyti, skaičius"
+        },
+        "show_tags": {
+          "label": "Rodyti žymes"
+        },
+        "show_date": {
+          "label": "Rodyti datą"
+        },
+        "show_author": {
+          "label": "Rodyti autorių"
+        },
+        "show_excerpt": {
+          "label": "Rodyti ištrauką"
+        }
+      },
+      "presets": {
+        "name": "Pristatomas tinklaraštis"
+      }
+    },
+    "rich-text": {
+      "name": "Rišlusis tekstas",
+      "settings": {
+        "desktop_content_position": {
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Centre"
+          },
+          "options__3": {
+            "label": "Dešinėje"
+          },
+          "label": "Darbalaukio turinio pozicija",
+          "info": "Pozicija automatiškai optimizuojama mobiliesiems įrenginiams."
+        },
+        "content_alignment": {
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Centre"
+          },
+          "options__3": {
+            "label": "Dešinėje"
+          },
+          "label": "Turinio lygiavimas"
+        },
+        "full_width": {
+          "label": "Padaryti sekciją viso pločio"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Antraštė"
+        },
+        "heading": {
+          "name": "Antraštė"
+        },
+        "text": {
+          "name": "Teksto turinys"
+        },
+        "buttons": {
+          "name": "Mygtukai"
+        },
+        "highlight_stats": {
+          "name": "Paryškinti statistiką",
+          "settings": {
+            "header_stats_1": {
+              "content": "Statistika 1"
+            },
+            "stats": {
+              "label": "Statistikos reikšmė",
+              "info": "Palikite tuščią, kad paslėptumėte"
+            },
+            "description": {
+              "label": "Statistikos aprašymas"
+            },
+            "header_stats_2": {
+              "content": "Statistika 2"
+            },
+            "header_stats_3": {
+              "content": "Statistika 3"
+            },
+            "header_stats_4": {
+              "content": "Statistika 4"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Rišlusis tekstas"
+      }
+    },
+    "slideshow": {
+      "name": "Skaidrių demonstracija",
+      "settings": {
+        "slide_height": {
+          "label": "Skaidrės aukštis",
+          "options__1": {
+            "label": "Prisitaikyti"
+          },
+          "options__2": {
+            "label": "Mažas"
+          },
+          "options__3": {
+            "label": "Vidutinis"
+          },
+          "options__4": {
+            "label": "Didelis"
+          }
+        },
+        "enable_adapter_transparent_header": {
+          "label": "Prisitaikyti prie permatomos antraštės",
+          "info": "Jei įjungta permatoma antraštė, prisitaikymas prie jos gali pridėti viršutinį užpildymą, kad būtų išvengta turinio sutapimo."
+        },
+        "controller_color": {
+          "label": "Valdiklio spalva",
+          "info": "Navigacijos rodyklių ir puslapiavimo taškų spalva"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Vaizdo skaidrė"
+        },
+        "video_slide": {
+          "name": "Vaizdo skaidrė"
+        }
+      },
+      "presets": {
+        "name": "Skaidrių demonstracija"
+      }
+    },
+    "faq": {
+      "name": "DUK",
+      "settings": {
+        "image": {
+          "info": "Rekomenduojama 640 x 480 pikselių .jpg"
+        },
+        "open_first": {
+          "label": "Atidaryti pirmąjį DUK elementą"
+        },
+        "show_order_number": {
+          "label": "Rodyti serijos numerį"
+        },
+        "enable_structured_data": {
+          "label": "Įgalinti struktūrizuotus duomenis",
+          "info": "Tame pačiame puslapyje galima įgalinti tik vieną"
+        },
+        "button_link": {
+          "info": "Naudokite tel:(000)1244567 telefono nuorodoms ir mailto:support@example.com el. pašto nuorodoms."
+        }
+      },
+      "blocks": {
+        "category_title": {
+          "name": "Kategorijos pavadinimas"
+        },
+        "faq_item": {
+          "name": "DUK elementas",
+          "settings": {
+            "question": {
+              "label": "Klausimas"
+            },
+            "answer": {
+              "label": "Atsakymas"
+            },
+            "page": {
+              "label": "Puslapio turinys",
+              "info": "Rodomas turinys bus prioritetinis"
+            },
+            "image": {
+              "info": "Rekomenduojama 800 x 600 pikselių .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "DUK"
+      }
+    },
+    "footer": {
+      "name": "Poraštė",
+      "settings": {
+        "show_border_top": {
+          "label": "Rodyti viršutinę kraštinę"
+        },
+        "heading_uppercase": {
+          "label": "Didžiosios antraštės raidės"
+        },
+        "header_background": {
+          "content": "Fono nustatymai"
+        },
+        "background_image": {
+          "label": "Fono paveikslėlis"
+        },
+        "background_alpha": {
+          "label": "Fono paveikslėlio nepermatomumas"
+        },
+        "enable_background_fixed": {
+          "label": "Fiksuoti fono paveikslėlį"
+        },
+        "header_follow_on_shop": {
+          "content": "Sekite „Shop“",
+          "info": "Kad klientai galėtų sekti jūsų parduotuvę „Shop“ programėlėje iš jūsų parduotuvės internete, turi būti įjungtas „Shop Pay“. [Sužinokite daugiau](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "Rodyti sekimą „Shop“"
+        },
+        "header_trust_badge": {
+          "content": "„Shopify“ patikimumo ženklelis"
+        },
+        "show_trust_badge": {
+          "label": "Rodyti patikimumo ženklelį"
+        },
+        "header_localization": {
+          "content": "Kalbos ir šalies parinkiklis",
+          "info": "Norėdami pridėti kalbą, eikite į savo [kalbos nustatymus.](/admin/settings/languages)"
+        },
+        "enable_localization_selector": {
+          "label": "Rodyti kalbos ir šalies parinkiklį"
+        },
+        "header_payment": {
+          "content": "Mokėjimo būdai"
+        },
+        "payment_enable": {
+          "label": "Rodyti mokėjimo piktogramas"
+        },
+        "header_policy": {
+          "content": "Politikos nuorodos",
+          "info": "Norėdami pridėti parduotuvės politiką, eikite į savo [politikos nustatymus](/admin/settings/legal)."
+        },
+        "show_policy": {
+          "label": "Rodyti politikos nuorodas"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Meniu",
+          "settings": {
+            "menu": {
+              "label": "Meniu",
+              "info": "Rodomi tik aukščiausio lygio meniu elementai."
+            },
+            "padding_left": {
+              "label": "Kairysis atitraukimas"
+            }
+          }
+        },
+        "social": {
+          "name": "Socialinė žiniasklaida",
+          "settings": {
+            "paragraph": {
+              "content": "Norėdami rodyti savo socialinės žiniasklaidos paskyras, įtraukite jų nuorodas [Temos nustatymuose](/editor?context=theme&category=social%20media)."
+            }
+          }
+        },
+        "brand": {
+          "name": "Informacija apie prekės ženklą",
+          "settings": {
+            "email": {
+              "label": "El. paštas"
+            },
+            "phone": {
+              "label": "Telefonas"
+            },
+            "introduction": {
+              "label": "Prekės ženklo pristatymas"
+            },
+            "apple_download_link": {
+              "label": "„Apple“ programėlės atsisiuntimo nuoroda"
+            },
+            "android_download_link": {
+              "label": "„Android“ programėlės atsisiuntimo nuoroda"
+            }
+          }
+        },
+        "text": {
+          "name": "Tekstas"
+        },
+        "image": {
+          "name": "Paveikslėlis",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojamas 300 x 300 pikselių .jpg"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Naujienlaiškis"
+        },
+        "rating": {
+          "name": "Parduotuvės įvertinimas",
+          "settings": {
+            "rating": {
+              "label": "Įvertinimas",
+              "info": "Įvertinimas iš 5"
+            },
+            "total": {
+              "label": "Iš viso atsiliepimų"
+            },
+            "link": {
+              "label": "Atsiliepimų puslapio nuoroda"
+            },
+            "star_color": {
+              "label": "Žvaigždutės spalva"
+            },
+            "bar_color": {
+              "label": "Žvaigždučių juostos spalva"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Antraštė",
+      "settings": {
+        "header_logo": {
+          "content": "Logotipo nustatymai"
+        },
+        "logo": {
+          "label": "Logotipas"
+        },
+        "logo_width": {
+          "label": "Logotipo plotis"
+        },
+        "logo_position": {
+          "label": "Logotipo pozicija",
+          "info": "Pasirinkite, kur logotipas bus išdėstytas meniu atžvilgiu",
+          "options__1": {
+            "label": "Logotipas kairėje, meniu kairėje"
+          },
+          "options__2": {
+            "label": "Logotipas kairėje, meniu centre"
+          },
+          "options__3": {
+            "label": "Logotipas kairėje, meniu apačioje"
+          },
+          "options__4": {
+            "label": "Logotipas centre, meniu kairėje"
+          },
+          "options__5": {
+            "label": "Logotipas centre, meniu apačioje"
+          }
+        },
+        "header_menu": {
+          "content": "Meniu nustatymai"
+        },
+        "enable_first_level_uppercase": {
+          "label": "Aukščiausio lygio meniu didžiosiomis raidėmis"
+        },
+        "menu_type_desktop": {
+          "label": "Meniu tipas",
+          "info": "Pasirinkite, kaip meniu rodomas kompiuteryje",
+          "options__1": {
+            "label": "Išskleidžiamasis meniu"
+          },
+          "options__2": {
+            "label": "Stalčius"
+          }
+        },
+        "enable_hover_open": {
+          "label": "Leisti atidaryti meniu užvedus pelės žymeklį"
+        },
+        "sticky_header_type": {
+          "label": "Fiksuotos antraštės tipas",
+          "options__1": {
+            "label": "Nėra"
+          },
+          "options__2": {
+            "label": "Slenkant aukštyn"
+          },
+          "options__3": {
+            "label": "Visada"
+          },
+          "options__4": {
+            "label": "Sumažinti logotipo dydį"
+          }
+        },
+        "header_transparent_header": {
+          "content": "Skaidrios antraštės nustatymai"
+        },
+        "paragraph_transparent_header": {
+          "content": "Skaidri antraštė veiksminga tik pagrindiniame puslapyje"
+        },
+        "enable_transparent_header": {
+          "label": "Įjungti skaidrią antraštę"
+        },
+        "transparent_foreground_color": {
+          "label": "Teksto spalva"
+        },
+        "hide_transparent_border": {
+          "label": "Slėpti apatinę liniją"
+        },
+        "header_phone": {
+          "content": "Kontaktinio telefono nustatymai"
+        },
+        "show_phone_on_desktop": {
+          "label": "Veiksminga, kai meniu yra apačioje"
+        },
+        "header_account": {
+          "content": "Paskyros nustatymai"
+        },
+        "login_method": {
+          "label": "Prisijungimo būdas",
+          "info": "Iššokančiojo lango režimas naudoja „Shopify“ paskyros komponentą ir palaiko prisijungimą be slaptažodžio.",
+          "options": {
+            "page": "Nuoroda į paskyros puslapį",
+            "popup": "Iššokantis langas („Shopify“ paskyra)"
+          }
+        },
+        "account_menu": {
+          "label": "Paskyros meniu",
+          "info": "Rodomas paskyros iššokančiajame lange. Pagal numatytuosius nustatymus naudojamas pagrindinis kliento paskyros meniu."
+        },
+        "header_others": {
+          "content": "Kiti nustatymai"
+        },
+        "enable_localization_selector": {
+          "label": "Rodyti vietos ir kalbos parinkiklį"
+        },
+        "show_localization_flag": {
+          "label": "Rodyti dabartinio regiono vėliavą"
+        },
+        "logo_width_mobile": {
+          "label": "logotipo plotis"
+        },
+        "logo_position_mobile": {
+          "label": "Logotipo pozicija",
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Centre"
+          },
+          "options__3": {
+            "label": "Dešinėje"
+          }
+        },
+        "enable_float_search_mobile": {
+          "label": "Įjungti slankiojančią paieškos juostą",
+          "info": "Veiksminga tik pagrindiniame puslapyje"
+        },
+        "phone": {
+          "label": "Telefono numeris"
+        }
+      },
+      "blocks": {
+        "all": {
+          "target_id": {
+            "label": "Susieti su pagrindiniu meniu",
+            "info": "Naudokite šį nustatymą, kad nurodytumėte, kurioje pagrindinio meniu pozicijoje turėtų būti rodomas „Mega“ meniu. Numeracija prasideda nuo 1, nurodant tvarką iš kairės į dešinę."
+          },
+          "heading": {
+            "label": "Antraštė"
+          },
+          "column": {
+            "label": "Plotis",
+            "options__1": {
+              "label": "1/5 stulpelio"
+            },
+            "options__2": {
+              "label": "2/5 stulpelio"
+            },
+            "options__3": {
+              "label": "3/5 stulpelio"
+            },
+            "options__4": {
+              "label": "4/5 stulpelio"
+            },
+            "options__5": {
+              "label": "5/5 stulpelio"
+            }
+          },
+          "paragraph_mega": {
+            "content": "„Mega“ meniu bus rodomas tik staliniuose kompiuteriuose, o mobilieji ir stalčių meniu bus automatiškai pritaikyti ir optimizuoti."
+          }
+        },
+        "mega_image": {
+          "name": "„Mega“ meniu – rodoma nuotrauka",
+          "settings": {
+            "header_image_title": {
+              "content": "Vaizdo pavadinimas"
+            },
+            "title": {
+              "label": "Pavadinimo tekstas"
+            },
+            "title_size": {
+              "label": "Pavadinimo dydis",
+              "options__1": {
+                "label": "Mažas"
+              },
+              "options__2": {
+                "label": "Vidutinis"
+              },
+              "options__3": {
+                "label": "Didelis"
+              }
+            },
+            "title_position": {
+              "label": "Pavadinimo pozicija"
+            },
+            "image": {
+              "info": "Rekomenduojama 600 x 600 pikselių .jpg"
+            },
+            "image_mobile": {
+              "info": "Rekomenduojama 460 x 320 pikselių .jpg"
+            }
+          }
+        },
+        "mega_image_title_below": {
+          "name": "„Mega“ meniu – rodoma nuotrauka (tekstas apačioje)"
+        },
+        "mega_links": {
+          "name": "„Mega“ meniu – pasirinktinis meniu",
+          "settings": {
+            "heading": {
+              "info": "Palikite tuščią, kad naudotumėte pasirinkto meniu pavadinimą"
+            },
+            "image": {
+              "info": "Rekomenduojama 320 x 200 pikselių .jpg"
+            },
+            "image_mobile": {
+              "info": "Rekomenduojama 50 x 50 pikselių .jpg"
+            }
+          }
+        },
+        "mega_product_list": {
+          "name": "„Mega“ meniu – produktų sąrašas",
+          "settings": {
+            "show_number": {
+              "label": "Rodyti produktų skaičių"
+            }
+          }
+        },
+        "mega_article_list": {
+          "name": "„Mega“ meniu – straipsnių sąrašas",
+          "settings": {
+            "show_number": {
+              "label": "Rodyti straipsnių skaičių"
+            }
+          }
+        },
+        "bubble": {
+          "name": "Burbulas",
+          "settings": {
+            "text": {
+              "label": "Burbulo tekstas"
+            },
+            "icon": {
+              "label": "Burbulo piktograma"
+            }
+          }
+        }
+      }
+    },
+    "image-banner": {
+      "name": "Vaizdo antraštė",
+      "settings": {
+        "enable_adapter_transparent_header": {
+          "label": "Prisitaikyti prie permatomos antraštės",
+          "info": "Įjunkite tai, kad pridėtumėte viršutinį užpildymą permatomoms antraštėms."
+        },
+        "show_text_box": {
+          "label": "Rodyti turinio laukelį"
+        },
+        "text_box_opacity": {
+          "label": "Turinio laukelio nepermatomumas"
+        },
+        "enabled_blur_effect": {
+          "label": "Įjungti fono suliejimo efektą",
+          "info": "Veiksminga tik tada, kai įjungtas turinio laukelio rodymas"
+        },
+        "header_animation": {
+          "content": "Animacijos nustatymai"
+        }
+      },
+      "blocks": {
+        "caption": {
+          "name": "Antraštė"
+        },
+        "heading": {
+          "name": "Antraštė"
+        },
+        "description": {
+          "name": "Aprašymas"
+        },
+        "button": {
+          "name": "Mygtukas"
+        }
+      },
+      "presets": {
+        "name": "Vaizdo antraštė"
+      }
+    },
+    "image-with-text": {
+      "name": "Vaizdas su tekstu",
+      "settings": {
+        "paragraph_image": {
+          "content": "Rekomenduojama: naudokite vieną 800 × 600 pikselių .jpg vaizdą arba du 400 × 600 pikselių .jpg vaizdus"
+        },
+        "image": {
+          "label": "Pirmas vaizdas"
+        },
+        "image_secondary": {
+          "label": "Antrinis vaizdas"
+        },
+        "image_first": {
+          "label": "Vaizdas rodomas kairėje"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "Antraštė"
+        },
+        "caption": {
+          "name": "Antraštė"
+        },
+        "text": {
+          "name": "Tekstas"
+        },
+        "button": {
+          "name": "Mygtukai"
+        },
+        "social_list": {
+          "name": "Socialinis sąrašas"
+        }
+      },
+      "presets": {
+        "name": "Vaizdas su tekstu"
+      }
+    },
+    "video-with-text": {
+      "name": "Vaizdo įrašas su tekstu",
+      "settings": {
+        "video_first": {
+          "label": "Rodyti vaizdo įrašą kairėje"
+        }
+      },
+      "presets": {
+        "name": "Vaizdo įrašas su tekstu"
+      }
+    },
+    "image-text-tabs": {
+      "name": "Vaizdo ir teksto skirtukai",
+      "settings": {
+        "switch_type": {
+          "label": "Perjungimo tipas",
+          "options__1": {
+            "label": "Užvedus"
+          },
+          "options__2": {
+            "label": "Spustelėjus"
+          }
+        }
+      },
+      "blocks": {
+        "image-text": {
+          "name": "Vaizdas ir tekstas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojama 900 x 600 pikselių .jpg"
+            },
+            "header_products": {
+              "content": "Susiję produktai"
+            },
+            "product_list": {
+              "info": "Galite pridėti iki 5 produktų."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Vaizdo ir teksto skirtukai"
+      }
+    },
+    "collage-with-text": {
+      "name": "Koliazas su tekstu",
+      "setting": {
+        "angle_style": {
+          "label": "Kampo stilius",
+          "options_1": {
+            "label": "Švarus"
+          },
+          "options_2": {
+            "label": "Išsklaidytas"
+          },
+          "options_3": {
+            "label": "Pakreiptas į kairę"
+          },
+          "options_4": {
+            "label": "Pakreiptas į dešinę"
+          }
+        },
+        "show_image_frame": {
+          "label": "Rodyti vaizdo rėmelį"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Vaizdas"
+        }
+      },
+      "presets": {
+        "name": "Koliazas su tekstu"
+      }
+    },
+    "newsletter": {
+      "name": "Naujienlaiškis",
+      "blocks": {
+        "email_form": {
+          "name": "El. pašto forma"
+        },
+        "social_list": {
+          "name": "Socialinis sąrašas"
+        }
+      },
+      "presets": {
+        "name": "Naujienlaiškis"
+      }
+    },
+    "related-products": {
+      "name": "Susiję produktai",
+      "settings": {
+        "products_to_show": {
+          "label": "Didžiausias rodomų produktų skaičius"
+        }
+      }
+    },
+    "recently-viewed-products": {
+      "name": "Neseniai peržiūrėti produktai",
+      "presets": {
+        "name": "Neseniai peržiūrėti produktai"
+      }
+    },
+    "quote": {
+      "name": "Citata",
+      "settings": {
+        "icon_color": {
+          "label": "Piktogramos spalva"
+        },
+        "content": {
+          "label": "Citatos turinys"
+        },
+        "author_name": {
+          "label": "Autoriaus vardas"
+        },
+        "author_role": {
+          "label": "Autoriaus vaidmuo"
+        },
+        "author_image": {
+          "label": "Autoriaus vaizdas",
+          "info": "Rekomenduojama 50 x 50 pikselių .jpg"
+        }
+      },
+      "presets": {
+        "name": "Citata"
+      }
+    },
+    "team": {
+      "name": "Komanda",
+      "blocks": {
+        "member": {
+          "name": "Narys",
+          "settings": {
+            "member_image": {
+              "label": "Nario vaizdas",
+              "info": "Rekomenduojama 200 x 200 pikselių .jpg"
+            },
+            "member_name": {
+              "label": "Nario vardas"
+            },
+            "member_role": {
+              "label": "Nario vaidmuo"
+            },
+            "header_social": {
+              "content": "Socialiniai profiliai"
+            },
+            "member_facebook": {
+              "label": "„Facebook“ profilio URL"
+            },
+            "member_instagram": {
+              "label": "„Instagram“ profilio URL"
+            },
+            "member_linkedin": {
+              "label": "„LinkedIn“ profilio URL"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Komanda"
+      }
+    },
+    "milestones": {
+      "name": "Etapai",
+      "settings": {
+        "spot_color": {
+          "label": "Akcento spalva"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Žingsnis",
+          "settings": {
+            "year": {
+              "label": "Metai"
+            },
+            "content": {
+              "label": "Aprašymas"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Etapai"
+      }
+    },
+    "highlight-features": {
+      "name": "Svarbiausi elementai",
+      "settings": {
+        "image": {
+          "info": "Rekomenduojama 600 x 600 px .jpg"
+        }
+      },
+      "blocks": {
+        "highlight": {
+          "name": "Svarbiausias elementas",
+          "settings": {
+            "vertical_position": {
+              "label": "Vertikali padėtis"
+            },
+            "horizontal_position": {
+              "label": "Horizontali padėtis"
+            },
+            "position": {
+              "label": "Padėtis",
+              "options__1": {
+                "label": "Kairėje"
+              },
+              "options__2": {
+                "label": "Dešinėje"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Svarbiausi elementai"
+      }
+    },
+    "steps": {
+      "name": "Žingsniai",
+      "blocks": {
+        "step": {
+          "name": "Žingsnis",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojama 200 x 200 px .jpg"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Žingsniai"
+      }
+    },
+    "media-wall": {
+      "name": "Medijos siena",
+      "blocks": {
+        "image": {
+          "name": "Vaizdas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojama 480 x 640 px .jpg"
+            }
+          }
+        },
+        "video": {
+          "name": "Vaizdo įrašas"
+        }
+      },
+      "presets": {
+        "name": "Medijos siena"
+      }
+    },
+    "download-list": {
+      "name": "Atsisiuntimų sąrašas",
+      "blocks": {
+        "file": {
+          "name": "Failas",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojama 100 x 100 px .jpg"
+            },
+            "name": {
+              "label": "Failo pavadinimas"
+            },
+            "link": {
+              "info": "Įveskite failo nuorodos adresą"
+            },
+            "size": {
+              "label": "Failo dydis",
+              "info": "Vienetas: MB"
+            },
+            "update": {
+              "label": "Atnaujinimo data",
+              "info": "Pavyzdžiui, 2024-05-01"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Atsisiuntimų sąrašas"
+      }
+    },
+    "embedded-image-heading": {
+      "name": "Įterptosios nuotraukos antraštė",
+      "presets": {
+        "name": "Įterptosios nuotraukos antraštė"
+      }
+    },
+    "flexible-images": {
+      "name": "Lanksčios nuotraukos",
+      "blocks": {
+        "image": {
+          "name": "Vaizdas"
+        }
+      },
+      "presets": {
+        "name": "Lanksčios nuotraukos"
+      }
+    },
+    "reading-text": {
+      "name": "Teksto skaitymas",
+      "settings": {
+        "heading": {
+          "info": "Šis turinys bus naudojamas animacijai"
+        },
+        "header_animation": {
+          "content": "Animacijos efekto nustatymai"
+        },
+        "animation": {
+          "label": "Animacijos efektas",
+          "options__1": {
+            "label": "Plūduriuoti"
+          },
+          "options__2": {
+            "label": "Pagilinti"
+          },
+          "options__3": {
+            "label": "Spalvos keitimas"
+          },
+          "options__4": {
+            "label": "Iškirpti"
+          }
+        },
+        "paragraph_animation": {
+          "content": "+ Spalvos keitimo efekto nustatymai"
+        },
+        "color_before": {
+          "label": "Pradinė spalva"
+        },
+        "color_after": {
+          "label": "Efekto spalva"
+        }
+      },
+      "presets": {
+        "name": "Teksto skaitymas"
+      }
+    },
+    "shop-the-feed": {
+      "name": "Pirkti iš sklaidos kanalo",
+      "settings": {
+        "enable_floating_window": {
+          "label": "Įjungti slankiojantį langą"
+        },
+        "floating_window_position": {
+          "label": "Slankiojančio lango padėtis",
+          "options__1": {
+            "label": "Apačioje kairėje"
+          },
+          "options__2": {
+            "label": "Apačioje dešinėje"
+          }
+        },
+        "header_social_info": {
+          "content": "Socialinė informacija"
+        },
+        "show_social_info": {
+          "label": "Rodyti socialinę informaciją"
+        },
+        "social_avatar": {
+          "label": "Socialinis avataro atvaizdas"
+        },
+        "social_nickname": {
+          "label": "Slapyvardis"
+        },
+        "social_username": {
+          "label": "Vartotojo vardas"
+        },
+        "header_follow_button": {
+          "content": "Sekimo mygtuko nustatymai"
+        }
+      },
+      "blocks": {
+        "feed": {
+          "name": "Sklaidos kanalas",
+          "settings": {
+            "product": {
+              "info": "Veiksminga, kai įjungtas slankiojantis langas"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Pirkti iš sklaidos kanalo"
+      }
+    },
+    "main-product": {
+      "name": "Informacija apie produktą",
+      "blocks": {
+        "pickup-availability": {
+          "name": "Atsiėmimo galimybė"
+        },
+        "gift": {
+          "name": "Dovana",
+          "settings": {
+            "header_how_to_add": {
+              "content": "Kaip pridėti dovaną"
+            },
+            "paragraph_how_to_add": {
+              "content": "Galite pridėti dovanų prie produktų arba produktų variantų. Prie kiekvieno produkto ar varianto galima pridėti ne daugiau kaip 6 dovanas. Dovanos turi būti pridėtos per metafieldus. Norėdami gauti daugiau informacijos, žr. [dokumentaciją](https://ascent.webvista.studio/pages/main-product/gift-freebie-usage-instructions)."
+            },
+            "header_top_separator": {
+              "content": "Viršutinė atskyrimo linija"
+            },
+            "show_separator_line": {
+              "label": "Rodyti viršutinę atskyrimo liniją"
+            },
+            "header_title_settings": {
+              "content": "Pavadinimo nustatymai"
+            },
+            "block_heading": {
+              "label": "Antraštė"
+            }
+          }
+        },
+        "countdown": {
+          "name": "Atgalinis skaičiavimas"
+        },
+        "payment-security": {
+          "name": "Mokėjimas ir saugumas",
+          "settings": {
+            "show_trust_badge": {
+              "label": "Rodyti „Shopify“ patikimumo ženklelį"
+            },
+            "show_payment_icons": {
+              "label": "Rodyti mokėjimo piktogramas"
+            }
+          }
+        },
+        "related-categories": {
+          "name": "Susijusios kategorijos",
+          "settings": {
+            "paragraph": {
+              "content": "Rodyti visas kategorijas, susijusias su šiuo produktu"
+            },
+            "max_to_show": {
+              "label": "Maksimalus skaičius, kurį reikia rodyti"
+            }
+          }
+        },
+        "image": {
+          "name": "Vaizdas",
+          "settings": {
+            "paragraph": {
+              "content": "Prekybininkai gali rodyti bendrus patikimumo ženklelius arba reklaminius vaizdus, kad padidintų klientų pasitikėjimą ir pabrėžtų specialius pasiūlymus"
+            },
+            "image": {
+              "info": "Rekomenduojama 600 x 300 px .jpg"
+            }
+          }
+        },
+        "separator": {
+          "name": "Atskyriklis",
+          "settings": {
+            "margin_top": {
+              "label": "Viršutinė paraštė"
+            },
+            "margin_bottom": {
+              "label": "Apatinė paraštė"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "Individualus skirtukas",
+          "settings": {
+            "tab_title": {
+              "label": "Skirtuko pavadinimas"
+            },
+            "content": {
+              "label": "Individualus turinys"
+            },
+            "page": {
+              "label": "Puslapis",
+              "info": "Turi viršenybę prieš produkto aprašymą"
+            },
+            "html": {
+              "label": "HTML scenarijus",
+              "info": "Turi didžiausią prioritetą"
+            }
+          }
+        },
+        "text": {
+          "name": "Tekstas",
+          "settings": {
+            "text": {
+              "label": "Teksto aprašymas"
+            }
+          }
+        },
+        "title": {
+          "name": "Pavadinimas",
+          "settings": {
+            "size": {
+              "label": "Šrifto dydis",
+              "options__1": {
+                "label": "Mažas"
+              },
+              "options__2": {
+                "label": "Vidutinis"
+              },
+              "options__3": {
+                "label": "Didelis"
+              }
+            },
+            "header_rating": {
+              "content": "Produkto įvertinimas"
+            },
+            "show_rating": {
+              "label": "Rodyti produkto įvertinimą"
+            },
+            "star_size": {
+              "label": "Žvaigždutės dydis",
+              "options__1": {
+                "label": "Mažas"
+              },
+              "options__2": {
+                "label": "Vidutinis"
+              },
+              "options__3": {
+                "label": "Didelis"
+              }
+            },
+            "star_color": {
+              "label": "Žvaigždutės spalva"
+            },
+            "enable_rating_preview": {
+              "label": "Įjungti peržiūros režimą",
+              "info": "Rodyti imituotus įvertinimo duomenis"
+            },
+            "show_total_count": {
+              "label": "Rodyti bendrą atsiliepimų skaičių"
+            },
+            "rating_target": {
+              "label": "Tikslinis inkarų ID",
+              "info": "Įveskite tikslinį inkarų ID, pvz., #review-details"
+            },
+            "header_vendor": {
+              "content": "Produkto tiekėjas"
+            },
+            "show_vendor": {
+              "label": "Rodyti tiekėją"
+            }
+          }
+        },
+        "price": {
+          "name": "Kaina",
+          "settings": {
+            "show_tax": {
+              "label": "Rodyti pranešimą apie mokesčius ir pristatymą"
+            },
+            "show_sale_badge": {
+              "label": "Rodyti išpardavimo / neturimo sandėlyje ženklelį"
+            },
+            "sale_badge_type": {
+              "label": "Išpardavimo ženklelio tipas",
+              "info": "Pakeičia visuotinį išpardavimo ženklelio tipo nustatymą",
+              "options__1": {
+                "label": "Suma"
+              },
+              "options__2": {
+                "label": "Procentas"
+              }
+            }
+          }
+        },
+        "sku": {
+          "name": "SKU"
+        },
+        "inventory": {
+          "name": "Pranešimas apie atsargas",
+          "settings": {
+            "inventory_threshold": {
+              "label": "Atsargų riba",
+              "info": "Nustatykite ribą, kad suaktyvintumėte įspėjimą apie mažą atsargų kiekį"
+            },
+            "low_stock_alert": {
+              "label": "Įspėjimas apie mažą atsargų kiekį",
+              "info": "Naudokite [stock], kad būtų rodomas dabartinis atsargų kiekis"
+            },
+            "full_stock_alert": {
+              "label": "Pranešimas apie pilną atsargų kiekį",
+              "info": "Naudokite [stock], kad būtų rodomas dabartinis atsargų kiekis"
+            },
+            "show_percentage_bar": {
+              "label": "Rodyti procentinę juostą"
+            },
+            "low_stock_bar_color": {
+              "label": "Mažo atsargų kiekio juostos spalva"
+            },
+            "full_stock_bar_color": {
+              "label": "Pilno atsargų kiekio juostos spalva"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Varianto parinkiklis",
+          "settings": {
+            "header_default_picker": {
+              "content": "Pagrindinis parinkiklis"
+            },
+            "picker_type": {
+              "label": "Parinkiklio tipas",
+              "options__1": {
+                "label": "Išskleidžiamasis meniu"
+              },
+              "options__2": {
+                "label": "Mygtukas"
+              }
+            },
+            "hide_unavailable_variants": {
+              "label": "Slėpti negalimus variantus"
+            },
+            "auto_dropdown": {
+              "label": "Automatinis stiliaus perjungimas",
+              "info": "Automatiškai persijungia į išskleidžiamąjį parinkiklį, kai parinkčių skaičius viršija žemiau nurodytą ribą, kad puslapis būtų tvarkingesnis"
+            },
+            "dropdown_threshold": {
+              "label": "Išskleidžiamojo meniu riba"
+            },
+            "header_swatch_picker": {
+              "content": "Pavyzdžių parinkiklis"
+            },
+            "enable_first_swatch_image": {
+              "label": "Rodyti varianto vaizdą",
+              "info": "Rodyti varianto vaizdą pirmai pavyzdžio parinkčiai"
+            },
+            "swatch_size": {
+              "label": "Parinkiklio dydis",
+              "options__1": {
+                "label": "Mažas"
+              },
+              "options__2": {
+                "label": "Vidutinis"
+              },
+              "options__3": {
+                "label": "Didelis"
+              }
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Pirkimo mygtukai",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Rodyti kiekio parinkiklį"
+            },
+            "is_selector_standalone": {
+              "label": "Rodyti kiekio parinkiklį atskiroje eilutėje",
+              "info": "Bus automatiškai apvyniotas, jei ekranas yra siauras"
+            },
+            "show_dynamic_checkout": {
+              "label": "Rodyti dinaminį atsiskaitymo mygtuką",
+              "info": "Rodo atsiskaitymo mygtuką šalia mygtuko „Į krepšelį“"
+            },
+            "show_notify_form": {
+              "label": "Rodyti pranešimą apie vėl turimas prekes",
+              "info": "Rodoma, kai prekės nėra sandėlyje ir negalima užsisakyti iš anksto"
+            },
+            "show_mini_checkout": {
+              "label": "Rodyti mini atsiskaitymą"
+            },
+            "mini_checkout_position": {
+              "label": "Mini atsiskaitymo pozicija",
+              "options__1": {
+                "label": "Viršuje"
+              },
+              "options__2": {
+                "label": "Apačioje"
+              }
+            },
+            "show_gift_card_recipient": {
+              "label": "Rodyti dovanų kortelės gavėjo lauką",
+              "info": "Leidžia pirkėjui nusiųsti dovanų kortelę tiesiogiai gavėjui"
+            }
+          }
+        },
+        "description": {
+          "name": "Produkto aprašymas",
+          "settings": {
+            "enable_brief": {
+              "label": "Rodyti trumpą aprašymą"
+            },
+            "limit": {
+              "label": "Simbolių apribojimas trumpam aprašymui"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Sutraukiamas skirtukas",
+          "settings": {
+            "heading": {
+              "label": "Antraštė",
+              "info": "Sutraukiamos eilutės pavadinimas."
+            },
+            "show_product_description": {
+              "label": "Rodyti produkto aprašymą"
+            },
+            "show_in_box_products": {
+              "label": "Rodyti produktus dėžutėje",
+              "info": "Pirmiausia įdėkite produktus į dėžutę. Norėdami gauti daugiau informacijos, žr. [Kas dėžutėje](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "content": {
+              "label": "Turinys"
+            },
+            "page": {
+              "label": "Puslapis"
+            }
+          }
+        },
+        "popup": {
+          "name": "Iššokantis langas",
+          "settings": {
+            "link_label": {
+              "label": "Iššokančio lango nuorodos etiketė"
+            },
+            "content": {
+              "label": "Turinys"
+            },
+            "page": {
+              "label": "Puslapis"
+            },
+            "image": {
+              "info": "Rekomenduojamas 600 x 600 pikselių .jpg"
+            },
+            "bind_size_picker": {
+              "label": "Susieti dydžio parinkiklį"
+            }
+          }
+        },
+        "icon_list": {
+          "name": "Piktogramų sąrašas",
+          "settings": {
+            "header_icon_1": {
+              "content": "Piktograma 1"
+            },
+            "header_icon_2": {
+              "content": "Piktograma 2"
+            },
+            "header_icon_3": {
+              "content": "Piktograma 3"
+            },
+            "header_icon_4": {
+              "content": "Piktograma 4"
+            },
+            "header_icon_5": {
+              "content": "Piktograma 5"
+            },
+            "image": {
+              "info": "Rekomenduojamas 50 x 50 pikselių .jpg"
+            }
+          }
+        },
+        "icon_text": {
+          "name": "Piktograma su tekstu"
+        },
+        "custom_attribute": {
+          "name": "Pasirinktinis atributas",
+          "settings": {
+            "title": {
+              "label": "Atributo pavadinimas"
+            },
+            "value": {
+              "label": "Atributo vertė"
+            }
+          }
+        },
+        "in_box_product": {
+          "name": "Produktas dėžutėje",
+          "settings": {
+            "paragraph": {
+              "content": "Tai turi būti patalpinta į sutraukiamą skirtuką, kad būtų rodoma. Išsamios naudojimo pagalbos ieškokite [Produktas dėžutėje](https://ascent.webvista.studio/pages/main-product/what-in-box)"
+            },
+            "title": {
+              "label": "Produkto pavadinimas"
+            }
+          }
+        },
+        "performance_bar": {
+          "name": "Veikimo indikatoriaus juosta",
+          "settings": {
+            "value": {
+              "label": "Indikatoriaus vertė"
+            },
+            "header_levels": {
+              "label": "Lygių nustatymas"
+            },
+            "label_low": {
+              "label": "Žema etiketė"
+            },
+            "color_low": {
+              "label": "Žema spalva"
+            },
+            "label_medium": {
+              "label": "Vidutinė etiketė"
+            },
+            "color_medium": {
+              "label": "Vidutinė spalva"
+            },
+            "label_high": {
+              "label": "Aukšta etiketė"
+            },
+            "color_high": {
+              "label": "Aukšta spalva"
+            }
+          }
+        },
+        "delivery_eta": {
+          "name": "Pristatymo ETA",
+          "settings": {
+            "processing_time": {
+              "label": "Apdorojimo laikas"
+            },
+            "time_variance": {
+              "label": "Laiko nuokrypis"
+            }
+          }
+        },
+        "sibling_product": {
+          "name": "Gretimas produktas",
+          "settings": {
+            "paragraph": {
+              "content": "To paties asortimento gretimi produktai gali būti susieti, kad būtų rodomi kartu. Išsamias instrukcijas rasite [Kaip sukurti gretimus produktus](https://ascent.webvista.studio/pages/main-product/sibling-products)"
+            },
+            "title": {
+              "label": "Parinkties pavadinimas",
+              "info": "Pavyzdžiui, Raudona, XXL"
+            },
+            "image": {
+              "info": "Pagal numatytuosius nustatymus naudojamas pasirinkto produkto vaizdas, rekomenduojama 300 x 300 pikselių .jpg"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Papildomi produktai",
+          "settings": {
+            "paragraph": {
+              "content": "Rodykite produktus, kurie puikiai dera su dabartiniu produktu."
+            },
+            "top_separator": {
+              "content": "Viršutinė skiriamoji linija"
+            },
+            "show_separator_line": {
+              "label": "Rodyti viršutinę skiriamąją liniją"
+            },
+            "header_title": {
+              "content": "Antraštės nustatymai"
+            },
+            "heading": {
+              "label": "Antraštė"
+            },
+            "display_settings": {
+              "content": "Rodymo nustatymai"
+            },
+            "product_list_limit": {
+              "label": "Produktų sąrašo limitas"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header_media": {
+          "content": "Medijos nustatymai",
+          "info": "Konfigūruokite medijos išdėstymą ir išvaizdą."
+        },
+        "enable_sticky_media": {
+          "label": "Įgalinti fiksuotą mediją kompiuteryje"
+        },
+        "media_layout": {
+          "label": "Medijos išdėstymas",
+          "options__1": {
+            "label": "Krovimas"
+          },
+          "options__2": {
+            "label": "Karuselė su miniatiūromis apačioje"
+          },
+          "options__3": {
+            "label": "Karuselė su miniatiūromis kairėje"
+          },
+          "options__4": {
+            "label": "Karuselė su miniatiūromis dešinėje"
+          }
+        },
+        "media_size": {
+          "label": "Medijos dydis",
+          "options__1": {
+            "label": "Mažas"
+          },
+          "options__2": {
+            "label": "Vidutinis"
+          },
+          "options__3": {
+            "label": "Didelis"
+          }
+        },
+        "media_position": {
+          "label": "Medijos pozicija",
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Dešinėje"
+          }
+        },
+        "hide_variants": {
+          "label": "Slėpti kitus variantų vaizdus",
+          "info": "Naudokite alt atributą, kad sugrupuotumėte vaizdus pagal variantus, leisdami rodyti atitinkamus pasirinkto varianto vaizdus ir paslėpti kitus. Norėdami gauti daugiau informacijos, žr. [Produkto puslapis](https://ascent.webvista.studio/pages/main-product#hide-other-variants)"
+        },
+        "enable_video_autoplay": {
+          "label": "Įgalinti automatinį vaizdo įrašo paleidimą"
+        },
+        "enable_video_looping": {
+          "label": "Įgalinti vaizdo įrašo kartojimą"
+        },
+        "hide_thumbnail_mobile": {
+          "label": "Slėpti miniatiūras mobiliajame įrenginyje",
+          "info": "Veiksminga, kai medijos išdėstymas nustatytas kaip karuselė."
+        },
+        "header_tabs": {
+          "content": "Skirtukų nustatymai"
+        },
+        "show_description_tab": {
+          "label": "Rodyti produkto aprašymo skirtuką"
+        },
+        "show_description_icon": {
+          "label": "Rodyti aprašymo piktogramą"
+        },
+        "header_others": {
+          "content": "Kiti nustatymai"
+        },
+        "enable_share": {
+          "label": "Įgalinti bendrinimą"
+        },
+        "show_category_metafields": {
+          "label": "Rodyti kategorijos metafields lentelę",
+          "info": "Galite peržiūrėti [Produktų kategorijos metafields](https://help.shopify.com/manual/custom-data/metafields/category-metafields), kad gautumėte patarimų, kaip pridėti kategorijos metafields prie produkto"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Tinklaraščio įrašas",
+      "settings": {
+        "comments_per_page": {
+          "label": "Komentarų puslapyje",
+          "info": "Veiksminga tik tada, kai įgalinti komentarai"
+        },
+        "aside_position": {
+          "label": "Susijusio turinio pozicija",
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Dešinėje"
+          }
+        }
+      },
+      "blocks": {
+        "related_products": {
+          "name": "Susiję produktai",
+          "settings": {
+            "enable_auto_related": {
+              "label": "Įgalinti automatinę rekomendaciją",
+              "info": "Automatiškai rekomenduoti susijusius produktus pagal straipsnio žymes"
+            },
+            "products": {
+              "info": "Rankinio rekomendavimo produkto nustatymai"
+            }
+          }
+        },
+        "related_articles": {
+          "name": "Susiję straipsniai",
+          "settings": {
+            "paragraph_content": {
+              "content": "Susiję straipsniai rodys kitus straipsnius su tomis pačiomis žymėmis"
+            },
+            "limit": {
+              "label": "Rodomų straipsnių skaičius"
+            }
+          }
+        },
+        "advertisement": {
+          "name": "Reklama",
+          "settings": {
+            "image": {
+              "info": "Rekomenduojama 480 x 300 pikselių .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Tinklaraščio įrašai",
+      "settings": {
+        "show_tags_filter": {
+          "label": "Rodyti žymių filtrą"
+        },
+        "show_tag_count": {
+          "label": "Rodyti žymės straipsnių skaičių",
+          "info": "Įskaitant nepaskelbtus straipsnius"
+        },
+        "header_featured": {
+          "content": "Rekomenduojamo straipsnio nustatymai"
+        },
+        "badge_background_color": {
+          "label": "Rekomenduojamo ženkliuko fono spalva"
+        },
+        "badge_foreground_color": {
+          "label": "Rekomenduojamo ženkliuko pirmo plano spalva"
+        },
+        "featured_image_right": {
+          "label": "Rekomenduojamas vaizdas dešinėje"
+        }
+      },
+      "blocks": {
+        "featured_article": {
+          "name": "Rekomenduojamas straipsnis"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Pagrindinis krepšelis"
+    },
+    "main-search": {
+      "name": "Paieškos rezultatai",
+      "settings": {
+        "paragraph_card_product": {
+          "content": "+ Produkto kortelės nustatymai"
+        },
+        "paragraph_card_article": {
+          "content": "+ Straipsnio kortelės nustatymai"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Kolekcija",
+      "settings": {
+        "show_collection_description": {
+          "label": "Rodyti kolekcijos aprašymą"
+        },
+        "background_image": {
+          "label": "Pasirinktinis fono paveikslėlis"
+        },
+        "header_filter": {
+          "content": "Filtravimas ir rūšiavimas"
+        },
+        "enable_sorting": {
+          "label": "Įgalinti rūšiavimą"
+        },
+        "enable_filtering": {
+          "label": "Įgalinti filtravimą",
+          "info": "Tinkinkite filtrus naudodami paieškos ir atradimo programą. [Sužinokite daugiau](https://help.shopify.com/manual/online-store/search-and-discovery/filters)"
+        },
+        "filter_type": {
+          "label": "Filtro tipas",
+          "options__1": {
+            "label": "Horizontalus"
+          },
+          "options__2": {
+            "label": "Vertikalus"
+          },
+          "options__3": {
+            "label": "Stalčius"
+          }
+        },
+        "paragraph_vertical": {
+          "content": "+ Vertikalaus išdėstymo nustatymai"
+        },
+        "enable_sticky_filter": {
+          "label": "Įgalinti fiksuotą filtrą"
+        },
+        "vertical_side": {
+          "label": "Filtro pozicija",
+          "options__1": {
+            "label": "Kairėje"
+          },
+          "options__2": {
+            "label": "Dešinėje"
+          },
+          "info": "Veiksminga, kai filtro tipas nustatytas kaip Vertikalus."
+        },
+        "default_expand_facets": {
+          "label": "Numatytasis išplėtimo filtro parinktys",
+          "info": "Taikoma vertikaliam filtro išdėstymui",
+          "options__1": {
+            "label": "Nėra"
+          },
+          "options__2": {
+            "label": "Išplėsti pirmą"
+          },
+          "options__3": {
+            "label": "Išplėsti visus"
+          }
+        },
+        "header_side_menu": {
+          "content": "Šoninis meniu"
+        },
+        "paragraph_side_menu": {
+          "content": "Veiksmingas kompiuteryje ir visada rodomas šone"
+        }
+      },
+      "blocks": {
+        "advertisement": {
+          "name": "Reklama",
+          "settings": {
+            "paragraph": {
+              "content": "Reklama bus rodoma produkto tinklelio pabaigoje, apribota iki vienos puslapyje, rodoma pridėjimo tvarka"
+            },
+            "image": {
+              "info": "Rekomenduojamas 300 x 400 pikselių .jpg"
+            }
+          }
+        },
+        "subcategory": {
+          "name": "Subkategorija",
+          "settings": {
+            "heading": {
+              "info": "Palikite tuščią, kad naudotumėte pasirinktos kolekcijos pavadinimą"
+            },
+            "image": {
+              "info": "Rekomenduojamas 100 x 100 pikselių .jpg"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Kolekcijų sąrašo puslapis",
+      "settings": {
+        "sort": {
+          "label": "Rūšiuoti kolekcijas pagal:",
+          "options__1": {
+            "label": "Abėcėlės tvarka, A–Z"
+          },
+          "options__2": {
+            "label": "Abėcėlės tvarka, Z–A"
+          },
+          "options__3": {
+            "label": "Data, nuo naujausių iki seniausių"
+          },
+          "options__4": {
+            "label": "Data, nuo seniausių iki naujausių"
+          },
+          "options__5": {
+            "label": "Produktų skaičius, nuo didžiausio iki mažiausio"
+          },
+          "options__6": {
+            "label": "Produktų skaičius, nuo mažiausio iki didžiausio"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Rekomenduojama kolekcija",
+          "settings": {
+            "paragraph": "Rekomenduojamos kategorijos negali būti sunumeruotos puslapiais"
+          }
+        }
+      }
+    },
+    "main-page": {
+      "name": "Puslapis"
+    },
+    "main-password": {
+      "name": "Pagrindinis slaptažodis"
+    },
+    "main-login": {
+      "name": "Prisijungti",
+      "settings": {
+        "shop_login_button": {
+          "label": "Įgalinti prisijungimą naudojant „Shop“"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Užsakymas"
+    },
+    "main-account": {
+      "name": "Paskyra"
+    },
+    "main-activate-account": {
+      "name": "Paskyros aktyvinimas"
+    },
+    "main-addresses": {
+      "name": "Adresai"
+    },
+    "main-register": {
+      "name": "Registracija"
+    },
+    "main-reset-password": {
+      "name": "Slaptažodžio nustatymas iš naujo"
+    }
+  }
+}
