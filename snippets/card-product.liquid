@@ -5,6 +5,9 @@
   @param {string} [media_aspect_ratio] - square|portrait|landscape
   @param {string} [image_width] - Ideal width for desktop
   @param {string} [image_width_mobile] - Ideal width for mobile
+  @param {string} [responsive_image_sizes] - Grid sizes for native responsive loading
+  @param {boolean} [eager_image] - Load the featured image immediately
+  @param {boolean} [high_priority_image] - Give the eager featured image high priority
   @param {boolean} [show_secondary_image] - Show the secondary image on hover
   @param {string} [color_scheme] - Content container color scheme
   @param {boolean} [show_vendor] - Show the product vendor
@@ -42,6 +45,29 @@
 -%}
 
 {% capture sizes %}(min-width: 750px) calc({{ image_width }} * 1.5), {{ image_width_mobile | default: '100vw' }}{% endcapture %}
+{%- liquid
+  assign featured_image = card_product.featured_media
+  assign image_widths = '165, 360, 533, 720, 940, 1066'
+  assign other_image_sizes = sizes
+  assign secondary_image_class = 'product-card-secondary-image'
+  if responsive_image_sizes != blank
+    assign featured_image = featured_image.preview_image | default: featured_image
+    assign image_widths = '165, 240, 320, 400, 480, 640, 768, 960, 1200'
+    assign other_image_sizes = responsive_image_sizes | prepend: 'auto, '
+    assign sizes = other_image_sizes
+    assign card_image_loading = 'lazy'
+    assign featured_image_loading = 'lazy'
+    assign secondary_image_class = secondary_image_class | append: ' small-hide'
+
+    if eager_image
+      assign sizes = responsive_image_sizes
+      assign featured_image_loading = 'eager'
+      if high_priority_image
+        assign featured_image_priority = 'high'
+      endif
+    endif
+  endif
+-%}
 
 {%- if card_product != blank -%}
   {% liquid
@@ -73,17 +99,22 @@
             {% render 'stock-location-badge', product: card_product %}
             {%- if card_product.featured_media != blank -%}
               {% render 'lazy-image',
-                image_object: card_product.featured_media,
+                image_object: featured_image,
+                alt: card_product.featured_media.alt,
                 class: 'product-card-featured-image',
                 sizes: sizes,
-                widths: '165, 360, 533, 720, 940, 1066'
+                widths: image_widths,
+                native_loading: featured_image_loading,
+                fetch_priority: featured_image_priority
               %}
               {%- if card_product.images[1] != blank and show_secondary_image -%}
                 {% render 'lazy-image',
                   image_object: card_product.images[1],
-                  class: 'product-card-secondary-image',
-                  sizes: sizes,
-                  widths: '165, 360, 533, 720, 940, 1066'
+                  class: secondary_image_class,
+                  sizes: other_image_sizes,
+                  widths: image_widths,
+                  native_loading: card_image_loading,
+                  fetch_priority: 'low'
                 %}
               {%- endif -%}
 
@@ -92,8 +123,9 @@
                   {% render 'lazy-image',
                     image_object: value.variant.image,
                     class: 'product-card-variant-image hidden',
-                    sizes: sizes,
-                    widths: '165, 360, 533, 720, 940, 1066',
+                    sizes: other_image_sizes,
+                    widths: image_widths,
+                    native_loading: card_image_loading,
                     data_index: forloop.index0
                   %}
                 {% endfor %}

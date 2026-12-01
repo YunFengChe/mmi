@@ -1,11 +1,15 @@
-{{ 'sq-config.min.js' | asset_url | script_tag }}
+{%- if defer_styles -%}
+  {% comment %} The Shopify stylesheet filter adds response preloads even inside an inert template. {% endcomment %}
+  <link rel="stylesheet" href="{{ 'sq-app.min.css' | asset_url }}">
+  <link rel="stylesheet" href="{{ 'sq-theme.css' | asset_url }}">
+  <link rel="stylesheet" href="{{ 'sq-custom.css' | asset_url }}">
+{%- else -%}
+  {{ 'sq-app.min.css' | asset_url | stylesheet_tag }}
+  {{ 'sq-theme.css' | asset_url | stylesheet_tag }}
+  {{ 'sq-custom.css' | asset_url | stylesheet_tag }}
+{%- endif -%}
 
-{{ 'sq-app.min.css' | asset_url | stylesheet_tag }}
-
-<script type="module" src="{{ 'sq-app.min.js' | asset_url }}" async></script>
-
-{{ 'sq-theme.css' | asset_url | stylesheet_tag }}
-{{ 'sq-theme.js' | asset_url | script_tag }}
-
-{{ 'sq-custom.css' | asset_url | stylesheet_tag }}
-{{ 'sq-custom.js' | asset_url | script_tag }}
+<script src="{{ 'sq-config.min.js' | asset_url }}" defer></script>
+<script src="{{ 'sq-theme.js' | asset_url }}" defer></script>
+<script src="{{ 'sq-custom.js' | asset_url }}" defer></script>
+<script type="module" src="{{ 'sq-app.min.js' | asset_url }}"></script>

@@ -1,0 +1,82 @@
+{%- liquid
+  if collection.handle == 'in-stock-sex-dolls' and current_tags.size == 1
+    assign warehouse_tag = current_tags.first | handleize
+    case warehouse_tag
+      when 'us-in-stock'
+        assign warehouse = 'us'
+        assign warehouse_label = 'US Warehouse'
+      when 'eu-in-stock'
+        assign warehouse = 'eu'
+        assign warehouse_label = 'EU Warehouse'
+    endcase
+  endif
+-%}
+
+{%- if warehouse != blank -%}
+  <div data-warehouse-cards="{{ warehouse }}">
+    {%- for product in collection.products limit: 4 -%}
+      {%- liquid
+        assign product_title = product.title
+        assign title_prefix = product_title | slice: 0, 10 | downcase
+        if title_prefix == '[in-stock]'
+          assign product_title = product_title | slice: 10, product_title.size | strip
+        endif
+        assign product_image = product.featured_image
+        assign variant = product.selected_or_first_available_variant | default: product.variants.first
+        assign compare_at_price = variant.compare_at_price | default: 0
+      -%}
+      <a
+        class="wh-product"
+        href="{{ product.url | escape }}"
+        data-handle="{{ product.handle | escape }}"
+        data-product-title="{{ product.title | escape }}"
+        data-product-tags="{{ product.tags | json | escape }}"
+      >
+        <div class="wh-product-media{% if product_image %} is-image-ready{% else %} is-image-missing{% endif %}">
+          {%- if product_image -%}
+            {% assign image_alt = product_image.alt | default: product.title %}
+            {{
+              product_image
+              | image_url: width: 960
+              | image_tag:
+                widths: '160, 240, 320, 400, 480, 640, 768, 960',
+                sizes: 'auto, (max-width: 1100px) 50vw, (max-width: 1600px) 25vw, 352px',
+                loading: 'lazy',
+                decoding: 'async',
+                alt: image_alt
+            }}
+          {%- endif -%}
+          <span class="wh-badge">{{ warehouse_label }}</span>
+        </div>
+        <div class="wh-product-body">
+          <span class="wh-product-vendor">{{ product.vendor | default: 'MMI DOLL' | escape }}</span>
+          <div class="wh-product-title">{{ product_title | escape }}</div>
+          <div class="wh-product-specs"></div>
+          <p class="wh-product-weight">Weight details: See product listing</p>
+          <div class="wh-product-bottom">
+            <span class="wh-price" data-product-price>
+              {%- if variant -%}
+                {{ variant.price | money }}
+                {%- if compare_at_price > variant.price -%}
+                  <s>{{ compare_at_price | money }}</s>
+                {%- endif -%}
+              {%- else -%}
+                View listing
+              {%- endif -%}
+            </span>
+            <span class="wh-view">VIEW →</span>
+          </div>
+        </div>
+      </a>
+    {%- else -%}
+      <p class="wh-products-status">No warehouse products are currently available.</p>
+    {%- endfor -%}
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Warehouse stock cards",
+  "settings": []
+}
+{% endschema %}

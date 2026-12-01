@@ -11,6 +11,8 @@
       - alt: {String}
       - data_index: {String}
       - preload: {Boolean} 是否提前加载
+      - native_loading: {String} Optional eager or lazy browser loading
+      - fetch_priority: {String} Optional priority for native loading
       - placeholder: {String} 占位svg名
   Usage:
       {% render 'lazy-image' %}
@@ -31,17 +33,40 @@
     endif
   %}
 
-  {%- capture srcset -%}
-        {%- for width in widths_arr -%}
-            {% assign width_inter = width | plus: 0 %}
-            {%- if image_object.width >= width_inter -%}
-                {{ image_object | image_url: width: width }} {{ width }}w,
-            {%- endif -%}
-        {%- endfor -%}
-        {{ image_object | image_url }} {{ image_object.width | default: 1500 }}w
-  {%- endcapture -%}
+  {%- if native_loading == blank -%}
+    {%- capture srcset -%}
+      {%- for width in widths_arr -%}
+        {% assign width_inter = width | plus: 0 %}
+        {%- if image_object.width >= width_inter -%}
+          {{ image_object | image_url: width: width }} {{ width }}w,
+        {%- endif -%}
+      {%- endfor -%}
+      {{ image_object | image_url }} {{ image_object.width | default: 1500 }}w
+    {%- endcapture -%}
+  {%- endif -%}
 
-  {%- if preload -%}
+  {%- if native_loading != blank -%}
+    {%- liquid
+      assign native_width = width_last | plus: 0
+      if image_object.width != blank
+        assign native_width = native_width | at_most: image_object.width
+      endif
+      assign fetch_priority = fetch_priority | default: 'auto'
+    -%}
+    {{
+      image_object
+      | image_url: width: native_width
+      | image_tag:
+        id: id,
+        data-index: data_index,
+        class: class,
+        sizes: sizes,
+        widths: widths,
+        alt: alt,
+        loading: native_loading,
+        fetchpriority: fetch_priority
+    }}
+  {%- elsif preload -%}
     {%- if has_mobile or is_mobile -%}
       <picture>
         <source

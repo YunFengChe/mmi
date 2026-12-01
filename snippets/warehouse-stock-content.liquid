@@ -1,0 +1,25 @@
+{%- comment -%}
+  Use the theme loader for the known warehouse page script while keeping its
+  merchant-managed copy and markup in page.content. Keep any edited script intact.
+{%- endcomment -%}
+{%- capture legacy_body_start %}
+(function(){
+  var root=document.getElementById('mmi-warehouse-stock');{%- endcapture -%}
+{%- liquid
+  assign legacy_start = legacy_body_start | prepend: '<script>'
+  assign content_parts = content | split: legacy_start
+  assign use_warehouse_loader = false
+  if content_parts.size == 2
+    assign script_tail = content_parts[1] | split: '</script>' | first
+    assign legacy_script = legacy_start | append: script_tail | append: '</script>'
+    assign legacy_signature = legacy_script | sha256
+    if legacy_signature == 'a98356f9b721806b23a5a2edfcb7fdfaa9bee3b74e439c632a1549518f7f366b'
+      assign content = content | remove_first: legacy_script
+      assign use_warehouse_loader = true
+    endif
+  endif
+-%}
+{{- content -}}
+{%- if use_warehouse_loader -%}
+  <script src="{{ 'warehouse-stock.js' | asset_url }}" defer></script>
+{%- endif -%}

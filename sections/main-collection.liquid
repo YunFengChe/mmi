@@ -20,6 +20,17 @@
   endif
 
   assign background_image = section.settings.background_image | default: collection.featured_image
+  assign prioritize_stock_card = false
+  if collection.handle == 'in-stock-sex-dolls' and current_page == 1 and collection.products_count > 0
+    assign prioritize_stock_card = true
+  endif
+
+  assign banner_priority = 'high'
+  assign preload_banner = true
+  if prioritize_stock_card
+    assign banner_priority = 'auto'
+    assign preload_banner = false
+  endif
 
   assign subcategories = section.blocks | where: 'type', 'subcategory'
   assign advertisements = section.blocks | where: 'type', 'advertisement'
@@ -39,8 +50,9 @@
             | image_tag:
               sizes: '100vw',
               widths: '450, 660, 900, 1320, 1800, 2136, 2400, 3600, 7680',
-              fetchpriority: 'high',
-              preload: true
+              loading: 'eager',
+              fetchpriority: banner_priority,
+              preload: preload_banner
           }}
         </div>
       {%- endif -%}
@@ -304,32 +316,49 @@
           </div>
         {%- else -%}
           {% liquid
-            assign perfect_width_mobile = '14rem'
             case section.settings.card_size
-              when 'small'
-                assign min_size = '16rem'
-                assign min_size_mobile = '10rem'
-                assign perfect_width = '18.75rem'
               when 'medium'
-                assign min_size = '20rem'
-                assign min_size_mobile = '12rem'
-                assign perfect_width = '22rem'
+                assign min_size = 20
+                assign min_size_mobile = 12
               when 'large'
-                assign min_size = '24rem'
-                assign min_size_mobile = '14rem'
-                assign perfect_width = '24rem'
+                assign min_size = 24
+                assign min_size_mobile = 14
+              else
+                assign min_size = 16
+                assign min_size_mobile = 10
             endcase
+
+            assign has_grid_sidebar = false
+            if section.settings.side_menu != blank
+              assign has_grid_sidebar = true
+            elsif section.settings.filter_type == 'vertical'
+              if section.settings.enable_filtering or section.settings.enable_sorting
+                assign has_grid_sidebar = true
+              endif
+            endif
           %}
+          {%- capture card_image_sizes -%}
+            {%- render 'collection-card-sizes', min_size: min_size, min_size_mobile: min_size_mobile, has_sidebar: has_grid_sidebar -%}
+          {%- endcapture -%}
+          {%- assign lazy_card_image_sizes = card_image_sizes | prepend: 'auto, ' -%}
           <div id="Paginate-Content" class="paginate-content" data-section="{{ section.id }}">
             {%- paginate collection.products by section.settings.products_per_page -%}
               <ul
                 class="content-list auto-grid list-unstyled"
-                style="--item-min-size: {{ min_size }}; --item-min-size-mobile: {{ min_size_mobile }};"
+                style="--item-min-size: {{ min_size }}rem; --item-min-size-mobile: {{ min_size_mobile }}rem;"
               >
                 {%- for product in collection.products -%}
+                  {%- liquid
+                    assign eager_card_image = false
+                    assign high_priority_card_image = false
+                    if forloop.first and paginate.current_page == 1
+                      assign eager_card_image = true
+                      assign high_priority_card_image = prioritize_stock_card
+                    endif
+                  -%}
                   <li
-                    class="grid-item focus-inset{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
-                    {% if settings.animations_reveal_on_scroll %}
+                    class="grid-item focus-inset{% if settings.animations_reveal_on_scroll and eager_card_image == false %} scroll-trigger animate--slide-in{% endif %}"
+                    {% if settings.animations_reveal_on_scroll and eager_card_image == false %}
                       data-cascade
                       style="--animation-order: {{ forloop.index0 }};"
                     {% endif %}
@@ -337,8 +366,9 @@
                   >
                     {% render 'card-product',
                       card_product: product,
-                      image_width: perfect_width,
-                      image_width_mobile: perfect_width_mobile,
+                      responsive_image_sizes: card_image_sizes,
+                      eager_image: eager_card_image,
+                      high_priority_image: high_priority_card_image,
                       show_secondary_image: settings.card_hover_show_secondary_image,
                       show_quick_add: settings.card_enable_quick_add,
                       show_swatch: settings.card_enable_color_swatch,
@@ -371,12 +401,12 @@
                         aria-disabled="true"
                       {% endif %}
                     >
-                      {% capture sizes %}(min-width: 750px) {{ perfect_width }}, {{ perfect_width_mobile | default: '100vw' }}{% endcapture %}
                       {% render 'lazy-image',
                         image_object: advertisement.settings.image,
                         class: 'animate--scale-up',
-                        sizes: sizes,
+                        sizes: lazy_card_image_sizes,
                         widths: '450, 660, 900',
+                        native_loading: 'lazy',
                         placeholder: 'collection-1'
                       %}
                     </a>

@@ -17,9 +17,6 @@
     display: block;
     animation: pulse 1.5s infinite ease-in-out;
 }
-main#MainContent {
-    min-height: 800px;
-}
 /* Large skeleton block */
 .sq-skeleton-loader.sq-skeleton-loader .skeleton-text {
     height: 220px;
@@ -382,7 +379,7 @@ span.sq-filter-color-swatch-item {
     z-index: 100;
 }
 
-.customer button:hover:after, .shopify-challenge__button:hover:after, .shopify-payment-button__button--unbranded:hover:after, .sq-dropdown-body .button:not([disabled]):hover:after, a.button.btn-blue:hover {
+.sq-dropdown-body .button:not([disabled]):hover:after, .sq-app a.button.btn-blue:hover {
     box-shadow: none !important;
 }
 

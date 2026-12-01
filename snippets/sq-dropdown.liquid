@@ -6,9 +6,8 @@
           parent="[name='q']"
           :height="500"
           style="width: 400px;"
-          open-evt="keydown"
-          close-evt="click"
-          :init="() => window.sq.initSearch(store)">
+          open-evt="input"
+          close-evt="click">
     <slot>
 
       <div class="row">

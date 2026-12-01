@@ -35,9 +35,15 @@
       {%- if page.content != blank -%}
         <div class="text-content-description">
           {% assign description_id = 'Expandable-Container-' | append: section.id %}
+          {% assign description_content = page.content %}
+          {%- if page.handle == 'us-eu-warehouse-sex-dolls' -%}
+            {%- capture description_content -%}
+              {%- render 'warehouse-stock-content', content: page.content -%}
+            {%- endcapture -%}
+          {%- endif -%}
           {% render 'limit-height-description',
             id: description_id,
-            content: page.content,
+            content: description_content,
             if_limit_height: section.settings.limit_description_height
           %}
         </div>

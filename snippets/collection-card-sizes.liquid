@@ -1,0 +1,65 @@
+{%- comment -%}
+  Keep the eager image's sizes aligned with the collection's auto-fill grid.
+  The sidebar starts at 1200px. The mobile grid uses a 14px root font size.
+{%- endcomment -%}
+{%- liquid
+  assign layout_bands = 'sidebar,desktop,mobile' | split: ','
+  assign page_width = settings.page_width | default: 1400
+  assign media_padding = settings.card_media_padding | default: 0 | times: 2
+  assign page_size = '100vw'
+  if settings.enable_page_full_width != true
+    assign page_size = page_width | append: 'px)' | prepend: 'min(100vw, '
+  endif
+-%}
+{%- for band in layout_bands -%}
+  {%- liquid
+    assign gap = 20
+    assign inline_space = 64
+    assign card_min = min_size | times: 16
+    assign minimum_viewport = 750
+    assign maximum_viewport = 99999
+    case band
+      when 'sidebar'
+        unless has_sidebar
+          continue
+        endunless
+        assign minimum_viewport = 1200
+        assign inline_space = inline_space | plus: 368
+      when 'desktop'
+        if has_sidebar
+          assign maximum_viewport = 1199
+        endif
+      when 'mobile'
+        assign minimum_viewport = 0
+        assign maximum_viewport = 749
+        assign gap = 17.5
+        assign inline_space = 42
+        assign card_min = min_size_mobile | times: 14
+    endcase
+    assign max_grid_viewport = maximum_viewport
+    if settings.enable_page_full_width != true
+      assign max_grid_viewport = maximum_viewport | at_most: page_width
+    endif
+  -%}
+  {%- for columns in (1..8) reversed -%}
+    {%- liquid
+      assign gaps = columns | minus: 1 | times: gap
+      assign offset = inline_space | plus: gaps
+      assign breakpoint = card_min | times: columns | plus: offset | ceil
+      if columns > 1 and breakpoint > max_grid_viewport
+        continue
+      endif
+      if columns == 1
+        assign breakpoint = minimum_viewport
+      endif
+      assign query_width = breakpoint | at_least: minimum_viewport
+      assign image_offset = media_padding | times: columns | plus: offset
+    -%}
+    {%- if query_width > 0 %}(min-width: {{ query_width }}px) {% endif -%}
+    calc(({{ page_size }} - {{ image_offset }}px) / {{ columns }})
+    {%- unless query_width == 0 %}, {% endunless -%}
+    {%- if query_width == minimum_viewport -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
