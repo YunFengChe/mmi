@@ -11,12 +11,23 @@
       document.removeEventListener(event, onSearchIntent, true);
     }
 
+    const stylesReady = [];
     const loadedScripts = [];
     for (const source of assets.content.children) {
-      if (source.tagName === "LINK") {
-        document.head.append(source.cloneNode());
+      const stylesheetUrl = source.dataset.sparqStylesheet;
+      if (stylesheetUrl) {
+        const stylesheet = document.createElement("link");
+        stylesheet.rel = "stylesheet";
+        stylesheet.href = stylesheetUrl;
+        stylesReady.push(new Promise((resolve) => {
+          stylesheet.addEventListener("load", resolve, { once: true });
+          stylesheet.addEventListener("error", resolve, { once: true });
+        }));
+        document.head.append(stylesheet);
         continue;
       }
+
+      if (source.tagName !== "SCRIPT") continue;
 
       // Recreate template scripts with ordered execution so the config is ready before the module mounts.
       const script = document.createElement("script");
@@ -30,7 +41,7 @@
       document.head.append(script);
     }
 
-    Promise.all(loadedScripts).then((loaded) => {
+    Promise.all([Promise.all(loadedScripts), Promise.all(stylesReady)]).then(([loaded]) => {
       const input = document.activeElement;
       if (loaded.every(Boolean) && input?.matches(searchInput) && input.value.trim()) {
         // Preserve the query entered while Sparq was still downloading, including paste and mobile input.

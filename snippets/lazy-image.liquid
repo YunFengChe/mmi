@@ -13,6 +13,7 @@
       - preload: {Boolean} 是否提前加载
       - native_loading: {String} Optional eager or lazy browser loading
       - fetch_priority: {String} Optional priority for native loading
+      - source_media: {String} Optional media condition for loading the image
       - placeholder: {String} 占位svg名
   Usage:
       {% render 'lazy-image' %}
@@ -33,7 +34,7 @@
     endif
   %}
 
-  {%- if native_loading == blank -%}
+  {%- if native_loading == blank or source_media != blank -%}
     {%- capture srcset -%}
       {%- for width in widths_arr -%}
         {% assign width_inter = width | plus: 0 %}
@@ -45,7 +46,23 @@
     {%- endcapture -%}
   {%- endif -%}
 
-  {%- if native_loading != blank -%}
+  {%- if source_media != blank -%}
+    <picture>
+      <source media="{{ source_media | escape }}" srcset="{{ srcset | escape }}" sizes="{{ sizes | escape }}">
+      <img
+        {% if id != blank %}id="{{ id }}"{% endif %}
+        class="{{ class }}"
+        {% if data_index != blank %}data-index="{{ data_index }}"{% endif %}
+        src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+        loading="{{ native_loading | default: 'lazy' }}"
+        fetchpriority="{{ fetch_priority | default: 'auto' }}"
+        alt="{{ alt | escape }}"
+        width="{{ image_object.width }}"
+        height="{{ image_object.height }}"
+        style="object-position: {{ image_object.presentation.focal_point | default: 'center center' }}"
+      >
+    </picture>
+  {%- elsif native_loading != blank -%}
     {%- liquid
       assign native_width = width_last | plus: 0
       if image_object.width != blank

@@ -20,8 +20,8 @@ if (!customElements.get("scroll-seamless")) {
         this.currentTrans = 0; // Design mode: offset distance for revealing hidden blocks
         this.lastWindowWidth = window.innerWidth;
 
-        this.observeInView();
-        if (window.Shopify.designMode || window.debug) {
+        if (!this.hasAttribute("data-init")) this.observeInView();
+        if (window.Shopify?.designMode || window.debug) {
           this.debounceWindowSizeChangeHandler = webvista.debounce(
             this.onWindowSizeChange.bind(this),
             500,
@@ -34,6 +34,9 @@ if (!customElements.get("scroll-seamless")) {
       }
 
       disconnectedCallback() {
+        this.viewportObserver?.disconnect();
+        this.viewportObserver = null;
+
         if (this.debounceWindowSizeChangeHandler) {
           window.removeEventListener(
             "resize",
@@ -51,6 +54,10 @@ if (!customElements.get("scroll-seamless")) {
 
         this.getOriginalTotalSize();
         if (this.originalSize <= 0) return; // Guard against zero-size content
+
+        this.querySelectorAll("template[data-deferred-marquee-image]").forEach(
+          (template) => template.replaceWith(template.content),
+        );
         this.cloneItems();
         this.getAllItems();
         this.getGap();
@@ -120,12 +127,16 @@ if (!customElements.get("scroll-seamless")) {
        * Observe viewport entry to trigger lazy initialization
        */
       observeInView() {
-        const observer = new IntersectionObserver(
+        if (!("IntersectionObserver" in window)) {
+          this.init();
+          return;
+        }
+
+        this.viewportObserver = new IntersectionObserver(
           (entries, observer) => {
-            if (entries[0].isIntersecting) {
-              this.init();
-              observer.disconnect();
-            }
+            if (observer !== this.viewportObserver || !entries[0].isIntersecting) return;
+            observer.disconnect();
+            this.init();
           },
           {
             root: null,
@@ -133,7 +144,7 @@ if (!customElements.get("scroll-seamless")) {
           },
         );
 
-        observer.observe(this);
+        this.viewportObserver.observe(this);
       }
 
       /**

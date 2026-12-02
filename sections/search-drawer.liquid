@@ -1,4 +1,10 @@
-{{ 'section-search-drawer.css' | asset_url | stylesheet_tag }}
+{%- if request.page_type == 'index' -%}
+  {%- style -%}
+    {{ 'section-search-drawer.css' | inline_asset_content }}
+  {%- endstyle -%}
+{%- else -%}
+  {{ 'section-search-drawer.css' | asset_url | stylesheet_tag }}
+{%- endif -%}
 <search-drawer
   id="Search-Drawer"
   class="drawer search-drawer modal"

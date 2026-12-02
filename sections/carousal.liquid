@@ -1,10 +1,67 @@
+{%- liquid
+  assign first_block = section.blocks.first
+  assign responsive_hero = false
+  if request.page_type == 'index' and section.settings.if_as_main_area and first_block.type == 'slide'
+    if first_block.settings.image != blank and first_block.settings.image_mobile != blank
+      assign responsive_hero = true
+      assign desktop_hero = first_block.settings.image
+      assign mobile_hero = first_block.settings.image_mobile
+      assign hero_fallback_width = 1320 | at_most: desktop_hero.width
+      assign mobile_hero_sizes = '100vw'
+      assign desktop_hero_sizes = '100vw'
+      unless section.settings.enable_full_width
+        assign mobile_hero_sizes = 'calc(100vw - 3rem)'
+        assign desktop_hero_sizes = 'calc(100vw - 4rem)'
+        unless settings.enable_page_full_width
+          capture desktop_hero_sizes
+            echo '(min-width: ' | append: settings.page_width | append: 'px) calc(' | append: settings.page_width | append: 'px - 4rem), calc(100vw - 4rem)'
+          endcapture
+        endunless
+      endunless
+    endif
+  endif
+-%}
+
+{%- if responsive_hero -%}
+  {%- capture desktop_hero_srcset -%}
+    {%- render 'carousal-hero-srcset', image: desktop_hero, widths: '750,900,1320,1800,2136,2400,3600' -%}
+  {%- endcapture -%}
+  {%- capture mobile_hero_srcset -%}
+    {%- render 'carousal-hero-srcset', image: mobile_hero, widths: '450,660,780,900,1050,1200,1440,1800,2160' -%}
+  {%- endcapture -%}
+  <link
+    rel="preload"
+    as="image"
+    media="(max-width: 749px)"
+    imagesrcset="{{ mobile_hero_srcset | escape }}"
+    imagesizes="{{ mobile_hero_sizes }}"
+    fetchpriority="high"
+  >
+  <link
+    rel="preload"
+    as="image"
+    media="not all and (max-width: 749px)"
+    imagesrcset="{{ desktop_hero_srcset | escape }}"
+    imagesizes="{{ desktop_hero_sizes }}"
+    fetchpriority="high"
+  >
+{%- endif -%}
 {{ 'component-image-banner.css' | asset_url | stylesheet_tag }}
 {{ 'section-carousal.css' | asset_url | stylesheet_tag }}
 
 {%- style -%}
+  {%- if responsive_hero -%}
+    #Carousal-{{ section.id }} .banner-image--responsive {
+      object-position: {{ desktop_hero.presentation.focal_point | default: 'center center' }};
+    }
+    @media screen and (max-width: 749px) {
+      #Carousal-{{ section.id }} .banner-image--responsive {
+        object-position: {{ mobile_hero.presentation.focal_point | default: 'center center' }};
+      }
+    }
+  {%- endif -%}
   {%- if section.settings.slide_height == 'adapt' -%}
     {%- liquid
-      assign first_block = section.blocks.first
       if first_block.type == 'video_slide'
         if first_block.settings.video != blank
           assign first_image = first_block.settings.video.preview_image
@@ -104,22 +161,44 @@
                     class="banner-media media"
                     style="--alpha-shadow: {{ block.settings.image_overlay_opacity | divided_by: 100.0  }};"
                   >
-                    {% render 'lazy-image',
-                      has_mobile: block.settings.image_mobile,
-                      image_object: block.settings.image,
-                      class: 'banner-image',
-                      preload: preload,
-                      placeholder: placeholder
-                    %}
+                    {%- if responsive_hero and forloop.first -%}
+                      <picture>
+                        <source
+                          media="(max-width: 749px)"
+                          srcset="{{ mobile_hero_srcset | escape }}"
+                          sizes="{{ mobile_hero_sizes }}"
+                          width="{{ mobile_hero.width }}"
+                          height="{{ mobile_hero.height }}"
+                        >
+                        <img
+                          class="banner-image banner-image--responsive"
+                          src="{{ desktop_hero | image_url: width: hero_fallback_width | escape }}"
+                          srcset="{{ desktop_hero_srcset | escape }}"
+                          sizes="{{ desktop_hero_sizes }}"
+                          width="{{ desktop_hero.width }}"
+                          height="{{ desktop_hero.height }}"
+                          alt="{{ desktop_hero.alt | default: mobile_hero.alt | escape }}"
+                          loading="eager"
+                          fetchpriority="high"
+                        >
+                      </picture>
+                    {%- else -%}
+                      {% render 'lazy-image',
+                        has_mobile: block.settings.image_mobile,
+                        image_object: block.settings.image,
+                        class: 'banner-image',
+                        preload: preload,
+                        placeholder: placeholder
+                      %}
 
-                    {% comment %} 手机端图片 {% endcomment %}
-                    {% render 'lazy-image',
-                      is_mobile: true,
-                      image_object: block.settings.image_mobile,
-                      class: 'banner-image-mobile',
-                      widths: '450, 660, 900',
-                      preload: preload
-                    %}
+                      {% render 'lazy-image',
+                        is_mobile: true,
+                        image_object: block.settings.image_mobile,
+                        class: 'banner-image-mobile',
+                        widths: '450, 660, 900',
+                        preload: preload
+                      %}
+                    {%- endif -%}
                   </div>
                 {%- else -%}
                   <deferred-media

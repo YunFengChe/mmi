@@ -1,6 +1,12 @@
-{{ 'section-footer.css' | asset_url | stylesheet_tag }}
+{%- unless request.page_type == 'index' -%}
+  {{ 'section-footer.css' | asset_url | stylesheet_tag }}
+{%- endunless -%}
 
 {%- style -%}
+  {%- if request.page_type == 'index' -%}
+    {{ 'section-footer.css' | inline_asset_content }}
+  {%- endif -%}
+
   .section-{{ section.id }}-margin {
     margin-top: {{ section.settings.margin_top | times: 0.75 | round: 0 }}px;
   }

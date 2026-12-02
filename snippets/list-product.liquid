@@ -39,6 +39,9 @@
   endif
 
   assign color_scheme = color_scheme | default: section.settings.color_scheme
+  if request.page_type == 'index'
+    assign desktop_only_secondary_image = true
+  endif
 -%}
 
 <slider-component
@@ -79,6 +82,7 @@
             show_quick_add: settings.card_enable_quick_add,
             show_swatch: settings.card_enable_color_swatch,
             show_secondary_image: settings.card_hover_show_secondary_image,
+            desktop_only_secondary_image: desktop_only_secondary_image,
             media_aspect_ratio: image_ratio,
             image_width: perfect_width,
             image_width_mobile: perfect_width_mobile,

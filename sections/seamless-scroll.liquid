@@ -21,6 +21,12 @@
     }
   }
 {%- endstyle -%}
+{%- liquid
+  assign defer_images = section.settings.defer_images_until_visible
+  if request.design_mode
+    assign defer_images = false
+  endif
+-%}
 <div class="seamless-scroll section-{{ section.id }}-margin{% unless section.settings.enable_full_width %} page-width{% endunless %}">
   <scroll-seamless
     class="section__wrapper seamless-scroll__wrapper section-{{ section.id }}-padding isolate{% if section.settings.display_border_blur %} border-gradient-alpha{% endif %} color-{{ section.settings.color_scheme }} gradient{% unless section.settings.enable_full_width %} lg-round{% endunless %}"
@@ -59,12 +65,46 @@
                 {% comment %} Leave a space {% endcomment %}
               </div>
             {%- else -%}
+              {%- liquid
+                assign desktop_size = block.settings.image_size
+                assign mobile_size = desktop_size | times: 0.75 | round
+                assign marquee_image = block.settings.image
+              -%}
               <div
                 class="scroll-item-image media media--square"
-                style="--image-size: {{ block.settings.image_size }}px; --image-size-mobile: {{ block.settings.image_size | times: 0.75 | round: 0 }}px; --image-rotate: {{ block.settings.image_rotate }}deg;"
+                style="--image-size: {{ desktop_size }}px; --image-size-mobile: {{ mobile_size }}px; --image-rotate: {{ block.settings.image_rotate }}deg;"
               >
-                {%- if block.settings.image != blank -%}
-                  {{ block.settings.image | image_url: width: 600 | image_tag: loading: 'lazy' }}
+                {%- if marquee_image != blank -%}
+                  {%- liquid
+                    assign max_width = desktop_size | times: 3 | at_most: marquee_image.width
+                    capture image_sizes
+                      echo '(max-width: 749px) '
+                      echo mobile_size | append: 'px, '
+                      echo desktop_size | append: 'px'
+                    endcapture
+                    capture image_widths
+                      for density in (1..3)
+                        assign mobile_width = mobile_size | times: density
+                        assign desktop_width = desktop_size | times: density
+                        if mobile_width < max_width
+                          echo mobile_width | append: ','
+                        endif
+                        if desktop_width < max_width
+                          echo desktop_width | append: ','
+                        endif
+                      endfor
+                      echo max_width
+                    endcapture
+                    capture image_markup
+                      echo marquee_image | image_url: width: max_width | image_tag: widths: image_widths, sizes: image_sizes, loading: 'lazy'
+                    endcapture
+                  -%}
+                  {%- if defer_images -%}
+                    <template data-deferred-marquee-image>{{ image_markup }}</template>
+                    <noscript>{{ image_markup }}</noscript>
+                  {%- else -%}
+                    {{ image_markup }}
+                  {%- endif -%}
                 {%- else -%}
                   {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
                 {% endif %}
@@ -145,6 +185,12 @@
       "id": "enable_scroll_synergy",
       "label": "t:sections.seamless-scroll.settings.enable_scroll_synergy.label",
       "info": "t:sections.all.desktop.effect.info",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "defer_images_until_visible",
+      "label": "Load images near the viewport",
       "default": false
     },
     {

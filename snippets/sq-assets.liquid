@@ -1,8 +1,8 @@
 {%- if defer_styles -%}
-  {% comment %} The Shopify stylesheet filter adds response preloads even inside an inert template. {% endcomment %}
-  <link rel="stylesheet" href="{{ 'sq-app.min.css' | asset_url }}">
-  <link rel="stylesheet" href="{{ 'sq-theme.css' | asset_url }}">
-  <link rel="stylesheet" href="{{ 'sq-custom.css' | asset_url }}">
+  {% comment %} Keep stylesheet URLs as data so Shopify's Early Hints scanner does not preload them. {% endcomment %}
+  <meta data-sparq-stylesheet="{{ 'sq-app.min.css' | asset_url | escape }}">
+  <meta data-sparq-stylesheet="{{ 'sq-theme.css' | asset_url | escape }}">
+  <meta data-sparq-stylesheet="{{ 'sq-custom.css' | asset_url | escape }}">
 {%- else -%}
   {{ 'sq-app.min.css' | asset_url | stylesheet_tag }}
   {{ 'sq-theme.css' | asset_url | stylesheet_tag }}

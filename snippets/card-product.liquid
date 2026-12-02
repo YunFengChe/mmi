@@ -9,6 +9,7 @@
   @param {boolean} [eager_image] - Load the featured image immediately
   @param {boolean} [high_priority_image] - Give the eager featured image high priority
   @param {boolean} [show_secondary_image] - Show the secondary image on hover
+  @param {boolean} [desktop_only_secondary_image] - Load the secondary image only on wide screens with hover
   @param {string} [color_scheme] - Content container color scheme
   @param {boolean} [show_vendor] - Show the product vendor
   @param {boolean} [show_rating] - Show the product rating
@@ -50,6 +51,9 @@
   assign image_widths = '165, 360, 533, 720, 940, 1066'
   assign other_image_sizes = sizes
   assign secondary_image_class = 'product-card-secondary-image'
+  if desktop_only_secondary_image
+    assign secondary_image_media = '(min-width: 750px) and (hover: hover)'
+  endif
   if responsive_image_sizes != blank
     assign featured_image = featured_image.preview_image | default: featured_image
     assign image_widths = '165, 240, 320, 400, 480, 640, 768, 960, 1200'
@@ -91,7 +95,7 @@
   <div class="card-wrapper product-card-wrapper">
     <product-card class="card{% if show_horizontal %} card-layout--horizontal{% endif %}{% if show_content_wrapper %} card-content--wrapper color-{{ color_scheme }} gradient{% endif %}">
       <div
-        class="card-inner ratio{% if card_product.images[1] != blank and show_secondary_image %} product--has-secondary-image{% endif %} image-hover-effect--{{ settings.card_hover_effect }}"
+        class="card-inner ratio{% if card_product.images[1] != blank and show_secondary_image %} product--has-secondary-image{% if desktop_only_secondary_image %} product--desktop-only-secondary-image{% endif %}{% endif %} image-hover-effect--{{ settings.card_hover_effect }}"
         style="--ratio-percent: {{ 1 | divided_by: ratio | times: 100 }}%;"
       >
         <div class="card-media-wrapper" style="--alpha-background: {{ settings.card_media_background_alpha }}%;">
@@ -113,6 +117,7 @@
                   class: secondary_image_class,
                   sizes: other_image_sizes,
                   widths: image_widths,
+                  source_media: secondary_image_media,
                   native_loading: card_image_loading,
                   fetch_priority: 'low'
                 %}

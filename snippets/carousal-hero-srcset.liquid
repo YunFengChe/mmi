@@ -1,0 +1,12 @@
+{%- liquid
+  assign candidates = widths | split: ','
+  assign largest_width = candidates | last | plus: 0 | at_most: image.width
+-%}
+{%- for candidate in candidates -%}
+  {%- assign candidate_width = candidate | plus: 0 -%}
+  {%- if candidate_width >= largest_width -%}
+    {%- break -%}
+  {%- endif -%}
+  {{ image | image_url: width: candidate_width }} {{ candidate_width }}w,
+{% endfor -%}
+{{ image | image_url: width: largest_width }} {{ largest_width }}w

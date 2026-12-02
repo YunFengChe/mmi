@@ -1,4 +1,10 @@
-{{ 'section-confetti-trigger.css' | asset_url | stylesheet_tag }}
+{%- if request.page_type == 'index' -%}
+  {%- style -%}
+    {{ 'section-confetti-trigger.css' | inline_asset_content }}
+  {%- endstyle -%}
+{%- else -%}
+  {{ 'section-confetti-trigger.css' | asset_url | stylesheet_tag }}
+{%- endif -%}
 
 <div class="section-confetti-trigger{% if request.design_mode %} design-mode{% endif %}">
   <custom-confetti
